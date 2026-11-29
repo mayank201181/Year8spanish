@@ -228,6 +228,88 @@ export const mcqPapers: Paper[] = [
         hints: ["Think of the English word 'equestrian'.", "It ends in *-ción*, so it's feminine."],
         strategy: "Spot the cognate",
       },
+      {
+        kind: "mcq",
+        id: "deportes-m1-q16",
+        question: "Which sport is masculine even though it ends in *-a*?",
+        options: ["la gimnasia", "el yoga", "la vela", "la pelota"],
+        answerIndex: 1,
+        explanation:
+          "**El yoga** is a loanword, so it takes the masculine gender of *el deporte* even though it ends in *-a*. *La gimnasia*, *la vela*, and *la pelota* all follow the usual *-a* → feminine pattern — the common trap is assuming every *-a* word takes *la*.",
+        difficulty: "core",
+        guideRef: "sports-vocab",
+        hints: [
+          "Most *-a* words are feminine, but one sport here is a borrowed word from outside Spanish.",
+          "Look at the article in each choice — which one pairs *el* with a noun ending in *-a*?",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m1-q17",
+        question: "Which single verb means 'to swim' in Spanish?",
+        options: ["nadar", "esquiar", "patinar", "correr"],
+        answerIndex: 0,
+        explanation:
+          "**Nadar** means 'to swim' (*yo nado* — a natural alternative to *hago natación*). *Esquiar* means 'to ski', *patinar* means 'to skate', and *correr* means 'to run' — mixing up these sport-specific verbs is a common slip.",
+        difficulty: "warmup",
+        guideRef: "jugar-hacer-practicar",
+        hints: ["Link the verb to the noun *la natación*."],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m1-q18",
+        question: "Complete: *Los domingos jugamos ___ bolos en el centro comercial.*",
+        options: ["al", "a el", "a los", "en los"],
+        answerIndex: 2,
+        explanation:
+          "*Jugar* takes *a* before a game, and *los bolos* (bowling) is plural, so it stays **a los** (*jugamos a los bolos*). Only *a + el* contracts into *al*; using *al* or *a el* ignores that *bolos* is plural, and *en los* wrongly copies English.",
+        difficulty: "challenge",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "Is *bolos* singular or plural?",
+          "*Jugar* always needs *a* before a game — does *a* contract with *los*?",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m1-q19",
+        question: "Complete: *Hago natación tres veces ___ mes.*",
+        options: ["a la", "a el", "en el", "al"],
+        answerIndex: 3,
+        explanation:
+          "*Mes* (month) is masculine (*el mes*), and *a + el* always contracts to **al**: *tres veces al mes*. A classic trap is copying *a la* from *a la semana* (which uses *la* because *semana* is feminine) or writing *a el* uncontracted.",
+        difficulty: "core",
+        guideRef: "frequency",
+        hints: [
+          "What gender is *mes* (month) — masculine or feminine?",
+          "Remember what always happens when *a* meets *el*.",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m1-q20",
+        question: "Which sentence correctly says 'I am not going to play rugby this weekend'?",
+        options: [
+          "Voy no a jugar al rugby este fin de semana.",
+          "No voy a jugar al rugby este fin de semana.",
+          "Voy a no jugar al rugby este fin de semana.",
+          "No voy a juego al rugby este fin de semana.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "To make the immediate future negative, put *no* directly before the conjugated form of *ir*, and keep the second verb as an infinitive: **No voy a jugar al rugby este fin de semana.** Putting *no* after *voy* copies English word order ('going not to'), and *voy a juego* wrongly conjugates the second verb.",
+        difficulty: "challenge",
+        guideRef: "sport-plans",
+        hints: [
+          "Where does *no* go in a Spanish negative sentence?",
+          "After *voy a*, should the sport verb be conjugated or an infinitive?",
+        ],
+        strategy: "Build it up",
+      },
     ],
   },
 
@@ -463,6 +545,106 @@ export const mcqPapers: Paper[] = [
         hints: ["Look at the endings: *-ismo*, *-aje*, *-a*.", "Which of those endings is usually feminine?"],
         strategy: "Gender detective (el/la)",
       },
+      {
+        kind: "mcq",
+        id: "deportes-m2-q16",
+        question: "Which sentence correctly says 'My sister is very sporty'?",
+        options: [
+          "Mi hermana es muy deportisto.",
+          "Mi hermana es muy deportista.",
+          "Mi hermana es muy deporte.",
+          "Mi hermana tiene muy deportista.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "**Deportista** means 'sporty' and has the exact same form for boys and girls: **Mi hermana es muy deportista.** *Deporte* is the noun 'sport' (not the adjective), *deportisto* does not exist, and *tiene* wrongly uses *tener* instead of *ser*.",
+        difficulty: "core",
+        guideRef: "sports-vocab",
+        hints: [
+          "Do you need the noun 'sport' (*deporte*) or the adjective 'sporty'?",
+          "Which verb describes someone's character: *es* or *tiene*?",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m2-q17",
+        question: "Which phrase is another natural way to say *hago equitación*?",
+        options: ["monto en bici", "patino", "corro", "monto a caballo"],
+        answerIndex: 3,
+        explanation:
+          "*La equitación* is horse riding, so its own verb phrase is **monto a caballo** (from *montar a caballo*, to ride a horse). A common slip is picking *monto en bici*, which means 'I ride a bike' (*el ciclismo*); *patino* is 'I skate' and *corro* is 'I run'.",
+        difficulty: "core",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "What sport is *la equitación*?",
+          "Which phrase mentions *caballo* (horse) rather than *bici* (bike)?",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m2-q18",
+        question: "Complete this dialogue: *—¿___ te gusta el bádminton? —___ es muy divertido.*",
+        options: [
+          "Por qué / Porque",
+          "Porque / Por qué",
+          "Por qué / Por qué",
+          "Porque / Porque",
+        ],
+        answerIndex: 0,
+        explanation:
+          "**¿Por qué?** (two words, with an accent on *é*) asks 'Why?', while **porque** (one word, no accent) means 'because'. Swapping them or writing both the same way is a frequent exam mistake.",
+        difficulty: "challenge",
+        guideRef: "sports-opinions",
+        hints: [
+          "Question words in Spanish carry an accent mark.",
+          "The question 'why?' is two words; the answer 'because' is one word with no accent.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m2-q19",
+        question: "What does *¿Dónde quedamos?* ask when arranging a game with a friend?",
+        options: [
+          "What time shall we meet?",
+          "Where shall we meet?",
+          "What sport shall we play?",
+          "Who is coming with us?",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*Quedar* means 'to arrange to meet' and *¿dónde?* means 'where?', so **¿Dónde quedamos?** asks **Where shall we meet?** (for example: *Quedamos en el polideportivo*). Don't confuse it with *¿A qué hora quedamos?*, which asks 'What time shall we meet?'.",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "Focus on the question word *¿Dónde?* first.",
+          "*Quedamos* comes from *quedar* (to arrange to meet).",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m2-q20",
+        question: "Which sentence uses the immediate future to say 'Tomorrow I'm going to go to the swimming pool'?",
+        options: [
+          "Mañana voy a la piscina.",
+          "Mañana voy ir a la piscina.",
+          "Mañana voy a ir a la piscina.",
+          "Mañana voy a voy a la piscina.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Putting the immediate future (*voy a* + infinitive) together with *ir a la piscina* gives **Mañana voy a ir a la piscina.** *Mañana voy a la piscina* is the present tense ('I'm going to the pool'); *voy ir* drops the required *a*; and *voy a voy* wrongly conjugates the second verb instead of keeping the infinitive *ir*.",
+        difficulty: "challenge",
+        guideRef: "sport-plans",
+        hints: [
+          "The immediate future needs three parts: conjugated *ir* + *a* + an infinitive.",
+          "Here the action itself is 'to go' (*ir*), so *ir* appears twice — once conjugated and once as an infinitive.",
+        ],
+        strategy: "Find the infinitive",
+      },
     ],
   },
 
@@ -697,6 +879,1226 @@ export const mcqPapers: Paper[] = [
         guideRef: "sports-vocab",
         hints: ["You want the sport, not the boat.", "Check the gender: what does the word end in?"],
         strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m3-q16",
+        question: "Which spelling of 'badminton' in Spanish has the accent in the correct place?",
+        options: ["el bádminton", "el badmínton", "el badmintón", "el badminton"],
+        answerIndex: 0,
+        explanation:
+          "**El bádminton** carries its written accent on *bád-* to keep the spoken stress on the first syllable. Leaving off the accent (*el badminton*) or putting it on another syllable (*badmínton / badmintón*) is a common spelling error that costs marks.",
+        difficulty: "core",
+        guideRef: "sports-vocab",
+        hints: [
+          "Say the word aloud: which syllable is stressed?",
+          "The written accent marks that stressed syllable (*bád-*).",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m3-q17",
+        question: "How do you say 'I don't do any sport' using *practicar*?",
+        options: [
+          "No practico algún deporte.",
+          "Practico ningún deporte.",
+          "No practico ningún deporte.",
+          "No practico nada deporte.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "The negative pair to *¿Practicas algún deporte?* is **No practico ningún deporte.** Using *algún* in a negative sentence is an English-style trap; omitting *no* before the verb (*Practico ningún deporte*) breaks Spanish's double-negative rule; and *nada* cannot sit directly before a noun.",
+        difficulty: "core",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "*Algún* is for positive sentences and questions — what is its negative partner?",
+          "When *ningún* comes after the verb, remember to put *no* in front of the verb.",
+        ],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m3-q18",
+        question: "What is the difference between *el lunes* and *los lunes*?",
+        options: [
+          "*El lunes* means 'on Mondays' (every week); *los lunes* means 'on Monday' (one specific day).",
+          "*El lunes* means 'on Monday' (one specific day); *los lunes* means 'on Mondays' (every week).",
+          "*El lunes* is for Monday mornings; *los lunes* is for Monday afternoons.",
+          "There is no difference; both mean 'every Monday'.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Singular **el lunes** refers to one particular Monday ('on Monday'), whereas plural **los lunes** expresses a regular habit ('on Mondays / every Monday'). Because *lunes* already ends in *-s*, only the article changes — flipping singular and plural is the classic trap.",
+        difficulty: "core",
+        guideRef: "frequency",
+        hints: [
+          "Compare the articles: *el* is singular and *los* is plural.",
+          "Which one describes a repeated habit across many Mondays?",
+        ],
+        strategy: "Use the time phrase",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m3-q19",
+        question: "Complete: *Hacer gimnasia es ___, pero la gimnasia es ___.* (fun / healthy)",
+        options: [
+          "divertido / sana",
+          "divertida / sana",
+          "divertido / sano",
+          "divertida / sano",
+        ],
+        answerIndex: 0,
+        explanation:
+          "An infinitive used as the subject (*Hacer gimnasia*) always counts as masculine singular, so **divertido**. In the second clause the subject is the feminine noun *la gimnasia*, so **sana**. Writing *divertida* in the opening clause is a classic trap caused by looking at *gimnasia* instead of *hacer*.",
+        difficulty: "challenge",
+        guideRef: "sports-opinions",
+        hints: [
+          "Look at the subject of each half separately: an infinitive (*hacer gimnasia*) vs a noun (*la gimnasia*).",
+          "What gender does an infinitive count as when it is the subject of a sentence?",
+          "*La gimnasia* is feminine singular — match *sano* to it.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m3-q20",
+        question: "A friend invites you to play tennis, and you politely refuse because you don't feel like it. Which reply says that?",
+        options: [
+          "¡Claro! Quedamos a las diez.",
+          "¡Qué buena idea!",
+          "No puedo porque tengo que estudiar.",
+          "No, gracias, no me apetece.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "**No, gracias, no me apetece.** means 'No thanks, I don't feel like it.' *No puedo porque tengo que estudiar* also refuses, but gives studying as the reason rather than not feeling like it; *¡Claro!* and *¡Qué buena idea!* both accept.",
+        difficulty: "challenge",
+        guideRef: "sport-plans",
+        hints: [
+          "Rule out the replies that say yes.",
+          "Between the two refusals, distinguish 'I have to study' from 'I don't feel like it'.",
+        ],
+        strategy: "Eliminate options",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MCQ PAPER 4
+  // =========================================================================
+  {
+    id: "deportes-m4",
+    title: "MCQ Paper 4",
+    questions: [
+      {
+        kind: "mcq",
+        id: "deportes-m4-q01",
+        question: "Which Spanish sport literally combines *balón* (ball) and *cesto* (basket)?",
+        options: ["el voleibol", "el fútbol", "el baloncesto", "el pádel"],
+        answerIndex: 2,
+        explanation:
+          "**El baloncesto** (basketball) is built directly from *balón* (ball) + *cesto* (basket). *El voleibol* and *el fútbol* are borrowed from English rather than formed from *balón* and *cesto*.",
+        difficulty: "warmup",
+        guideRef: "sports-vocab",
+        hints: ["Put *balón* and *cesto* together into one word."],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q02",
+        question: "Complete: *Tú ___ al pádel muy bien.*",
+        options: ["juegas", "jugas", "juega", "jugáis"],
+        answerIndex: 0,
+        explanation:
+          "*Tú* sits inside the boot of *jugar* (u→ue) and takes the *-as* ending: **juegas**. Writing *jugas* forgets the stem change; *juega* is the *él/ella* form; and *jugáis* is for *vosotros*.",
+        difficulty: "warmup",
+        guideRef: "jugar-hacer-practicar",
+        hints: ["Is *tú* inside or outside the boot for *jugar*?"],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q03",
+        question: "What does *casi nunca* mean?",
+        options: ["always", "every day", "often", "hardly ever"],
+        answerIndex: 3,
+        explanation:
+          "*Casi* means 'almost' and *nunca* means 'never', so **casi nunca** means **hardly ever**. Don't mix it up with *a menudo* (often) or *siempre* (always).",
+        difficulty: "warmup",
+        guideRef: "frequency",
+        hints: ["*Nunca* means 'never', and *casi* means 'almost'."],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q04",
+        question: "What does *sano* mean when describing a sport?",
+        options: ["relaxing", "healthy", "easy", "exciting"],
+        answerIndex: 1,
+        explanation:
+          "**Sano** means **healthy** (e.g. *Nadar es sano*). A common mix-up is confusing *sano* with *relajante* (relaxing), *fácil* (easy), or *emocionante* (exciting).",
+        difficulty: "warmup",
+        guideRef: "sports-opinions",
+        hints: ["Think of English words like 'sanitary' — clean and good for your body."],
+        strategy: "Spot the cognate",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q05",
+        question: "Complete: *Mi hermana ___ a montar en bici mañana por la mañana.*",
+        options: ["va", "voy", "vas", "van"],
+        answerIndex: 0,
+        explanation:
+          "*Mi hermana* = 'she' (*ella*), and the *él/ella* form of *ir* is **va**: *Mi hermana va a montar en bici*. *Voy* is 'I', *vas* is 'you' (*tú*), and *van* is 'they' — checking the subject prevents this slip.",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "Replace *mi hermana* with a pronoun (*yo, tú, ella, ellos*).",
+          "Recall the forms of *ir*: *voy, vas, va, vamos, vais, van*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q06",
+        question: "Which group contains ONLY feminine sports?",
+        options: [
+          "natación, yoga, vela",
+          "equitación, gimnasia, esquí",
+          "natación, equitación, gimnasia",
+          "vela, patinaje, gimnasia",
+        ],
+        answerIndex: 2,
+        explanation:
+          "All three — **la natación, la equitación, la gimnasia** — are feminine. The big traps are *el yoga* (masculine despite ending in *-a*), *el esquí* (masculine stressed *-í*), and *el patinaje* (masculine *-aje*).",
+        difficulty: "core",
+        guideRef: "sports-vocab",
+        hints: [
+          "Remember the four common feminine sports in the guide: *-ción* words plus *vela* and *gimnasia*.",
+          "Watch out for *yoga* — its *-a* ending is a famous exception!",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q07",
+        question: "Which pair of sports BOTH take *hacer* rather than *jugar a*?",
+        options: [
+          "el rugby y el golf",
+          "el bádminton y la vela",
+          "el pádel y el hockey",
+          "el esquí y el patinaje",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Neither skiing nor skating is a ball game played against an opponent, so both use *hacer*: **hago esquí, hago patinaje**. Rugby, golf, badminton, padel, and hockey are all games that take *jugar al* — a common mistake is grouping *golf* or *pádel* with *hacer*.",
+        difficulty: "core",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "Rule out any pair that includes a ball or racket/shuttlecock game.",
+          "Check every sport in the remaining pair — are both activities rather than games?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q08",
+        question: "Which question asks 'How often do you do sport?'",
+        options: [
+          "¿Qué deportes practicas?",
+          "¿Con qué frecuencia haces deporte?",
+          "¿Por qué haces deporte?",
+          "¿Dónde haces deporte?",
+        ],
+        answerIndex: 1,
+        explanation:
+          "**¿Con qué frecuencia haces deporte?** literally asks 'With what frequency do you do sport?'. Don't confuse it with *¿Qué deportes practicas?* ('What sports do you do?'), *¿Por qué…?* ('Why…?'), or *¿Dónde…?* ('Where…?').",
+        difficulty: "core",
+        guideRef: "frequency",
+        hints: [
+          "Look for the cognate of the English word 'frequency'.",
+          "Check the question word in each sentence so you match 'how often', not 'what', 'why', or 'where'.",
+        ],
+        strategy: "Spot the cognate",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q09",
+        question: "Complete: *A mi hermano ___ el hockey porque es muy emocionante.*",
+        options: ["me gusta", "te gusta", "le gusta", "le gustan"],
+        answerIndex: 2,
+        explanation:
+          "*A mi hermano* means 'to my brother', so the pronoun is *le*; and *el hockey* is singular, so **le gusta**. Leaving *me gusta* ('I like') is a frequent slip when talking about someone else, and *le gustan* wrongly makes the verb plural.",
+        difficulty: "core",
+        guideRef: "sports-opinions",
+        hints: [
+          "Who likes hockey? Choose the pronoun that matches *mi hermano* (*me, te, le*).",
+          "Is *el hockey* singular or plural? Match *gusta* or *gustan* to it.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q10",
+        question: "What does *la semana que viene* mean?",
+        options: ["next week", "every week", "this weekend", "once a week"],
+        answerIndex: 0,
+        explanation:
+          "*Que viene* ('that is coming') translates as 'next', so **la semana que viene** = **next week**. Don't confuse it with *todas las semanas* ('every week'), *este fin de semana* ('this weekend'), or *una vez a la semana* ('once a week').",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "*Semana* = week. What does *que viene* mean in *el sábado que viene*?",
+          "Does it describe a routine or a single upcoming week?",
+        ],
+        strategy: "Use the time phrase",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q11",
+        question: "Why does Spanish keep the article in *El tenis es divertido* and *Me encanta la natación*?",
+        options: [
+          "Because sports only take an article when they are masculine.",
+          "Because Spanish keeps the article when talking about a sport in general.",
+          "Because the article is compulsory after every verb in Spanish, including *hacer*.",
+          "Because *divertido* and *encanta* can only follow *el* or *la*.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "When you refer to a sport **in general** — as the subject of a sentence or after *gustar / encantar* — Spanish keeps *el* or *la* (*El tenis es divertido. Me encanta la natación.*). Saying the article is always required after *hacer* is wrong: after *hacer*, the article is usually dropped (*Hago natación*).",
+        difficulty: "core",
+        guideRef: "sports-vocab",
+        hints: [
+          "Compare *Me encanta la natación* with *Hago natación* — is the article used after *hacer*?",
+          "Notice that both *el tenis* and *la natación* are talked about as whole activities in general.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q12",
+        question: "Complete: *En invierno yo ___ en los Pirineos.* (use the single verb *esquiar*)",
+        options: ["esquio", "esquia", "esquiamos", "esquío"],
+        answerIndex: 3,
+        explanation:
+          "The *yo* form of *esquiar* takes a written accent on the *í*: **esquío**. Dropping the accent (*esquio*) is a classic spelling mistake; *esquia* misses both the *yo* ending and the accent; and *esquiamos* means 'we ski'.",
+        difficulty: "core",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "Who is the subject? Choose the *-o* ending for *yo*.",
+          "Check the accent — *esquiar* puts a written accent on the *í* in the *yo* form.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q13",
+        question: "Complete: *Hago yoga ___ las tardes después del colegio.* (every afternoon)",
+        options: ["todos", "todo", "todas", "toda"],
+        answerIndex: 2,
+        explanation:
+          "*Las tardes* is feminine plural, and *todo* must agree with the noun: **todas las tardes**. Writing *todos las tardes* is a very common error caused by copying *todos los días* without checking the gender of *tardes*.",
+        difficulty: "core",
+        guideRef: "frequency",
+        hints: [
+          "Look at *las tardes* — is it masculine or feminine, singular or plural?",
+          "*Todo* changes to match the noun: *todos los días* vs *___ las tardes*.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q14",
+        question: "Which sentence contains a mistake in adjective agreement?",
+        options: [
+          "La vela y la natación son muy divertidos.",
+          "La equitación es bastante difícil.",
+          "El yoga es relajante y sano.",
+          "Los deportes de invierno son emocionantes.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Both *la vela* and *la natación* are feminine, so the plural adjective must be feminine: *divertidas*, not **divertidos**. A tempting trap is suspecting *La equitación es bastante difícil* — remember that *-l* adjectives (*difícil, fácil*) do NOT change for feminine gender.",
+        difficulty: "core",
+        guideRef: "sports-opinions",
+        hints: [
+          "Check the gender and number of the sport(s) in every sentence.",
+          "Remember that adjectives in *-e* (*relajante, emocionante*) and *-l* (*difícil*) don't add *-a* for feminine.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q15",
+        question: "Complete: *¿Vosotros ___ a jugar al bádminton esta tarde?*",
+        options: ["vamos", "van", "vas", "vais"],
+        answerIndex: 3,
+        explanation:
+          "The *vosotros* form of *ir* is **vais** (*¿Vosotros vais a jugar al bádminton?*). *Vamos* means 'we', *vas* means 'you' (singular *tú*), and *van* is 'they' (or Latin American 'you all', not *vosotros*).",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "Who is the subject of the question?",
+          "Recite *ir* in order: *voy, vas, va, vamos, ___, van*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q16",
+        question:
+          "Read the text.\n\n> En mi colegio tenemos un polideportivo enorme. A mi amiga Sofía le encanta la equitación y monta a caballo los sábados. Su hermano Leo practica el patinaje y el kárate. Yo prefiero los deportes de agua, sobre todo la vela.\n\nWhich sport mentioned in the text ends in *-aje* and is therefore masculine?",
+        options: ["la equitación", "el patinaje", "el kárate", "la vela"],
+        answerIndex: 1,
+        explanation:
+          "**El patinaje** (skating) ends in *-aje*, which is a masculine ending in Spanish. *El kárate* is masculine too, but because it is a loanword (not *-aje*); *la equitación* (*-ción*) and *la vela* (*-a*) are feminine.",
+        difficulty: "challenge",
+        guideRef: "sports-vocab",
+        hints: [
+          "Find all four sports in the text and inspect their endings.",
+          "Which one ends in *-aje*?",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q17",
+        question: "Why is there NO stem change in *jugamos* and *jugáis*, even though *jugar* is a boot verb?",
+        options: [
+          "Because in *jugamos* and *jugáis* the stress falls on the ending, not on the stem.",
+          "Because *nosotros* and *vosotros* are plural, and plural forms never change stem.",
+          "Because *jugar* only changes stem before masculine sports.",
+          "Because *u* can never become *ue* in questions.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "In *JUE-go, JUE-gas, JUE-ga, JUE-gan* the stress falls on the stem, stretching *u* into *ue*. In *ju-GA-mos* and *ju-GÁIS* **the stress moves to the ending**, so the stem stays *jug-*. Saying 'plural forms never change stem' is a classic trap — *ellos juegan* IS plural and DOES change stem!",
+        difficulty: "challenge",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "Check *ellos juegan* — is that plural, and does it change stem?",
+          "Say *JUE-go* and *ju-GA-mos* aloud: where does the stress land in each word?",
+        ],
+        strategy: "Say it aloud",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q18",
+        question:
+          "Read the text.\n\n> Me llamo Mateo y vivo en Bilbao. Corro todos los días antes de desayunar porque es muy sano. Los martes y los jueves juego al baloncesto en el polideportivo. Una vez al mes hago vela con mi tío en la costa, pero casi nunca juego al golf porque me parece muy aburrido.\n\nWhich activity does Mateo do LEAST often?",
+        options: ["running", "basketball", "golf", "sailing"],
+        answerIndex: 2,
+        explanation:
+          "Mateo says *casi nunca juego al golf* ('I hardly ever play golf'), which is less frequent than sailing (*una vez al mes*), basketball (twice a week), and running (*todos los días*). Picking sailing is the trap if you overlook *casi nunca* at the end.",
+        difficulty: "challenge",
+        guideRef: "frequency",
+        hints: [
+          "Match each of the four sports to its frequency expression in the text.",
+          "Compare *una vez al mes* (once a month) with *casi nunca* (hardly ever).",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q19",
+        question:
+          "Read the text.\n\n> A mis padres les gustan mucho los deportes tranquilos: mi madre dice que el yoga es muy relajante y mi padre cree que la vela es sana. En cambio, a mí me encantan el baloncesto y el rugby porque son emocionantes. Lo único que odio es el atletismo: correr es demasiado agotador.\n\nWhich statement matches the text?",
+        options: [
+          "The writer's father thinks yoga is relaxing.",
+          "The writer hates athletics because running is too tiring.",
+          "The writer's parents love basketball and rugby.",
+          "The writer thinks sailing is boring.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*Lo único que odio es el atletismo: correr es demasiado agotador* confirms that **the writer hates athletics because running is too tiring**. Saying the father thinks yoga is relaxing is a sneaky swap — it is the *mother* who calls yoga relaxing, while the father praises sailing.",
+        difficulty: "challenge",
+        guideRef: "sports-opinions",
+        hints: [
+          "Check carefully who gives each opinion: *mi madre*, *mi padre*, or *a mí* (the writer).",
+          "Find *odio* and *agotador* in the final sentence.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m4-q20",
+        question:
+          "Read the chat.\n\n    **Sofía:** ¿Vamos a la piscina el domingo por la mañana?\n    **Tomás:** Lo siento, no puedo. Mis abuelos vienen a comer y tengo que ayudar en casa.\n    **Sofía:** ¡Qué pena! ¿Y el próximo sábado por la tarde?\n    **Tomás:** ¡Claro! Podemos hacer natación y luego jugar al pádel.\n    **Sofía:** ¡Qué buena idea! Quedamos a las cuatro en el polideportivo.\n\nWhy can't Tomás go swimming on Sunday morning?",
+        options: [
+          "Because he is going to play padel on Sunday.",
+          "Because he has to study for an exam.",
+          "Because he doesn't feel like going to the pool.",
+          "Because his grandparents are coming for lunch and he has to help at home.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Tomás replies *Mis abuelos vienen a comer y tengo que ayudar en casa* — **his grandparents are coming for lunch and he has to help at home**. Picking 'he has to study' is a trap for students who remember *tengo que estudiar* from the guide without reading the message; padel is planned for next Saturday afternoon.",
+        difficulty: "challenge",
+        guideRef: "sport-plans",
+        hints: [
+          "Find where Tomás says *Lo siento, no puedo.*",
+          "Read the very next sentence to find the real reason — don't mix up Sunday with next Saturday.",
+        ],
+        strategy: "Use context",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MCQ PAPER 5
+  // =========================================================================
+  {
+    id: "deportes-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "deportes-m5-q01",
+        question: "In Spanish, how is the *h* in *el hockey* pronounced?",
+        options: [
+          "It is completely silent, like in *hola*.",
+          "It sounds like the Spanish *j*.",
+          "It sounds like *ch* in *chocolate*.",
+          "It sounds like *k* in *kárate*.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "As a borrowed word, the *h* in *el hockey* **sounds like the Spanish *j*** (a breathy sound). Assuming it is silent is a common trap because native Spanish words like *hola* and *hacer* have a silent *h*.",
+        difficulty: "warmup",
+        guideRef: "sports-vocab",
+        hints: ["*Hockey* is an English loanword — Spanish keeps an audible sound for its *h*."],
+        strategy: "Say it aloud",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q02",
+        question: "Which sentence uses the 'safe' verb that works with ANY sport — whether it is a game or an activity?",
+        options: [
+          "Juego al tenis y juego a la natación.",
+          "Hago tenis y hago natación.",
+          "Nado el tenis y la natación.",
+          "Practico el tenis y practico natación.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "**Practicar** is the safe regular *-ar* verb that works with any sport: **Practico el tenis y practico natación.** *Juego a la natación* wrongly treats swimming as a ball game, and *hago tenis* wrongly treats tennis as a non-game activity.",
+        difficulty: "warmup",
+        guideRef: "jugar-hacer-practicar",
+        hints: ["Which of the three main sport verbs (*jugar, hacer, practicar*) can go with every sport?"],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q03",
+        question: "Which frequency phrase means the SAME as *todos los días*?",
+        options: ["cada día", "una vez al día", "casi nunca", "a menudo"],
+        answerIndex: 0,
+        explanation:
+          "**Cada día** ('each day / every day') means the same as *todos los días*. *A menudo* ('often') is less frequent, *una vez al día* means 'once a day', and *casi nunca* means 'hardly ever'.",
+        difficulty: "warmup",
+        guideRef: "frequency",
+        hints: ["*Cada* means 'each / every'."],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q04",
+        question: "Where does *No me gusta nada…* sit on the opinion ladder from strongest love to strongest hate?",
+        options: [
+          "Between *Me encanta…* and *Me gusta mucho…*",
+          "Between *Me gusta…* and *No me gusta…*",
+          "Between *No me gusta…* and *Odio…*",
+          "Even stronger than *Odio…*",
+        ],
+        answerIndex: 2,
+        explanation:
+          "The opinion ladder runs: *Me encanta > Me gusta mucho > Me gusta > No me gusta > No me gusta nada > Odio*, so **No me gusta nada** ('I don't like it at all') sits **between *No me gusta* and *Odio***. Treating *no me gusta nada* as milder than *no me gusta* or stronger than *odio* is a frequent mix-up.",
+        difficulty: "warmup",
+        guideRef: "sports-opinions",
+        hints: ["*No me gusta nada* means 'I don't like it at all' — stronger than *no me gusta*, softer than 'I hate'."],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q05",
+        question: "What does *¿A qué hora quedamos?* mean?",
+        options: [
+          "How long shall we play?",
+          "Where is the sports centre?",
+          "What time does the match finish?",
+          "What time shall we meet?",
+        ],
+        answerIndex: 3,
+        explanation:
+          "*Quedar* means 'to arrange to meet', so **¿A qué hora quedamos?** means **What time shall we meet?** (reply: *Quedamos a las diez*). Confusing *quedar* with 'to stay' or 'to finish' is a common trap when reading dialogue.",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "Look at *¿A qué hora?* — it asks 'At what time?'.",
+          "When making plans with friends, *quedar* means 'to arrange to meet'.",
+        ],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q06",
+        question: "Which noun ending is ALWAYS masculine in Spanish sports vocabulary?",
+        options: [
+          "*-ción* (as in *natación*)",
+          "*-ismo* (as in *ciclismo*)",
+          "*-a* (as in *gimnasia*)",
+          "*-ía* (as in *energía*)",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Words ending in **-ismo** (*el atletismo, el ciclismo*) come from a masculine Latin/Greek ending and are always masculine. Confusing *-ismo* with *-ción* (*la natación, la equitación*, always feminine) is a classic slip.",
+        difficulty: "core",
+        guideRef: "sports-vocab",
+        hints: [
+          "Test each ending with a sport you know: *___ natación*, *___ ciclismo*, *___ gimnasia*.",
+          "Which one takes *el*?",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q07",
+        question: "Complete: *Nosotros ___ atletismo en el colegio los viernes.*",
+        options: ["hacemos", "hacéis", "hago", "jugamos"],
+        answerIndex: 0,
+        explanation:
+          "Athletics is an activity (so use *hacer*, not *jugar*), and *nosotros* takes *-emos*: **hacemos**. Picking *jugamos* wrongly treats athletics as a ball game; picking *hacéis* mixes up *nosotros* ('we') with *vosotros* ('you all').",
+        difficulty: "core",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "First pick the right verb for athletics: *jugar* or *hacer*?",
+          "Then match the ending to *nosotros* (*-emos*).",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q08",
+        question: "Which phrase accurately says 'on Wednesdays' (every Wednesday) in Spanish?",
+        options: ["los miércoleses", "los miercoles", "los miércoles", "el miércoles"],
+        answerIndex: 2,
+        explanation:
+          "Days ending in *-s* stay unchanged in the plural, take plural *los* for a regular habit, and *miércoles* keeps its accent on the *é*: **los miércoles**. Adding *-es* (*los miércoleses*) is a classic trap, dropping the accent (*los miercoles*) loses spelling marks, and *el miércoles* means just one Wednesday.",
+        difficulty: "core",
+        guideRef: "frequency",
+        hints: [
+          "Days that already end in *-s* do not change their ending in the plural — only the article changes.",
+          "Check both the plural article (*los*) and the written accent on *miércoles*.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q09",
+        question: "Complete: *La equitación y la gimnasia son muy ___.* (difficult)",
+        options: ["difícil", "difíciles", "difícilas", "difícils"],
+        answerIndex: 1,
+        explanation:
+          "Adjectives ending in *-l* (*difícil, fácil*) do not change for gender, and form their plural by adding *-es*: **difíciles**. Inventing *difícilas* because both sports are feminine, or adding only *-s* (*difícils*), are two very common mistakes.",
+        difficulty: "core",
+        guideRef: "sports-opinions",
+        hints: [
+          "There are two sports (*son*), so you need the plural form.",
+          "How do adjectives ending in a consonant like *-l* form the plural?",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q10",
+        question: "Complete: *Nosotros ___ jugar al tenis esta tarde, pero no ___ porque llueve.* (want / can)",
+        options: [
+          "quieremos / puedemos",
+          "quieren / pueden",
+          "queremos / puedemos",
+          "queremos / podemos",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Both *querer* (e→ie) and *poder* (o→ue) are boot verbs, so *nosotros* sits outside the boot and keeps the original stem vowel: **queremos / podemos**. Writing *quieremos* or *puedemos* over-applies the boot change to *nosotros*.",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "Both *querer* and *poder* are boot verbs.",
+          "Is *nosotros* inside or outside the boot?",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q11",
+        question: "Which of these sports is written WITHOUT any spelling or accent mistake?",
+        options: ["el kárate", "el futbol", "la natacion", "el esqui"],
+        answerIndex: 0,
+        explanation:
+          "**El kárate** is spelt accurately with its accent on *ká-*. The other three all miss essential accents: *el fútbol*, *la natación* (every *-ción* word takes an accent on *ó*), and *el esquí* (stressed *-í*).",
+        difficulty: "core",
+        guideRef: "sports-vocab",
+        hints: [
+          "Remember the guide's accent checklist: *fútbol, bádminton, kárate, esquí, natación, equitación*.",
+          "Three of the words are missing an accent — spot the only complete spelling.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q12",
+        question: "Complete: *Mi hermana y yo ___ a la pelota en el jardín.*",
+        options: ["juegamos", "jugamos", "jugan", "hacemos"],
+        answerIndex: 1,
+        explanation:
+          "*Mi hermana y yo* = 'we' (*nosotros/as*), which is outside the boot of *jugar* → **jugamos** (and *a + la* stays *a la pelota*). Writing *juegamos* wrongly puts a stem change in *nosotros*; *hacemos* does not go with *a la pelota*.",
+        difficulty: "core",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "Replace *Mi hermana y yo* with one subject pronoun.",
+          "Remember whether that pronoun is inside or outside the boot of *jugar*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q13",
+        question: "Which sentence with *nunca* is GRAMMATICALLY WRONG?",
+        options: [
+          "Nunca hago equitación.",
+          "No hago nunca equitación.",
+          "Hago nunca equitación.",
+          "Mi padre nunca hace equitación.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "If *nunca* comes after the verb, *no* MUST go before the verb (*No hago nunca equitación*). **Hago nunca equitación** is missing that required *no*. A common trap is suspecting *Nunca hago equitación* — when *nunca* comes before the verb, it makes the sentence negative by itself.",
+        difficulty: "core",
+        guideRef: "frequency",
+        hints: [
+          "Check where *nunca* sits relative to the verb in each sentence.",
+          "Whenever *nunca* follows the verb, what warning word must appear before the verb?",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q14",
+        question: "Complete: *A nosotros ___ los deportes de invierno, sobre todo el esquí.*",
+        options: ["me gustan", "nos gusta", "les gustan", "nos gustan"],
+        answerIndex: 3,
+        explanation:
+          "*A nosotros* pairs with the pronoun *nos*, and the subject *los deportes de invierno* is plural, so **nos gustan**. Choosing *nos gusta* is a classic trap caused by looking at singular *el esquí* at the end instead of *los deportes de invierno* right after the verb.",
+        difficulty: "core",
+        guideRef: "sports-opinions",
+        hints: [
+          "Which pronoun goes with *A nosotros*? (*me, te, le, nos*)",
+          "Look straight after the gap: is *los deportes de invierno* singular or plural?",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q15",
+        question: "Which sentence correctly says 'I can't because I have to do my homework'?",
+        options: [
+          "No puedo porque tengo que hacer los deberes.",
+          "No puedo porque tengo hacer los deberes.",
+          "No podo porque tengo que hacer los deberes.",
+          "No puedo porque tengo que hago los deberes.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "*Poder* changes o→ue (*puedo*), and 'have to' requires **tengo que** + infinitive (*hacer*): **No puedo porque tengo que hacer los deberes.** Dropping *que* (*tengo hacer*), omitting o→ue (*podo*), or conjugating after *tengo que* (*tengo que hago*) are all classic exam slips.",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "Check the stem change in *poder* (*yo* form).",
+          "'Have to' is *tengo que* + infinitive — don't drop *que* and don't conjugate the second verb.",
+        ],
+        strategy: "Find the infinitive",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q16",
+        question: "Which of these Spanish nouns names a **sport** rather than a place or group of people?",
+        options: ["la piscina", "el polideportivo", "el patinaje", "el equipo"],
+        answerIndex: 2,
+        explanation:
+          "**El patinaje** is the sport of skating (*-aje* → masculine). *La piscina* is a swimming pool, *el polideportivo* is a sports centre, and *el equipo* is a team — confusing sports with sports venues is a frequent reading trap.",
+        difficulty: "challenge",
+        guideRef: "sports-vocab",
+        hints: [
+          "Translate each noun carefully: two are places where you do sport and one is a group of players.",
+          "Look for the *-aje* ending from the sports vocabulary table.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q17",
+        question: "Complete: *Yo ___ natación los lunes, pero mi amigo ___ en bici todos los días.*",
+        options: ["haco / monta", "juego / hace", "hago / monto", "hago / monta"],
+        answerIndex: 3,
+        explanation:
+          "*Hacer* has the irregular *yo* form **hago** (*hago natación*), and for *mi amigo* (*él*), *montar en bici* takes the *-a* ending: **monta**. Writing *haco* wrongly treats *hacer* as regular in the *yo* form, and *monto* keeps the *yo* ending for *mi amigo*.",
+        difficulty: "challenge",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "What is the irregular *yo* form of *hacer*? (Not *haco* or *hazo*!)",
+          "Change subject for the second half: *mi amigo* = he (*él*), so what ending does *montar* take?",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q18",
+        question: "Which sequence puts these four frequency expressions in order from **least often** to **most often**?",
+        options: [
+          "nunca → casi nunca → a veces → a menudo",
+          "nunca → a veces → casi nunca → a menudo",
+          "casi nunca → nunca → a menudo → a veces",
+          "a menudo → a veces → casi nunca → nunca",
+        ],
+        answerIndex: 0,
+        explanation:
+          "From least frequent to most frequent: **nunca** (never) → **casi nunca** (hardly ever) → **a veces** (sometimes) → **a menudo** (often). Reversing the direction (most to least) or placing *casi nunca* above *a veces* are common traps.",
+        difficulty: "challenge",
+        guideRef: "frequency",
+        hints: [
+          "Start with 0% ('never') on the left and climb upwards.",
+          "Check the difference between *casi nunca* ('hardly ever') and *a veces* ('sometimes').",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q19",
+        question:
+          "Read the text.\n\n> En nuestra familia todos somos bastante deportistas. A mi madre le interesa mucho el ciclismo porque dice que es sano. A mi hermana pequeña le encantan el tenis y el bádminton: juega muy bien. A mí me gusta nadar y correr, pero no me gusta nada el rugby porque es demasiado peligroso.\n\nWhich statement is TRUE about the text?",
+        options: [
+          "The writer hates swimming and running.",
+          "The text uses *me gustan* with *nadar y correr* because there are two activities.",
+          "The text uses *le encantan* for tennis and badminton because two singular nouns make a plural subject.",
+          "The writer's mother thinks rugby is healthy.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Two singular nouns (*el tenis y el bádminton*) act as a plural subject, so the verb is plural **le encantan**, whereas two infinitives (*nadar y correr*) stay singular (**me gusta**). Thinking *nadar y correr* takes *me gustan* is one of the trickiest *gustar* misconceptions.",
+        difficulty: "challenge",
+        guideRef: "sports-opinions",
+        hints: [
+          "Compare *le encantan el tenis y el bádminton* with *me gusta nadar y correr* in the text.",
+          "Check who talks about *ciclismo* (healthy) and who talks about *rugby* (dangerous).",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m5-q20",
+        question:
+          "Read Elena's diary note.\n\n> Esta semana estoy muy ocupada. El lunes y el miércoles juego al tenis en la pista de tenis del colegio. El viernes por la tarde no voy a hacer deporte porque tengo que estudiar para un examen de ciencias. ¡Pero en las vacaciones voy a ir a Valencia con mis primos y vamos a hacer vela todos los días!\n\nWhat is Elena going to do in the holidays?",
+        options: [
+          "She is going to play tennis at school every day.",
+          "She is going to go to Valencia and go sailing every day with her cousins.",
+          "She is going to study for a science exam in Valencia.",
+          "She is not going to do any sport during the holidays.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*En las vacaciones voy a ir a Valencia con mis primos y vamos a hacer vela todos los días* tells us **she is going to go to Valencia and go sailing every day with her cousins**. Choosing the science exam or not doing sport confuses Friday afternoon (*el viernes por la tarde*) with the holidays (*en las vacaciones*).",
+        difficulty: "challenge",
+        guideRef: "sport-plans",
+        hints: [
+          "Scan for the time phrase *en las vacaciones* ('in the holidays').",
+          "Don't mix up her plans for this week (*el lunes, el miércoles, el viernes*) with her holiday plan.",
+        ],
+        strategy: "Use the time phrase",
+      },
+    ],
+  },
+
+  // =========================================================================
+  // MCQ PAPER 6
+  // =========================================================================
+  {
+    id: "deportes-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "deportes-m6-q01",
+        question: "Why are English sport loanwords like *el fútbol*, *el tenis*, and *el hockey* masculine in Spanish?",
+        options: [
+          "Because they all end in *-o*.",
+          "Because every sport in Spanish is masculine.",
+          "Because they come from Latin feminine nouns.",
+          "Because they take the masculine gender of the general word *el deporte*.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Borrowed sport names had no Spanish gender ending of their own, so they adopted the gender of the category word **el deporte** (masculine). Saying 'every sport in Spanish is masculine' is a trap — *la natación, la equitación, la vela*, and *la gimnasia* are all feminine.",
+        difficulty: "warmup",
+        guideRef: "sports-vocab",
+        hints: ["What is the gender of the general word *el deporte*?"],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q02",
+        question: "Complete, speaking to one friend: *¿___ algún deporte en el colegio?*",
+        options: ["Practica", "Practicas", "Practicamos", "Practicáis"],
+        answerIndex: 1,
+        explanation:
+          "Speaking to one friend uses *tú*, and *practicar* is a regular *-ar* verb, so **Practicas** (*¿Practicas algún deporte?*). *Practica* is the *él/ella/usted* form, *practicamos* means 'we', and *practicáis* is for two or more friends (*vosotros*).",
+        difficulty: "warmup",
+        guideRef: "jugar-hacer-practicar",
+        hints: ["One friend = *tú*. What is the regular *-ar* ending for *tú*?"],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q03",
+        question: "Which phrase means 'twice a year'?",
+        options: [
+          "una vez al año",
+          "dos veces a la semana",
+          "dos veces al año",
+          "dos vez al año",
+        ],
+        answerIndex: 2,
+        explanation:
+          "'Twice' = *dos veces* (plural of *vez*, with *z → c*) and 'a year' = *al año* (*a + el año*): **dos veces al año**. Writing *dos vez* forgets to make *vez* plural, and *una vez al año* means 'once a year'.",
+        difficulty: "warmup",
+        guideRef: "frequency",
+        hints: ["Check both the number ('twice' = *dos veces*) and the time unit ('year' = *año*)."],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q04",
+        question: "Which intensifier means 'quite' in *El bádminton es ___ fácil*?",
+        options: ["bastante", "demasiado", "un poco", "muy"],
+        answerIndex: 0,
+        explanation:
+          "**Bastante** means 'quite' (*El bádminton es bastante fácil*). *Demasiado* means 'too', *un poco* means 'a bit', and *muy* means 'very' — mixing up *bastante* and *demasiado* is a common slip.",
+        difficulty: "warmup",
+        guideRef: "sports-opinions",
+        hints: ["Recall the four opinion intensifiers: *muy* (very), *bastante* (quite), *un poco* (a bit), *demasiado* (too)."],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q05",
+        question: "Which reply means 'What a good idea!' when accepting a friend's invitation?",
+        options: ["¡Sí, vale!", "¡Qué buena idea!", "¡Claro!", "Lo siento, no puedo."],
+        answerIndex: 1,
+        explanation:
+          "**¡Qué buena idea!** translates as 'What a good idea!'. *¡Sí, vale!* means 'Yes, OK!', *¡Claro!* means 'Of course!', and *Lo siento, no puedo* refuses the invitation.",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "Look for the Spanish cognate for 'idea'.",
+          "Rule out the refusal and the shorter 'OK / Of course' replies.",
+        ],
+        strategy: "Spot the cognate",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q06",
+        question: "Which sentence accurately translates 'Yoga is relaxing'?",
+        options: [
+          "Yoga es relajante.",
+          "La yoga es relajante.",
+          "El yoga es relajanta.",
+          "El yoga es relajante.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "*El yoga* is masculine even though it ends in *-a*, Spanish keeps the article for a sport in general, and *relajante* ends in *-e* so it never changes to *-a*: **El yoga es relajante.** Writing *La yoga* because of the *-a* ending or dropping *el* as in English are both classic traps.",
+        difficulty: "core",
+        guideRef: "sports-vocab",
+        hints: [
+          "Spanish keeps the article when talking about a sport in general — and remember the special gender of *yoga*.",
+          "Does an adjective ending in *-e* (*relajante*) ever change to *-a*?",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q07",
+        question: "Complete: *¿Vosotros ___ al voleibol en la playa?*",
+        options: ["juegáis", "jugais", "jugáis", "juegan"],
+        answerIndex: 2,
+        explanation:
+          "*Vosotros* sits outside the boot of *jugar* (so it keeps *u*, not *ue*) and requires an accent on *-áis*: **jugáis**. Writing *juegáis* over-applies the stem change, and *jugais* drops the compulsory accent.",
+        difficulty: "core",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "Is *vosotros* inside or outside the boot of *jugar*?",
+          "Check the written accent on the *vosotros* *-ar* ending.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q08",
+        question: "Which plural day phrase is formed CORRECTLY in Spanish?",
+        options: [
+          "los martes y los domingos",
+          "los marteses y los domingos",
+          "los martes y los domingo",
+          "en los martes y los domingos",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Days already ending in *-s* stay unchanged in the plural (*los martes*), while *sábado* and *domingo* add *-s* (*los domingos*), with no *en*: **los martes y los domingos**. Adding *-es* (*marteses*), forgetting *-s* on *domingos*, or inserting *en* are classic errors.",
+        difficulty: "core",
+        guideRef: "frequency",
+        hints: [
+          "Never use *en* for 'on' with days of the week.",
+          "Days ending in *-s* (*lunes, martes…*) don't change, whereas *sábado* and *domingo* add *-s*.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q09",
+        question: "Complete: *La natación es muy ___, pero el ciclismo es ___.* (tiring / healthy)",
+        options: [
+          "agotador / sano",
+          "agotadora / sana",
+          "agotador / sana",
+          "agotadora / sano",
+        ],
+        answerIndex: 3,
+        explanation:
+          "*La natación* is feminine, and *-or* adjectives add *-a* in the feminine → **agotadora**. *El ciclismo* is masculine (*-ismo*) → **sano**. Leaving *agotador* unchanged for a feminine sport is a frequent slip because *-e* and *-l* adjectives don't change.",
+        difficulty: "core",
+        guideRef: "sports-opinions",
+        hints: [
+          "Check the gender of *la natación* and *el ciclismo* separately.",
+          "Remember that *agotador* is an *-or* adjective: it DOES add *-a* for feminine.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q10",
+        question: "Complete, speaking to two friends in Spain using *poder*: *¿___ venir al polideportivo con nosotros?*",
+        options: ["Puedes", "Pueden", "Podéis", "Puedéis"],
+        answerIndex: 2,
+        explanation:
+          "Two friends in Spain = *vosotros*. Because *vosotros* sits outside the boot of *poder* (o→ue), the *o* stays *o*, and the *-er* ending is *-éis*: **Podéis**. Writing *Puedéis* wrongly puts the stem change into *vosotros*, and *Puedes* speaks to only one friend.",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "Speaking to two friends in Spain → *vosotros*.",
+          "*Poder* is a boot verb (o→ue), so does *vosotros* keep *o* or change to *ue*?",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q11",
+        question: "Which sentence uses the article accurately with *natación* in BOTH halves?",
+        options: [
+          "Me encanta natación y hago la natación los lunes.",
+          "Me encanta la natación y hago natación los lunes.",
+          "Me encanta natación y hago natación los lunes.",
+          "Me encanta el natación y hago natación los lunes.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "After *gustar / encantar* Spanish keeps the article (**Me encanta la natación**), while after *hacer* the article is usually dropped (**hago natación**). Dropping *la* after *me encanta* copies English ('I love swimming'), and *el natación* uses the wrong gender for a *-ción* noun.",
+        difficulty: "core",
+        guideRef: "sports-vocab",
+        hints: [
+          "After *me gusta / me encanta*, do you keep or drop the article?",
+          "After *hacer*, the article is usually dropped — and check the gender of *-ción*.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q12",
+        question: "In Spain — and in your exams — what is wrong with the sentence *Juego fútbol los viernes*?",
+        options: [
+          "*Jugar* needs *a* + the article, so it must be *Juego al fútbol*.",
+          "Football is an activity, not a game, so it must use *hago* instead of *juego*.",
+          "*Juego* should not have a stem change in the *yo* form.",
+          "*Los viernes* should be *los vierneses*.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Even though *juego fútbol* is heard in much of Latin America, in Spain and in exams *jugar* takes *a* + the article, and *a + el* contracts to *al*: **Juego al fútbol**. Football is definitely a ball game, so switching to *hago* would be wrong.",
+        difficulty: "core",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "Compare *Juego fútbol* with the guide's formula *jugar a + el/la/los + game*.",
+          "What tiny word is missing between *juego* and *fútbol*?",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q13",
+        question: "Which question asks 'How many times a week do you play tennis?'",
+        options: [
+          "¿Con qué frecuencia juegas al tenis?",
+          "¿Qué días juegas al tenis?",
+          "¿Cuántas vez a la semana juegas al tenis?",
+          "¿Cuántas veces a la semana juegas al tenis?",
+        ],
+        answerIndex: 3,
+        explanation:
+          "'How many times a week?' = **¿Cuántas veces a la semana juegas al tenis?** (*veces* is the feminine plural of *vez*, z→c). Leaving singular *vez* after *cuántas* (*cuántas vez*) breaks plural agreement, and *¿Con qué frecuencia…?* asks 'How often…?' rather than 'How many times a week?'.",
+        difficulty: "core",
+        guideRef: "frequency",
+        hints: [
+          "Distinguish 'How often?' (*¿Con qué frecuencia?*) from 'How many times a week?' (*¿Cuántas…?*).",
+          "After *cuántas* (plural), remember the plural of *vez*.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q14",
+        question: "Complete: *Me ___ mucho los deportes acuáticos, pero a mi padre solo le ___ el golf.*",
+        options: [
+          "interesa / interesan",
+          "interesan / interesa",
+          "intereso / interesa",
+          "interesan / interesan",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*Interesar* works just like *gustar*: plural *los deportes acuáticos* takes **interesan**, and singular *el golf* takes **interesa**. Choosing *intereso* wrongly conjugates the verb for *yo* instead of agreeing with the sport that interests you.",
+        difficulty: "core",
+        guideRef: "sports-opinions",
+        hints: [
+          "*Interesar* follows the exact same singular/plural rule as *gustar*.",
+          "Check the number of *los deportes acuáticos* (plural) and *el golf* (singular).",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q15",
+        question: "Complete the invitation to one friend: *¿___ hacer equitación conmigo este fin de semana?*",
+        options: ["Queres", "Quiero", "Quieres", "Queréis"],
+        answerIndex: 2,
+        explanation:
+          "*Querer* is an e→ie boot verb; speaking to one friend uses *tú* (inside the boot) → **Quieres**. *Queres* forgets the e→ie stem change, *quiero* means 'I want', and *queréis* addresses two or more friends (*vosotros*).",
+        difficulty: "core",
+        guideRef: "sport-plans",
+        hints: [
+          "One friend → *tú*. Is *tú* inside the boot of *querer* (e→ie)?",
+          "Match the *-er* verb ending for *tú* (*-es*).",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q16",
+        question:
+          "Read these three clues for a sport:\n\n- It is feminine.\n- It ends in *-ción* with an accent on the *ó*.\n- Its own verb phrase is *montar a caballo*.\n\nWhich sport is it?",
+        options: ["la equitación", "la natación", "la gimnasia", "la vela"],
+        answerIndex: 0,
+        explanation:
+          "**La equitación** (horse riding) matches all three clues: feminine, ends in *-ción*, and pairs with *montar a caballo*. *La natación* is a tempting trap because it also fits the first two clues, but its verb is *nadar*, not *montar a caballo*.",
+        difficulty: "challenge",
+        guideRef: "sports-vocab",
+        hints: [
+          "Use the *-ción* clue to narrow it down to two sports.",
+          "Check what *montar a caballo* means.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q17",
+        question: "A friend asks: *¿Qué deportes practican tus primos?* Which reply uses the right person AND verb-sport match?",
+        options: [
+          "Juegan al ciclismo y hacen tenis.",
+          "Juga al pádel y hace gimnasia.",
+          "Juegan al pádel y hacen gimnasia.",
+          "Jugamos al pádel y hacemos gimnasia.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "*Tus primos* = 'they' (*ellos*), so you need **juegan** (u→ue) with *al pádel* (a game) and **hacen** with *gimnasia* (an activity): **Juegan al pádel y hacen gimnasia.** *Jugamos / hacemos* switches to 'we'; *juegan al ciclismo y hacen tenis* swaps the two verbs; and *juga / hace* is singular and misses the stem change.",
+        difficulty: "challenge",
+        guideRef: "jugar-hacer-practicar",
+        hints: [
+          "Who is the question about? *Tus primos* = 'they' (*ellos*).",
+          "Check that each sport has the right verb: *jugar a* for games, *hacer* for activities.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q18",
+        question:
+          "Read the text.\n\n> Me llamo Nuria y vivo en Zaragoza. Entre semana solo corro los miércoles antes del colegio. Los sábados hago gimnasia por la mañana y juego al tenis por la tarde con mi amiga Clara. Los domingos nunca hago deporte porque descanso con mi familia.\n\nWhich statement accurately describes Nuria's routine?",
+        options: [
+          "She runs every morning before school.",
+          "She plays tennis on Sunday afternoons.",
+          "She does sport four times a week.",
+          "She does two different sports on Saturdays and never does sport on Sundays.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "On Saturdays (*los sábados*) Nuria does gymnastics in the morning AND tennis in the afternoon (two different sports), and on Sundays she never does sport (*nunca hago deporte*). Saying she does sport four times a week is a counting trap — Wednesday running + Saturday gymnastics + Saturday tennis = three sessions.",
+        difficulty: "challenge",
+        guideRef: "frequency",
+        hints: [
+          "List every day mentioned in the text and what Nuria does on each one.",
+          "Count carefully: *solo corro los miércoles* means she runs ONLY on Wednesdays, not every day.",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q19",
+        question:
+          "Read the text.\n\n> En mi clase hablamos sobre el deporte. A casi todos les encanta el fútbol porque dicen que es emocionante, pero a Hugo no le gusta nada: prefiere el kárate porque es difícil y sano. A Paula le parece aburrido el kárate; su deporte preferido es la vela porque para ella es muy relajante.\n\nWho prefers a sport because it is difficult and healthy?",
+        options: ["Hugo", "Paula", "almost everyone in the class", "the writer"],
+        answerIndex: 0,
+        explanation:
+          "*Hugo… prefiere el kárate porque es difícil y sano* — **Hugo** prefers karate for being difficult and healthy. Choosing Paula is the distractor trap: Paula is in the next sentence talking about karate too, but she calls it boring (*aburrido*) and prefers sailing.",
+        difficulty: "challenge",
+        guideRef: "sports-opinions",
+        hints: [
+          "Locate *difícil y sano* in the text.",
+          "Trace back to the name at the start of that sentence — don't jump ahead to Paula's sentence.",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "deportes-m6-q20",
+        question:
+          "Read the message.\n\n> ¡Hola, Dani! Normalmente los sábados monto en bici con mi padre, pero el próximo sábado no vamos a hacer ciclismo porque mi padre trabaja. Por eso voy a ir al polideportivo con mi hermano para jugar al baloncesto a las once. ¿Quieres venir? Si puedes, quedamos en la puerta a las once menos cuarto.\n\nWhen and where does the writer suggest meeting Dani?",
+        options: [
+          "At eleven o'clock on the football pitch",
+          "At quarter to eleven at the sports centre entrance",
+          "Next Saturday morning to go cycling",
+          "At quarter past eleven at Dani's house",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*Quedamos en la puerta a las once menos cuarto* means **at quarter to eleven at the entrance** (of *el polideportivo*, the sports centre). Picking 'at eleven o'clock' mixes up the basketball start time (*a las once*) with the earlier meeting time (*a las once menos cuarto*), and they are NOT going cycling because the dad is working.",
+        difficulty: "challenge",
+        guideRef: "sport-plans",
+        hints: [
+          "Find *quedamos* in the final sentence to get the exact meeting place and time.",
+          "Notice *menos cuarto* = quarter TO (10:45), earlier than the 11:00 game.",
+        ],
+        strategy: "Use the time phrase",
       },
     ],
   },

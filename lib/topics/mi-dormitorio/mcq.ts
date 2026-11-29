@@ -232,6 +232,102 @@ export const mcqPapers: Paper[] = [
         ],
         strategy: "Use context",
       },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m1-q16",
+        question: "What is the plural of *el póster*?",
+        options: ["los posteres", "las pósteres", "los pósters", "los pósteres"],
+        answerIndex: 3,
+        explanation:
+          "*El póster* ends in a consonant, so it adds **-es** and **keeps** its written accent: **los pósteres**. Many learners drop the accent (*los posteres*) by over-applying the *televisión → televisiones* rule, or copy the English plural (*los pósters*). Because *el póster* is masculine, the plural article is *los*, not *las*.",
+        difficulty: "core",
+        guideRef: "furniture",
+        hints: [
+          "*Póster* ends in a consonant — what ending do Spanish nouns add after a consonant?",
+          "Unlike *televisión*, *póster* keeps its written accent in the plural.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m1-q17",
+        question: "Your bookcase is to the left of the desk. Which sentence says this correctly?",
+        options: [
+          "La estantería está a la izquierda de el escritorio.",
+          "La estantería está a la izquierda de la escritorio.",
+          "La estantería está a la izquierda del escritorio.",
+          "La estantería es a la izquierda del escritorio.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Location uses *está*, 'to the left of' is *a la izquierda de*, and *de + el escritorio* contracts to **del escritorio**. Common traps are leaving *de el* uncontracted, using *de la* with a masculine noun, or using *es* (*ser*) instead of *está* (*estar*) for location.",
+        difficulty: "core",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "Check the verb first: location always uses *estar*.",
+          "*Escritorio* is masculine (*el escritorio*), so what happens to *de + el*?",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m1-q18",
+        question: "Complete the sentence:\n\n    Mi ropa ___ en el armario.",
+        options: ["está", "están", "hay", "es"],
+        answerIndex: 0,
+        explanation:
+          "In Spanish, *la ropa* ('clothes') is **singular**, so it takes the singular location verb **está**: *Mi ropa está en el armario.* A very common trap is choosing *están* because 'clothes' is plural in English; *es* is wrong for location, and *hay* cannot follow a possessive like *mi ropa*.",
+        difficulty: "core",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Look at the possessive *mi* (not *mis*): is *ropa* singular or plural in Spanish?",
+          "We are saying **where** specific clothes are — choose the matching form of *estar*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m1-q19",
+        question: "Which sentence uses Spanish accents accurately?",
+        options: [
+          "Tú dormitorio es moderno, pero mi cama es más cómoda.",
+          "Tu dormitorio es moderno, pero mí cama es más cómoda.",
+          "Tu dormitorio es moderno, pero mi cama es más comoda.",
+          "Tu dormitorio es moderno, pero mi cama es más cómoda.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "The possessives *tu* ('your') and *mi* ('my') have **no** written accent, while *más* ('more') and *cómoda* ('comfortable') both require one: **Tu dormitorio es moderno, pero mi cama es más cómoda.** Students often slip into *tú* ('you') or *mí* ('me') before a noun, or forget the accent on *cómoda*.",
+        difficulty: "challenge",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Compare *tu* (your) vs *tú* (you), and *mi* (my) vs *mí* (me).",
+          "Check whether the adjective *cómoda* also needs a written accent.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m1-q20",
+        question: "Choose the best Spanish translation:\n\n    My bedroom is tidier than my brother's bedroom.",
+        options: [
+          "Mi dormitorio es más ordenado que el dormitorio de mi hermano.",
+          "Mi dormitorio está más ordenado que el dormitorio de mi hermano.",
+          "Mi dormitorio está más ordenado que mi hermano's dormitorio.",
+          "Mi dormitorio está más ordenada que el dormitorio de mi hermano.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "A room's tidiness (*ordenado*) is a changeable state, so Spanish uses **estar**: *está más ordenado que*, and 'my brother's bedroom' is *el dormitorio de mi hermano* (no *'s* in Spanish). A frequent trap is using *es* instead of *está* with *ordenado*, copying English *'s*, or making *ordenada* feminine when *dormitorio* is masculine.",
+        difficulty: "challenge",
+        guideRef: "describing-my-room",
+        hints: [
+          "Tidiness is a temporary state of a room — does that use *ser* or *estar*?",
+          "Spanish has no apostrophe *s*: how do you express 'my brother's bedroom'?",
+          "Check that *ordenado* agrees with masculine *el dormitorio*.",
+        ],
+        strategy: "Eliminate options",
+      },
     ],
   },
 
@@ -456,6 +552,103 @@ export const mcqPapers: Paper[] = [
         guideRef: "colours-and-possessives",
         hints: ["*Su* has several meanings.", "How many people own this bedroom?"],
         strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m2-q16",
+        question: "What is the plural of *la luz* (the light)?",
+        options: ["las luzes", "las luzs", "las luces", "los luces"],
+        answerIndex: 2,
+        explanation:
+          "Nouns ending in **-z** change *-z* to **-ces** in the plural, and *la* becomes *las*: **las luces**. Learners commonly write *las luzes* by simply adding *-es*, forget the consonant plural rule (*las luzs*), or switch to masculine *los*.",
+        difficulty: "core",
+        guideRef: "furniture",
+        hints: [
+          "Look at the final letter of *luz* — *-z* follows a special plural spelling rule.",
+          "Keep the article feminine (*la* → *las*).",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m2-q17",
+        question: "Complete the sentence:\n\n    La cómoda está ___ el armario y la puerta.",
+        options: ["entre", "entre de", "entre del", "al lado"],
+        answerIndex: 0,
+        explanation:
+          "'Between … and …' is **entre … y …**, with **no** *de*: *La cómoda está entre el armario y la puerta.* Because most other prepositions of place end in *de* (*al lado de, delante de*), learners frequently fall into the trap of writing *entre de* or *entre del*. *Al lado* needs *de* and only links to one item, not two joined by *y*.",
+        difficulty: "core",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "There are two landmarks joined by *y* ('and') — which preposition pairs with *y*?",
+          "Unlike *delante de* or *debajo de*, this preposition never takes *de*.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m2-q18",
+        question:
+          "Choose the pair of verbs that correctly completes this short description:\n\n    En mi habitación (1) ___ una alfombra roja. La alfombra (2) ___ delante del sofá.",
+        options: [
+          "(1) está … (2) hay",
+          "(1) hay … (2) es",
+          "(1) es … (2) está",
+          "(1) hay … (2) está",
+        ],
+        answerIndex: 3,
+        explanation:
+          "The sentence first introduces a brand-new item with *una* → **hay**, then locates that now-known item (*la alfombra*) → **está**. Common traps are swapping *hay* and *está*, or using *es* (*ser*) instead of *está* (*estar*) to give the rug's location.",
+        difficulty: "challenge",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Look at the article in each sentence: *una alfombra* (new information) vs *la alfombra* (already known).",
+          "Which verb introduces existence, and which verb gives location?",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m2-q19",
+        question: "Which phrase correctly translates 'some orange cushions'?",
+        options: [
+          "unos cojínes de color naranja",
+          "unos cojines de color naranja",
+          "unas cojines de color naranja",
+          "unos de color naranja cojines",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*El cojín* is masculine and **loses** its accent in the plural (*unos cojines*), and *de color naranja* goes **after** the noun without changing: **unos cojines de color naranja**. Watch out for the traps of keeping the accent (*cojínes*), using feminine *unas*, or putting the colour phrase before the noun.",
+        difficulty: "challenge",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "*El cojín* is masculine — what happens to its written accent when you add *-es*?",
+          "Remember where colour expressions go relative to the noun.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m2-q20",
+        question:
+          "Mateo wants to tell his penfriend what he is going to change in his bedroom next month. Which sentence correctly translates 'In the future I am going to paint the walls green'?",
+        options: [
+          "En el futuro voy pintar las paredes de verde.",
+          "En el futuro voy a pinto las paredes de verde.",
+          "En el futuro voy a pintar las paredes de verde.",
+          "En el futuro vas a pintar las paredes de verde.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "The near future uses *ir* conjugated (*voy* for 'I') + **a** + infinitive (*pintar*): **En el futuro voy a pintar las paredes de verde.** Learners often drop the required *a* (*voy pintar*), conjugate the second verb (*voy a pinto*), or choose the *tú* form (*vas*) instead of *yo* (*voy*).",
+        difficulty: "challenge",
+        guideRef: "describing-my-room",
+        hints: [
+          "What is the formula for the immediate future ('I am going to…')?",
+          "Check the *yo* form of *ir*, the linking preposition *a*, and that the second verb stays in the infinitive.",
+        ],
+        strategy: "Find the infinitive",
       },
     ],
   },
@@ -704,6 +897,1227 @@ export const mcqPapers: Paper[] = [
           "Who says it's the worst room — Zara or someone else?",
           "What does *A mí no me importa* mean?",
           "What does she see from her bed, and how does *¡Por fin!* sound?",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m3-q16",
+        question:
+          "A friend from Mexico mentions *la recámara* and *la computadora*. Which Spanish words used in Spain match these two items?",
+        options: [
+          "la cámara y el móvil",
+          "el dormitorio y el ordenador",
+          "la estantería y la televisión",
+          "el armario y el escritorio",
+        ],
+        answerIndex: 1,
+        explanation:
+          "In Mexico, a bedroom is often called *la recámara* (= *el dormitorio* or *la habitación* in Spain) and a computer is *la computadora* (= *el ordenador* in Spain). A classic false-friend trap is confusing *la recámara* with *la cámara* ('camera').",
+        difficulty: "core",
+        guideRef: "furniture",
+        hints: [
+          "Look closely at *la computadora* — that cognate gives away the second item immediately.",
+          "Don't be misled by the false friend *cámara*: *la recámara* is a room in the house.",
+        ],
+        strategy: "Spot the cognate",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m3-q17",
+        question: "Complete the sentence:\n\n    El espejo está a la derecha ___ cortinas.",
+        options: ["de las", "del", "de la", "de los"],
+        answerIndex: 0,
+        explanation:
+          "*Cortinas* is feminine plural (*las cortinas*), and *de + las* never contracts: **a la derecha de las cortinas**. Learners often over-use *del* after every place preposition, or forget to match plural *cortinas* with plural *las* instead of singular *la*.",
+        difficulty: "core",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "What is the gender and number of *cortinas*?",
+          "Remember that only *de + el* contracts; *de la, de los, de las* never change.",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m3-q18",
+        question:
+          "Your mum calls up the stairs to you and your sister in Spain:\n\n    ¡Chicas! ¿Dónde ___?\n\nWhich form of *estar* completes her question?",
+        options: ["estás", "estamos", "estáis", "están"],
+        answerIndex: 2,
+        explanation:
+          "Speaking directly to two daughters in Spain uses *vosotros / vosotras*, whose present-tense form of *estar* is **estáis** (with an accent on *á*). *Estás* is singular *tú*, *estamos* means 'we are', and *están* is 'they are' (or polite plural *ustedes*).",
+        difficulty: "challenge",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "She is talking directly to **more than one** person in Spain — which subject pronoun is that?",
+          "Check the *vosotros/vosotras* ending of *estar* and watch the written accent.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m3-q19",
+        question:
+          "A teacher in Spain speaks to two brothers who share a room. How does she ask 'Where are your desks?' using *vosotros*?",
+        options: [
+          "¿Dónde están vuestras escritorios?",
+          "¿Dónde están vuestros escritorios?",
+          "¿Dónde está vuestros escritorios?",
+          "¿Dónde están vuestro escritorios?",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*Vuestro* agrees in gender and number with the **thing owned**: *escritorios* is masculine plural, so **vuestros escritorios**, and a plural subject takes **están**. Common traps are using singular *está* or *vuestro*, or picking feminine *vuestras*.",
+        difficulty: "challenge",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Like *nuestro*, *vuestro* changes for both gender and number of the noun after it.",
+          "Check that the verb *estar* also agrees with plural *escritorios*.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m3-q20",
+        question:
+          "Read the text.\n\n> Soy Álvaro y vivo en Córdoba. En agosto hace mucho calor, así que por la tarde mi madre siempre baja las persianas de mi habitación. Así el dormitorio está oscuro pero fresco, y puedo estudiar tranquilo en mi escritorio.\n\n(*fresco* = cool)\n\nWhy does Álvaro's mother lower the *persianas* in the afternoon?",
+        options: [
+          "To keep the bedroom shaded and cool during the summer heat.",
+          "Because the curtains are broken and need replacing.",
+          "So Álvaro can go to sleep early in the afternoon.",
+          "Because there is too much noise outside his desk.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "The text explains *En agosto hace mucho calor, así que… baja las persianas… Así el dormitorio está oscuro pero fresco* — Spanish roller shutters (*persianas*) keep the summer heat out so the room stays cool. Álvaro uses the cool room to study (*puedo estudiar*), not to sleep.",
+        difficulty: "challenge",
+        guideRef: "describing-my-room",
+        hints: [
+          "Look at the cause (*hace mucho calor*) linked by *así que* ('so').",
+          "What does *oscuro pero fresco* tell you about the result, and what does Álvaro do afterwards?",
+        ],
+        strategy: "Use context",
+      },
+    ],
+  },
+
+  // ============================== MCQ Paper 4 ==============================
+  {
+    id: "mi-dormitorio-m4",
+    title: "MCQ Paper 4",
+    questions: [
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q01",
+        question: "What does *el ventilador* mean?",
+        options: ["the window", "the fan", "the curtain", "the air conditioning"],
+        answerIndex: 1,
+        explanation:
+          "*El ventilador* is the fan (linked to English 'ventilator'). Don't confuse it with *la ventana* ('window'), which looks similar at the start; 'air conditioning' is *el aire acondicionado* and 'curtain' is *la cortina*.",
+        difficulty: "warmup",
+        guideRef: "furniture",
+        hints: ["Think of the English word 'ventilate' — it circulates air in a hot room."],
+        strategy: "Spot the cognate",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q02",
+        question: "What is the opposite of *cerca de*?",
+        options: ["detrás de", "debajo de", "enfrente de", "lejos de"],
+        answerIndex: 3,
+        explanation:
+          "*Cerca de* means 'near / close to', so its opposite is **lejos de** ('far from'). *Detrás de* means 'behind', *debajo de* means 'under', and *enfrente de* means 'opposite / facing'.",
+        difficulty: "warmup",
+        guideRef: "prepositions-of-place",
+        hints: ["*Cerca de* = near — which phrase means 'far from'?"],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q03",
+        question: "Complete the sentence:\n\n    ___ muchos libros en la estantería.",
+        options: ["Hay", "Están", "Son", "Tienen"],
+        answerIndex: 0,
+        explanation:
+          "**Hay** means both 'there is' and 'there are' and pairs with *muchos/muchas* to say something exists: *Hay muchos libros en la estantería.* A common trap is picking *están* because *muchos libros* is plural, but *hay* never changes for plural.",
+        difficulty: "warmup",
+        guideRef: "hay-vs-esta",
+        hints: ["'There are lots of books' — does 'there are' change to a plural form in Spanish?"],
+        strategy: "Translate back to check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q04",
+        question: "What does the colour *morado* mean in English?",
+        options: ["brown", "orange", "purple", "grey"],
+        answerIndex: 2,
+        explanation:
+          "*Morado* means **purple** (and agrees like an *-o* colour: *morado, morada, morados, moradas*). Learners sometimes confuse it with *marrón* ('brown') because both start with *m-*; 'orange' is *naranja* and 'grey' is *gris*.",
+        difficulty: "warmup",
+        guideRef: "colours-and-possessives",
+        hints: ["Don't confuse it with *marrón* (brown) — it's the colour of blackberries (*moras*)."],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q05",
+        question: "Which connective means 'however' when contrasting two ideas about your bedroom?",
+        options: ["además", "sin embargo", "ya que", "también"],
+        answerIndex: 1,
+        explanation:
+          "**Sin embargo** means 'however' (e.g. *Me encanta mi dormitorio; sin embargo, es un poco pequeño*). A common trap is mixing up upgrade connectives: *además* means 'what's more / furthermore', *ya que* means 'because / since', and *también* means 'also'.",
+        difficulty: "warmup",
+        guideRef: "describing-my-room",
+        hints: ["It introduces a contrast, a bit stronger than *pero* ('but')."],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q06",
+        question: "Which of these bedroom nouns takes the feminine article *la*?",
+        options: ["ordenador", "sofá", "ventilador", "habitación"],
+        answerIndex: 3,
+        explanation:
+          "Nouns ending in **-ión** are nearly always feminine: **la habitación**. Nouns ending in *-or* (*el ordenador, el ventilador*) are usually masculine, and *el sofá* is the famous masculine exception ending in *-a*.",
+        difficulty: "core",
+        guideRef: "furniture",
+        hints: [
+          "Use the gender-detective rules for word endings (*-or* vs *-ión*).",
+          "Watch out for the masculine exception that ends in *-á*.",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q07",
+        question: "What is the plural of *la pared* (the wall)?",
+        options: ["las paredes", "las pareds", "los paredes", "las paredas"],
+        answerIndex: 0,
+        explanation:
+          "*Pared* ends in a consonant (*-d*), so it adds **-es**, and feminine *la* becomes *las*: **las paredes**. A frequent exam mistake is writing *las pareds* by adding only *-s*, or changing the article to masculine *los*.",
+        difficulty: "core",
+        guideRef: "furniture",
+        hints: [
+          "Does *pared* end in a vowel or a consonant?",
+          "Keep the noun's original gender when making the article plural.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q08",
+        question: "Your clothes are inside the wardrobe. Which sentence describes this naturally?",
+        options: [
+          "La ropa está encima del armario.",
+          "La ropa está debajo del armario.",
+          "La ropa está en el armario.",
+          "La ropa está delante del armario.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "**En** is the all-rounder meaning 'in' or 'on': **La ropa está en el armario.** Writing *encima del armario* is a common trap — *encima de* specifically stresses 'on top of' (resting on the roof of the wardrobe), not inside it.",
+        difficulty: "core",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "Think about the exact difference between *en* ('in / on') and *encima de* ('on top of').",
+          "Where do clothes normally hang — on top of, under, in front of, or inside?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q09",
+        question:
+          "Read the text.\n\n> Me llamo Nadia y vivo en Valencia. Mi habitación es pequeña pero muy luminosa porque tiene dos ventanas grandes. Hay una cama, una cómoda blanca y una estantería llena de novelas. No hay escritorio, así que estudio en el salón. Lo mejor es mi alfombra morada delante de la cama.\n\nWhich piece of furniture is missing from Nadia's bedroom?",
+        options: ["a chest of drawers", "a desk", "a bookcase", "a rug"],
+        answerIndex: 1,
+        explanation:
+          "The text states *No hay escritorio, así que estudio en el salón* — there is no desk, so she studies in the living room. She *does* have a white chest of drawers (*una cómoda blanca*), a bookcase (*una estantería*) and a purple rug (*mi alfombra morada*).",
+        difficulty: "core",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Look for the negative expression *no hay* in the passage.",
+          "Check what *escritorio* means and why she studies in *el salón*.",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q10",
+        question: "How do you say 'two yellow bedside tables' in Spanish?",
+        options: [
+          "dos mesitas de noche amarillas",
+          "dos mesitas de noche amarillos",
+          "dos mesita de noche amarillas",
+          "dos amarillas mesitas de noche",
+        ],
+        answerIndex: 0,
+        explanation:
+          "*La mesita de noche* is feminine and pluralises to *mesitas de noche*, with the colour placed **after** the whole noun phrase in feminine plural: **dos mesitas de noche amarillas**. Common traps are using masculine *amarillos*, forgetting the plural *-s* on *mesitas*, or using English word order (*amarillas mesitas de noche*).",
+        difficulty: "core",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Make *la mesita de noche* plural: which word takes the *-s*?",
+          "Put the colour after the full noun phrase and make it feminine plural.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q11",
+        question:
+          "You ask a close friend where their trainers are:\n\n    ¿Dónde están ___ zapatillas?\n\nWhich word completes the question?",
+        options: ["tu", "tú", "tus", "tús"],
+        answerIndex: 2,
+        explanation:
+          "Possessive adjectives agree with the **thing owned**: *zapatillas* is plural, so informal 'your' must be **tus** (with no accent). Learners often write singular *tu* because there is only one friend, or mistakenly add an accent (*tú* = 'you'; *tús* does not exist).",
+        difficulty: "core",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Is *zapatillas* singular or plural?",
+          "Remember that possessive *tu/tus* never carries a written accent.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q12",
+        question: "Complete the sentence:\n\n    Mi escritorio está enfrente ___ puerta.",
+        options: ["del", "de el", "de las", "de la"],
+        answerIndex: 3,
+        explanation:
+          "*La puerta* is feminine singular, and *de + la* never contracts: **enfrente de la puerta**. A frequent exam slip is writing *del* automatically after every preposition, forgetting that *del* is strictly *de + el*.",
+        difficulty: "core",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "Is *puerta* masculine or feminine, singular or plural?",
+          "Does *de + la* contract?",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q13",
+        question: "Complete the sentence:\n\n    Mis primos ___ un dormitorio muy grande.",
+        options: ["comparte", "comparten", "compartimos", "comparto"],
+        answerIndex: 1,
+        explanation:
+          "*Mis primos* ('my cousins') = *ellos*, and *compartir* is a regular *-ir* verb → stem *compart-* + *-en* = **comparten**. *Comparte* is singular ('he/she shares'), *compartimos* is 'we share', and *comparto* is 'I share'.",
+        difficulty: "core",
+        guideRef: "describing-my-room",
+        hints: [
+          "Who is doing the sharing — *yo*, *él*, *nosotros* or *ellos*?",
+          "Match the regular *-ir* ending to *ellos*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q14",
+        question: "You want to ask your friend 'Where are my posters?' Which question is correct?",
+        options: [
+          "¿Dónde están mis pósteres?",
+          "¿Dónde está mis pósteres?",
+          "¿Qué hay mis pósteres?",
+          "¿Dónde son mis pósteres?",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Asking for the location of known plural items (*mis pósteres*) requires *¿Dónde…?* + plural *estar*: **¿Dónde están mis pósteres?** Common traps are using singular *está*, using *son* (*ser*) for location, or using *¿Qué hay…?* (which asks 'what is there?').",
+        difficulty: "core",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Choose the question word for 'Where?' and the verb for location.",
+          "Check whether *mis pósteres* is singular or plural.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q15",
+        question:
+          "Read the text.\n\n> Hola, soy Tomás y vivo en Argentina. Mi cuarto es bastante ordenado y tranquilo. Tengo mi propio dormitorio: no comparto con nadie. Encima del escritorio está mi computadora nueva y al lado hay una planta verde. Me gusta mucho mi cuarto ya que puedo leer sin ruido.\n\n(*nadie* = anyone; *sin ruido* = without noise)\n\nWhy does Tomás like his bedroom?",
+        options: [
+          "Because he shares it with his brother.",
+          "Because it is the largest room in the flat.",
+          "Because there is a television next to his bed.",
+          "Because it is peaceful and he can read without noise.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Tomás writes *Me gusta mucho mi cuarto ya que puedo leer sin ruido* — *ya que* introduces his reason ('because / since I can read without noise'), matching *tranquilo*. Note the Latin American words *cuarto* ('bedroom') and *computadora* ('computer'); he explicitly says *no comparto con nadie*.",
+        difficulty: "core",
+        guideRef: "describing-my-room",
+        hints: [
+          "Find his opinion (*Me gusta mucho…*) and read the linking phrase *ya que* ('because').",
+          "Check what *tranquilo* and *sin ruido* mean together.",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q16",
+        question: "Which pair of plurals follows Spanish written-accent rules **correctly**?",
+        options: [
+          "el cojín → los cojínes; el póster → los pósteres",
+          "el cojín → los cojines; el póster → los posteres",
+          "el cojín → los cojines; el póster → los pósteres",
+          "el cojín → los cojins; el póster → los pósters",
+        ],
+        answerIndex: 2,
+        explanation:
+          "Both nouns end in a consonant and add *-es*. In *los cojines*, the stressed *-ji-* is now second-to-last, so the accent **drops**; in *los pósteres*, the stress stays on the third-to-last syllable (*pós-*), so the accent **stays**. Learners frequently drop *both* accents or keep *both*.",
+        difficulty: "challenge",
+        guideRef: "furniture",
+        hints: [
+          "First eliminate any option that doesn't add *-es* after a consonant.",
+          "Say *cojines* and *pósteres* aloud: one loses its written accent, while the other keeps it.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q17",
+        question:
+          "Read the clues about Elena's bedroom layout:\n\n> En el dormitorio de Elena, la cama está contra la pared del norte. La mesita de noche está a la derecha de la cama. El armario está a la izquierda de la cama, y la ventana está enfrente de la cama.\n\n(*contra* = against)\n\nWhich statement MUST be true?",
+        options: [
+          "The window is right next to the bed.",
+          "The bed is between the wardrobe and the bedside table.",
+          "The wardrobe is opposite the bed.",
+          "The bedside table is behind the bed.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "With the wardrobe (*el armario*) to the left of the bed and the bedside table (*la mesita de noche*) to its right, the bed sits **between** them (*entre el armario y la mesita de noche*). The window is *enfrente de* (opposite across the room), not right next to the bed.",
+        difficulty: "challenge",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "Sketch the room quickly: put *la cama* along the top wall.",
+          "Place *la mesita de noche* on the right and *el armario* on the left — what is in the middle?",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q18",
+        question: "A student wrote four sentences about her room. Which ONE is completely correct?",
+        options: [
+          "No hay televisión, pero mi portátil está encima de la cómoda.",
+          "No hay la televisión, pero mi portátil está encima de la cómoda.",
+          "No hay televisión, pero mi portátil es encima de la cómoda.",
+          "No está televisión, pero hay mi portátil encima de la cómoda.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "*No hay televisión* drops the article after *no hay*, and *mi portátil está encima de la cómoda* uses *estar* to locate a specific possessed item. The distractors show three classic mistakes: adding *la* after *no hay*, using *es* (*ser*) for location, and swapping *está* and *hay*.",
+        difficulty: "challenge",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Check the first half: how do you say 'there isn't a TV' without an extra article?",
+          "Check the second half: specific object (*mi portátil*) + location → which verb?",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q19",
+        question:
+          "Complete the sentence with the correct forms of *nuestro*:\n\n    ___ estanterías son nuevas, pero ___ espejos son viejos.",
+        options: [
+          "Nuestros … nuestros",
+          "Nuestras … nuestras",
+          "Nuestra … nuestro",
+          "Nuestras … nuestros",
+        ],
+        answerIndex: 3,
+        explanation:
+          "*Nuestro* agrees in both gender and number with the **thing owned**: *estanterías* is feminine plural → **Nuestras**, and *espejos* is masculine plural → **nuestros**. Learners often forget the plural *-s* (*nuestra/nuestro*) or use the same gender for both gaps.",
+        difficulty: "challenge",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Find the gender and number of *estanterías*, then of *espejos*.",
+          "Remember that *nuestro* has four forms: *nuestro, nuestra, nuestros, nuestras*.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m4-q20",
+        question:
+          "Read the text.\n\n> Mi hermana Clara tiene un dormitorio enorme con sofá y balcón. Mi dormitorio es demasiado pequeño para un sofá, pero está mucho más ordenado que el suyo. Además, en mi cuarto hay una silla muy cómoda y una lámpara moderna; sin embargo, voy a pintar las paredes de azul porque ahora son demasiado oscuras.\n\n(*el suyo* = hers)\n\nWhat is the writer planning to change about their own bedroom?",
+        options: [
+          "Buying a large sofa to match Clara's bedroom.",
+          "Tidying the floor because it is messier than Clara's room.",
+          "Painting the walls blue because they are currently too dark.",
+          "Swapping bedrooms with Clara so they get the balcony.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "*Voy a pintar las paredes de azul porque ahora son demasiado oscuras* tells us the future plan: painting the walls blue because they are too dark. The room is too small for a sofa (*demasiado pequeño para un sofá*), and it is already *más ordenado* (tidier) than Clara's.",
+        difficulty: "challenge",
+        guideRef: "describing-my-room",
+        hints: [
+          "Look for the future plan introduced by *voy a* + infinitive.",
+          "Read the reason after *porque* — what does *demasiado oscuras* mean?",
+        ],
+        strategy: "Use context",
+      },
+    ],
+  },
+
+  // ============================== MCQ Paper 5 ==============================
+  {
+    id: "mi-dormitorio-m5",
+    title: "MCQ Paper 5",
+    questions: [
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q01",
+        question: "What does *la almohada* mean?",
+        options: ["the rug", "the wardrobe", "the pillow", "the curtain"],
+        answerIndex: 2,
+        explanation:
+          "*La almohada* is the pillow (on your bed). Learners often confuse it with *la alfombra* ('the rug') because both start with *al-* and have three or four syllables; 'wardrobe' is *el armario* and 'curtain' is *la cortina*.",
+        difficulty: "warmup",
+        guideRef: "furniture",
+        hints: ["Don't mix it up with *la alfombra* (rug) — you rest your head on *la almohada* in bed."],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q02",
+        question: "Which preposition means 'to the right of'?",
+        options: ["a la derecha de", "a la izquierda de", "al lado de", "enfrente de"],
+        answerIndex: 0,
+        explanation:
+          "**A la derecha de** means 'to the right of' (e.g. *a la derecha del armario*). Its opposite is *a la izquierda de* ('to the left of'), while *al lado de* means 'next to' and *enfrente de* means 'opposite'.",
+        difficulty: "warmup",
+        guideRef: "prepositions-of-place",
+        hints: ["It's the opposite of *a la izquierda de* ('to the left of')."],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q03",
+        question: "Which present-tense form of *estar* goes with *tú*?",
+        options: ["estoy", "está", "están", "estás"],
+        answerIndex: 3,
+        explanation:
+          "The *tú* form of *estar* is **estás** (with a written accent on the *á*). A common trap is leaving off the *-s* (*está* is *él/ella/usted*) or confusing it with *estoy* (*yo*) and *están* (*ellos/ellas*).",
+        difficulty: "warmup",
+        guideRef: "hay-vs-esta",
+        hints: ["*Tú* verb forms in the present tense always end in *-s* — and *estar* needs an accent here."],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q04",
+        question: "What does the adjective *luminoso* mean when describing a bedroom?",
+        options: ["messy", "bright / full of light", "noisy", "old-fashioned"],
+        answerIndex: 1,
+        explanation:
+          "*Luminoso* means **bright / full of light** (cognate with English 'luminous'). Its opposite is *oscuro* ('dark'); 'messy' is *desordenado* and 'noisy' is *ruidoso*.",
+        difficulty: "warmup",
+        guideRef: "colours-and-possessives",
+        hints: ["Spot the cognate — think of the English word 'luminous'."],
+        strategy: "Spot the cognate",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q05",
+        question: "What does the frequency expression *a veces* mean?",
+        options: ["always", "never", "sometimes", "every day"],
+        answerIndex: 2,
+        explanation:
+          "**A veces** means 'sometimes' (e.g. *A veces mi habitación está desordenada*). Don't confuse it with *siempre* ('always') or *nunca* ('never').",
+        difficulty: "warmup",
+        guideRef: "describing-my-room",
+        hints: ["It sits right in the middle between *siempre* ('always') and *nunca* ('never')."],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q06",
+        question:
+          "Look at this sentence:\n\n    Mi cama es muy cómoda y está al lado de la cómoda.\n\nWhat do the two uses of *cómoda* mean, in order?",
+        options: [
+          "comfortable … chest of drawers",
+          "chest of drawers … comfortable",
+          "modern … bedside table",
+          "comfortable … wardrobe",
+        ],
+        answerIndex: 0,
+        explanation:
+          "After *es muy*, *cómoda* is an adjective agreeing with *cama* ('comfortable'). After the article *la*, **la cómoda** is a noun meaning 'chest of drawers'. Mixing up the noun and the adjective is one of the easiest traps in this topic.",
+        difficulty: "core",
+        guideRef: "furniture",
+        hints: [
+          "Look at the word just before each *cómoda*: *muy* goes before an adjective, while *la* introduces a noun.",
+          "Think of the two meanings of *cómodo/a* vs *la cómoda* in the vocabulary list.",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q07",
+        question: "What is the plural of *el cajón* (the drawer)?",
+        options: ["los cajónes", "los cajóns", "las cajones", "los cajones"],
+        answerIndex: 3,
+        explanation:
+          "*Cajón* ends in a consonant, so it adds **-es**, and the written accent **disappears** because the stress now falls naturally on *-jo-*: **los cajones**. Common traps are keeping the accent (*cajónes*), adding only *-s* (*cajóns*), or switching to feminine *las*.",
+        difficulty: "core",
+        guideRef: "furniture",
+        hints: [
+          "*Cajón* ends in a consonant — add *-es*.",
+          "Like *televisión → televisiones* and *cojín → cojines*, what happens to the written accent?",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q08",
+        question: "Complete the sentence:\n\n    El póster está detrás ___ sofá.",
+        options: ["de la", "del", "de el", "de los"],
+        answerIndex: 1,
+        explanation:
+          "Even though *sofá* ends in *-á*, it is **masculine** (*el sofá*), so *detrás de + el sofá* contracts to **detrás del sofá**. A classic double trap is assuming *sofá* is feminine (*de la sofá*) or writing *de el* without contracting.",
+        difficulty: "core",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "Watch out for the gender exception: is it *el sofá* or *la sofá*?",
+          "Once you know the article, apply the *de + el* rule.",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q09",
+        question: "How do you say 'There aren't any chairs in the room' in Spanish?",
+        options: [
+          "No están sillas en la habitación.",
+          "No hay las sillas en la habitación.",
+          "No hay sillas en la habitación.",
+          "Hay no sillas en la habitación.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "'There aren't' = **no hay** (*no* before the verb), followed directly by the plural noun with **no article**: **No hay sillas en la habitación.** Watch out for traps: putting *no* after *hay* (*hay no*), adding *las* after *hay*, or using *no están* for existence.",
+        difficulty: "core",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Existence ('there aren't') uses *no hay*, and *no* always goes before the verb.",
+          "Remember that *hay / no hay* never takes *el / la / los / las*.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q10",
+        question: "Which phrase correctly translates 'a black roller blind'?",
+        options: [
+          "un persiana negro",
+          "una negra persiana",
+          "una persiana negro",
+          "una persiana negra",
+        ],
+        answerIndex: 3,
+        explanation:
+          "*La persiana* is feminine, so 'a' = *una*, and *negro* goes **after** the noun and agrees in gender: **una persiana negra**. Common mistakes are placing the colour before the noun (*negra persiana*) or forgetting to change *-o* to *-a* (*persiana negro*).",
+        difficulty: "core",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Check the gender of *persiana* (ending in *-a*).",
+          "Where does the colour go in Spanish, and what ending does *negro* need?",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q11",
+        question: "Complete the sentence with the correct form of *azul*:\n\n    Los cojines del sofá son ___.",
+        options: ["azul", "azules", "azulos", "azuls"],
+        answerIndex: 1,
+        explanation:
+          "*Los cojines* is plural, and *azul* ends in a consonant (*-l*), so it adds **-es**: **azules**. Learners sometimes leave it singular (*azul*), add only *-s* (*azuls*), or invent a masculine plural *-os* ending (*azulos*).",
+        difficulty: "core",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "The adjective agrees with *los cojines* even when separated by *son*.",
+          "*Azul* ends in a consonant — how do consonant-ending adjectives form their plural?",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q12",
+        question:
+          "Read the text.\n\n> Me llamo Aisha y vivo en un piso en Singapur. Mi dormitorio es un poco pequeño, pero está siempre muy ordenado. En el techo hay un ventilador blanco y en la pared hay aire acondicionado. Mi escritorio está debajo de la ventana y encima hay una lámpara gris y mi portátil. No hay televisión porque prefiero leer en la cama.\n\nWhere is the white fan in Aisha's bedroom?",
+        options: ["on the ceiling", "on the floor", "on the desk", "next to the bed"],
+        answerIndex: 0,
+        explanation:
+          "The text says *En el techo hay un ventilador blanco* — *el techo* means **the ceiling**. Don't confuse *el techo* ('ceiling') with *el suelo* ('floor') or *la pared* ('wall', where the air conditioning is).",
+        difficulty: "core",
+        guideRef: "describing-my-room",
+        hints: [
+          "Find *un ventilador blanco* in the passage.",
+          "Check what *el techo* means compared with *el suelo* ('floor') and *la pared* ('wall').",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q13",
+        question: "How do you ask a classmate 'Do you share your bedroom with your sister?'",
+        options: [
+          "¿Comparto tu dormitorio con tu hermana?",
+          "¿Comparte tu dormitorio con tu hermana?",
+          "¿Compartís tu dormitorio con tu hermana?",
+          "¿Compartes tu dormitorio con tu hermana?",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Talking to one classmate uses *tú*: regular *-ir* verb *compartir* → stem *compart-* + *-es* = **compartes**. *Comparto* means 'I share', *comparte* is 'he/she shares', and *compartís* is plural *vosotros* (which wouldn't match singular *tu*).",
+        difficulty: "core",
+        guideRef: "describing-my-room",
+        hints: [
+          "You are asking one friend directly — which subject pronoun is that?",
+          "What is the *tú* ending for a regular *-ir* verb like *compartir*?",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q14",
+        question:
+          "Read the property listing.\n\n> PISO EN ALQUILER EN BILBAO (3 hab.). El dormitorio principal es luminoso y tiene un armario empotrado muy grande. Hay una cama doble entre dos mesitas de noche. La puerta del balcón está enfrente de la cama. El dormitorio pequeño está lejos del salón, así que es muy tranquilo.\n\n(*alquiler* = rent; *principal* = main)\n\nWhy is the small bedroom described as very quiet?",
+        options: [
+          "Because it has no windows.",
+          "Because it is opposite the balcony.",
+          "Because it is far from the living room.",
+          "Because it has a built-in wardrobe.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "The advert says *El dormitorio pequeño está lejos del salón, así que es muy tranquilo* — it is **far from the living room** (*lejos del salón*). The built-in wardrobe and balcony door belong to the main bedroom (*el dormitorio principal*), not the small one.",
+        difficulty: "core",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "Find *el dormitorio pequeño* in the last sentence.",
+          "What does *lejos de* mean, and what is *el salón*?",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q15",
+        question:
+          "Choose the correct pair of verbs:\n\n    La alfombra (1) ___ nueva y (2) ___ debajo de la mesa.",
+        options: [
+          "(1) es … (2) está",
+          "(1) está … (2) es",
+          "(1) es … (2) es",
+          "(1) hay … (2) está",
+        ],
+        answerIndex: 0,
+        explanation:
+          "Describing what an object is like (*nueva*) takes *ser* → **es**, whereas saying **where** it is (*debajo de la mesa*) always takes *estar* → **está**. Learners often use *es* for both halves because both translate to 'is' in English.",
+        difficulty: "core",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Gap (1) describes what the rug is like (*nueva*) — *ser* or *estar*?",
+          "Gap (2) gives the rug's exact location (*debajo de la mesa*) — which verb is required?",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q16",
+        question: "Which phrase correctly translates 'two old clocks'?",
+        options: [
+          "dos relojs viejos",
+          "dos relojes viejos",
+          "dos relojes viejas",
+          "dos viejos relojes",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*El reloj* is masculine and ends in a consonant (*-j*), so its plural adds **-es** (*relojes*), and *viejo* follows the noun in masculine plural: **dos relojes viejos**. Watch out for forgetting *-es* (*relojs*), using English word order (*viejos relojes*), or using feminine *viejas*.",
+        difficulty: "challenge",
+        guideRef: "furniture",
+        hints: [
+          "*El reloj* is masculine and ends in a consonant — how do you make it plural?",
+          "Place the adjective after the noun and match its gender and number.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q17",
+        question: "Three of these location sentences are correct Spanish. Which ONE contains a mistake?",
+        options: [
+          "La alfombra está entre la cama y la cómoda.",
+          "El escritorio está al lado del armario.",
+          "Las zapatillas están debajo de las sillas.",
+          "La alfombra está entre de la cama y la cómoda.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "*Entre … y …* takes **no** *de*, so *La alfombra está entre de la cama y la cómoda* is incorrect (it should be *entre la cama y la cómoda*). Learners add *de* out of habit because *al lado de* and *debajo de* require it. The other three sentences all use *estar*, *del*, *de las* and *entre* accurately.",
+        difficulty: "challenge",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "Check each preposition carefully: which one is the exception that never takes *de*?",
+          "Verify *del* (with *el armario*) and *de las* (with *las sillas*) to rule out the correct options.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q18",
+        question:
+          "A student writes:\n\n    Hay los pósteres en la pared.\n\nWhat is the grammatical mistake in this sentence?",
+        options: [
+          "*Hay* must change to a plural form before plural nouns like *pósteres*.",
+          "*Pósteres* is feminine, so the sentence needs *las pósteres*.",
+          "*Hay* cannot be followed by a definite article like *los*; it needs *unos*, a number, *muchos*, or no article.",
+          "*En la pared* is incorrect and must be replaced with *encima de la pared*.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "*Hay* introduces new or non-specific items, so it **never** pairs with *el / la / los / las* — write *Hay pósteres en la pared* or *Hay unos pósteres en la pared* (or use *Los pósteres están en la pared* for specific posters). *Hay* itself never changes for plural, and *el póster* is masculine.",
+        difficulty: "challenge",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Check what kind of article (*el/la/los/las* vs *un/una/unos/unas*) can follow *hay*.",
+          "Remember that *hay* has only one form — it never becomes plural.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q19",
+        question:
+          "Read this sentence carefully:\n\n    En mi dormitorio hay un escritorio y unas cortinas rojas.\n\nWhich item(s) must be red, and why?",
+        options: [
+          "Only the curtains, because *rojas* is feminine plural and agrees only with *unas cortinas*.",
+          "Both the desk and the curtains, because *rojas* describes everything listed after *hay*.",
+          "Only the desk, because *un escritorio* comes first in the sentence.",
+          "Neither item — *rojas* is ungrammatical and should be *roja*.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "In Spanish, adjective endings show exactly which noun they belong to: *rojas* is **feminine plural**, matching *unas cortinas* only. If both the masculine desk and the feminine curtains were red, Spanish would use the masculine plural *rojos* (*un escritorio y unas cortinas rojos*).",
+        difficulty: "challenge",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Check the gender and number of *rojas* (*-as*).",
+          "What form of *rojo* would Spanish use if it described a masculine noun AND a feminine noun together?",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m5-q20",
+        question:
+          "Read the text.\n\n> Soy Hugo. Mi hermano gemelo, Leo, y yo ya no compartimos dormitorio. Ahora cada uno tiene su propio cuarto. El dormitorio de Leo es más grande que el mío, pero nunca hace la cama y siempre deja sus zapatillas encima del escritorio. Mi cuarto es un poco pequeño, pero está ordenado y tengo unas cortinas verdes muy bonitas. ¡No cambio mi cuarto por el suyo!\n\n(*gemelo* = twin; *el mío* = mine; *no cambio… por* = I wouldn't swap… for)\n\nHow does Hugo feel about having the smaller bedroom?",
+        options: [
+          "He wishes he still shared a bedroom with his twin brother.",
+          "He is happy with his own tidy room and would not swap it for Leo's bigger one.",
+          "He is annoyed that Leo got the larger bedroom and wants to trade rooms.",
+          "He dislikes his green curtains and plans to replace them.",
+        ],
+        answerIndex: 1,
+        explanation:
+          "Even though Leo's room is bigger (*más grande que el mío*), Hugo highlights that his own room is tidy (*está ordenado*) with pretty green curtains (*muy bonitas*) and concludes *¡No cambio mi cuarto por el suyo!* — he wouldn't swap it. Readers who only spot *más grande* and *pequeño* fall into the trap of assuming Hugo is unhappy.",
+        difficulty: "challenge",
+        guideRef: "describing-my-room",
+        hints: [
+          "Notice how Hugo contrasts Leo's bigger room (*nunca hace la cama…*) with his own (*está ordenado… muy bonitas*).",
+          "Read the final exclamation carefully: what does *¡No cambio mi cuarto por el suyo!* show?",
+        ],
+        strategy: "Use context",
+      },
+    ],
+  },
+
+  // ============================== MCQ Paper 6 ==============================
+  {
+    id: "mi-dormitorio-m6",
+    title: "MCQ Paper 6",
+    questions: [
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q01",
+        question: "What does *el peluche* mean?",
+        options: ["the poster", "the drawer", "the cushion", "the soft toy"],
+        answerIndex: 3,
+        explanation:
+          "*El peluche* is a soft toy / plush toy (often kept on a bed or shelf). 'Poster' is *el póster*, 'drawer' is *el cajón*, and 'cushion' is *el cojín*.",
+        difficulty: "warmup",
+        guideRef: "furniture",
+        hints: ["Think of the English word 'plush' — something cuddly you might keep on your bed."],
+        strategy: "Spot the cognate",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q02",
+        question: "What does *a la izquierda de* mean?",
+        options: ["to the right of", "to the left of", "opposite", "far from"],
+        answerIndex: 1,
+        explanation:
+          "**A la izquierda de** means 'to the left of' (e.g. *La silla está a la izquierda del escritorio*). Its opposite is *a la derecha de* ('to the right of'); *enfrente de* means 'opposite' and *lejos de* means 'far from'.",
+        difficulty: "warmup",
+        guideRef: "prepositions-of-place",
+        hints: ["It's the opposite of *a la derecha de* ('to the right of')."],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q03",
+        question: "Which Spanish verb is ALWAYS used to say where furniture is located?",
+        options: ["*ser*", "*tener*", "*estar*", "*compartir*"],
+        answerIndex: 2,
+        explanation:
+          "Location **always** uses **estar** (*La cama está al lado de la puerta*), never *ser* (*es* is the most common learner mistake in Spanish room descriptions). *Tener* means 'to have' and *compartir* means 'to share'.",
+        difficulty: "warmup",
+        guideRef: "hay-vs-esta",
+        hints: ["Remember the rhyme: 'How you feel and where you are — that is when you use…'"],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q04",
+        question: "Which Spanish adjective means 'noisy'?",
+        options: ["ruidoso", "tranquilo", "ordenado", "oscuro"],
+        answerIndex: 0,
+        explanation:
+          "**Ruidoso** means 'noisy' (from *el ruido*, 'noise'), and its opposite is *tranquilo* ('quiet / peaceful'). *Ordenado* means 'tidy' and *oscuro* means 'dark'.",
+        difficulty: "warmup",
+        guideRef: "colours-and-possessives",
+        hints: ["It is the opposite of *tranquilo* ('quiet')."],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q05",
+        question: "What does the intensifier *bastante* mean in *Mi dormitorio es bastante grande*?",
+        options: ["too", "a bit", "never", "quite"],
+        answerIndex: 3,
+        explanation:
+          "**Bastante** means 'quite' (e.g. *bastante grande* = 'quite big'). Don't confuse it with *demasiado* ('too'), *un poco* ('a bit'), or *nunca* ('never').",
+        difficulty: "warmup",
+        guideRef: "describing-my-room",
+        hints: ["It softens *grande* slightly — stronger than *un poco* ('a bit'), milder than *muy* ('very')."],
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q06",
+        question: "Which phrase correctly translates 'a sofa and some plants'?",
+        options: [
+          "una sofá y unas plantas",
+          "un sofá y unos plantas",
+          "un sofá y unas plantas",
+          "uno sofá y unas plantas",
+        ],
+        answerIndex: 2,
+        explanation:
+          "*El sofá* is masculine despite ending in *-á* → **un sofá**, and *la planta* is feminine plural → **unas plantas**. Common traps are making *sofá* feminine (*una sofá*), writing *uno* before a noun instead of *un*, or using masculine *unos* with *plantas*.",
+        difficulty: "core",
+        guideRef: "furniture",
+        hints: [
+          "Watch the gender exception *sofá* — masculine or feminine?",
+          "Check the gender of *plantas* and choose the matching word for 'some' (*unos* or *unas*).",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q07",
+        question: "What is the plural of *la habitación*?",
+        options: [
+          "las habitaciónes",
+          "las habitaciones",
+          "los habitaciones",
+          "las habitacións",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*Habitación* ends in a consonant (*-n*), so it adds **-es**, and the written accent **drops** because the stress now falls naturally on *-cio-*: **las habitaciones**. Keeping the accent (*habitaciónes*) or adding only *-s* (*habitacións*) are frequent exam slips.",
+        difficulty: "core",
+        guideRef: "furniture",
+        hints: [
+          "Consonant ending → add *-es* and keep the feminine article *las*.",
+          "Just like *la televisión → las televisiones*, what happens to the written accent?",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q08",
+        question:
+          "You sit on the sofa watching a film on the television across the room. Which sentence describes the television's position most accurately?",
+        options: [
+          "La televisión está enfrente del sofá.",
+          "La televisión está delante del sofá.",
+          "La televisión está detrás del sofá.",
+          "La televisión está enfrente de la sofá.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "*Enfrente de* means 'opposite / facing' across a gap, and *el sofá* is masculine so *de + el = del*: **La televisión está enfrente del sofá.** *Delante del sofá* means right up in front of it (like a coffee table), and *de la sofá* gets the gender of *el sofá* wrong.",
+        difficulty: "core",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "There is space across the room between the sofa and the TV — *delante de* or *enfrente de*?",
+          "Check the gender of *sofá* so you get *del* vs *de la* right.",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q09",
+        question:
+          "Someone asks you:\n\n    ¿Qué hay encima de tu escritorio?\n\nWhich reply answers this question accurately?",
+        options: [
+          "Hay el ordenador y la lámpara.",
+          "Está un ordenador y una lámpara.",
+          "Son un ordenador y una lámpara.",
+          "Hay un ordenador y una lámpara.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "*¿Qué hay…?* is answered with **Hay** + *un/una*: **Hay un ordenador y una lámpara.** Watch out for the traps: *hay* never takes definite articles (*el/la*), *está* cannot introduce new *un/una* items (and is singular), and *son* (*ser*) does not mean 'there are'.",
+        difficulty: "core",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Match the question verb: *¿Qué hay…?* → *Hay…*.",
+          "Check which articles (*un/una* vs *el/la*) are allowed after *hay*.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q10",
+        question: "Which phrase correctly translates 'my purple curtains'?",
+        options: [
+          "mi cortinas moradas",
+          "mis cortinas moradas",
+          "mis cortinas morados",
+          "mis moradas cortinas",
+        ],
+        answerIndex: 1,
+        explanation:
+          "*Cortinas* is feminine plural, so the possessive, noun and colour all agree: **mis cortinas moradas** (colour after the noun). Learners often leave *mi* singular (*mi cortinas*), use masculine *morados*, or put the colour in front of the noun (*moradas cortinas*).",
+        difficulty: "core",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Check three things: plural possessive (*mi* or *mis*), colour position, and feminine plural ending.",
+          "*Cortinas* is feminine plural — every agreeing word needs plural (and feminine for *-o* colours).",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q11",
+        question:
+          "Complete the sentence with the correct forms of *marrón*:\n\n    Tengo una cómoda ___ y dos sillas ___.",
+        options: [
+          "marrón … marrones",
+          "marrona … marronas",
+          "marrón … marrónes",
+          "marrones … marrón",
+        ],
+        answerIndex: 0,
+        explanation:
+          "*Marrón* ends in a consonant, so it has no separate feminine form (*una cómoda marrón*); in the plural it adds *-es* and **loses** its written accent (*dos sillas marrones*). Learners commonly invent feminine *marrona/marronas* or keep the accent in *marrónes*.",
+        difficulty: "core",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Does a colour ending in a consonant change for feminine singular?",
+          "In the plural, add *-es* and check whether the written accent stays or drops.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q12",
+        question:
+          "Read the text.\n\n> Hola, soy Daniela y vivo en Ciudad de México. En mi casa mi recámara está al lado del baño. Tengo una cama moderna con cuatro almohadas blancas y un clóset muy grande. Mi computadora está encima del escritorio y al lado hay una consola de videojuegos. Nunca dejo la ropa en el suelo porque odio el desorden.\n\n(*el desorden* = mess)\n\nWhat does Daniela say she NEVER does?",
+        options: [
+          "Play on her games console.",
+          "Put her computer on the desk.",
+          "Leave her clothes on the floor.",
+          "Keep pillows on her bed.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "*Nunca dejo la ropa en el suelo porque odio el desorden* means 'I never leave my clothes on the floor because I hate mess.' Notice the Mexican vocabulary: *la recámara* (bedroom), *el clóset* (wardrobe) and *la computadora* (computer).",
+        difficulty: "core",
+        guideRef: "describing-my-room",
+        hints: [
+          "Find the frequency word *nunca* ('never') in the final sentence.",
+          "Check what *la ropa* and *el suelo* mean.",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q13",
+        question: "How do you say 'I don't like my curtains because they are ugly'?",
+        options: [
+          "No me gusta mis cortinas porque son feas.",
+          "No me gustan mis cortinas porque son feos.",
+          "No me gustan mi cortinas porque están feas.",
+          "No me gustan mis cortinas porque son feas.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "More than one thing liked/disliked requires **me gustan**, the possessive must be plural (**mis** *cortinas*), and describing what they are like takes *ser* + feminine plural (**son feas**). Common traps are keeping singular *me gusta*, writing masculine *feos*, or forgetting *mis*.",
+        difficulty: "core",
+        guideRef: "describing-my-room",
+        hints: [
+          "With *gustar*, check whether the thing you dislike (*mis cortinas*) is singular or plural.",
+          "Then verify the possessive (*mis*), the verb for description (*son*), and feminine plural *feas*.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q14",
+        question: "Complete the sentence:\n\n    Mi cama está lejos ___ armario, pero cerca ___ espejo.",
+        options: ["de la … del", "del … del", "de el … de el", "del … de la"],
+        answerIndex: 1,
+        explanation:
+          "Both *el armario* and *el espejo* are masculine singular (ending in *-o*), so *de + el* contracts to **del** in both gaps: *lejos del armario, pero cerca del espejo*. Writing *de el* leaves it uncontracted, and *de la* only works with feminine nouns.",
+        difficulty: "core",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "Check the gender of *armario* and *espejo* — what letter do both end in?",
+          "Whenever *de* meets *el*, what single word do they form?",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q15",
+        question:
+          "Read the welcome note from a Spanish host family.\n\n> ¡Bienvenida a Zaragoza, Maya! Este es tu dormitorio durante el intercambio. El armario está a la izquierda de la puerta y hay toallas limpias encima de la cama. También hay un escritorio pequeño debajo de la ventana con una lámpara azul. Si necesitas algo, el cuarto de baño está enfrente de tu habitación.\n\n(*durante el intercambio* = during the exchange; *toallas limpias* = clean towels)\n\nWhere will Maya find the clean towels?",
+        options: [
+          "Inside the wardrobe.",
+          "Under the window.",
+          "On top of the bed.",
+          "Opposite her bedroom.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "*Hay toallas limpias encima de la cama* means 'there are clean towels on top of the bed'. Under the window is the small desk (*un escritorio pequeño debajo de la ventana*), and opposite her bedroom is the bathroom (*el cuarto de baño*).",
+        difficulty: "core",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Find *toallas limpias* in the note.",
+          "Read the preposition immediately after it: what does *encima de* mean?",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q16",
+        question:
+          "Most Spanish nouns ending in *-a* are feminine, but a few are masculine exceptions. Which group contains ONLY **masculine** nouns?",
+        options: [
+          "sofá, mapa, día",
+          "sofá, alfombra, cómoda",
+          "mapa, lámpara, cama",
+          "día, cortina, persiana",
+        ],
+        answerIndex: 0,
+        explanation:
+          "**El sofá**, **el mapa** and **el día** are all masculine exceptions ending in *-a*. Every other group mixes in standard feminine *-a* nouns (*la alfombra, la cómoda, la lámpara, la cama, la cortina, la persiana*).",
+        difficulty: "challenge",
+        guideRef: "furniture",
+        hints: [
+          "Spot any standard feminine bedroom nouns (like *la cama*, *la lámpara*, *la alfombra*) and eliminate those groups.",
+          "Recall the three classic *-a* masculine exceptions highlighted in the guide.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q17",
+        question:
+          "Choose the best Spanish translation:\n\n    The cushions are on top of the sofa and the books are between the lamp and the mirror.",
+        options: [
+          "Los cojines están encima de la sofá y los libros están entre de la lámpara y el espejo.",
+          "Los cojínes está encima del sofá y los libros están entre la lámpara y el espejo.",
+          "Los cojines están encima del sofá y los libros están entre la lámpara y el espejo.",
+          "Los cojines son encima del sofá y los libros hay entre la lámpara y el espejo.",
+        ],
+        answerIndex: 2,
+        explanation:
+          "*Los cojines* (accent dropped) + plural *están* + *encima del sofá* (masculine *el sofá* → *del*) + *los libros están entre la lámpara y el espejo* (no *de* after *entre*). The distractors fall into the traps of *de la sofá*, *entre de*, keeping the accent in *cojínes*, using singular *está*, or using *son / hay* for location.",
+        difficulty: "challenge",
+        guideRef: "prepositions-of-place",
+        hints: [
+          "Check four details: *cojines* (accent dropped), *del sofá* (*sofá* is masculine), plural *están*, and no *de* after *entre*.",
+          "Eliminate any option that uses *son* or *hay* for the location of known items.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q18",
+        question:
+          "Choose the correct sequence of verbs:\n\n    Mi habitación (1) ___ muy luminosa y siempre (2) ___ ordenada. (3) ___ una estantería grande y mis libros (4) ___ encima de la mesa.",
+        options: [
+          "(1) está, (2) es, (3) Hay, (4) están",
+          "(1) es, (2) está, (3) Hay, (4) están",
+          "(1) es, (2) está, (3) Está, (4) son",
+          "(1) es, (2) está, (3) Hay, (4) está",
+        ],
+        answerIndex: 1,
+        explanation:
+          "(1) *luminosa* is a general description of the room → *ser* (**es**); (2) *ordenada* ('tidy') is a state → *estar* (**está**); (3) introducing *una estantería* → **Hay**; (4) locating plural *mis libros* → **están**. Common traps are swapping *es* and *está* in (1)–(2) or forgetting plural *están* for *mis libros*.",
+        difficulty: "challenge",
+        guideRef: "hay-vs-esta",
+        hints: [
+          "Check (1) vs (2): permanent characteristic (*luminosa*) uses *ser*, while tidiness (*ordenada*) is a state using *estar*.",
+          "Check (3) vs (4): *una estantería* (new item) takes *hay*, while *mis libros* (known plural items) takes plural *estar*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q19",
+        question:
+          "Rewrite this sentence making *armario* plural (keeping *ventana* singular) and changing EVERY word that needs to agree:\n\n    Nuestro armario blanco está cerca de la ventana.",
+        options: [
+          "Nuestro armarios blancos están cerca de la ventana.",
+          "Nuestras armarios blancas están cerca de la ventana.",
+          "Nuestros armarios blancos está cerca de la ventana.",
+          "Nuestros armarios blancos están cerca de la ventana.",
+        ],
+        answerIndex: 3,
+        explanation:
+          "Making *armario* plural affects four words: possessive *nuestro* → **nuestros**, noun *armario* → **armarios**, colour *blanco* → **blancos**, and verb *está* → **están** (*cerca de la ventana* stays unchanged). Learners often forget to pluralise the possessive (*nuestro*) or the verb (*está*), or switch to feminine *-as*.",
+        difficulty: "challenge",
+        guideRef: "colours-and-possessives",
+        hints: [
+          "Count every word tied to the subject *armario*: possessive, noun, colour and verb.",
+          "Check that masculine gender stays masculine (*-os*, not *-as*) and *la ventana* stays singular.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "mcq",
+        id: "mi-dormitorio-m6-q20",
+        question:
+          "Read the text.\n\n> En casa hay tres dormitorios: el de Inés, el de Mateo y el mío. El dormitorio de Inés es el más grande y tiene un sofá gris, pero siempre está desordenado. El de Mateo es pequeño y oscuro porque solo tiene una ventana pequeña, aunque es muy tranquilo. Mi dormitorio es más luminoso que el de Mateo y más ordenado que el de Inés; además, tiene un escritorio moderno.\n\n(*el mío* = mine; *aunque* = although)\n\nWhich bedroom is described as bright and tidy, with a modern desk?",
+        options: [
+          "The writer's own bedroom.",
+          "Inés's bedroom.",
+          "Mateo's bedroom.",
+          "A fourth room that the three siblings share.",
+        ],
+        answerIndex: 0,
+        explanation:
+          "The final sentence states *Mi dormitorio es más luminoso que el de Mateo y más ordenado que el de Inés; además, tiene un escritorio moderno* — it is the writer's own bedroom. Inés's room is messy (*siempre está desordenado*) and Mateo's is dark (*oscuro*).",
+        difficulty: "challenge",
+        guideRef: "describing-my-room",
+        hints: [
+          "Track the features of each room: Inés's (*grande, desordenado*), Mateo's (*pequeño, oscuro, tranquilo*), and *mi dormitorio*.",
+          "Look at what *además, tiene un escritorio moderno* refers back to.",
         ],
         strategy: "Use context",
       },

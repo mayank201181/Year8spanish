@@ -375,4 +375,370 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+  {
+    id: "mi-ciudad-p4",
+    title: "Practice Paper 4",
+    questions: [
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q01",
+        question:
+          "Explain in English why **está situada** is used in this sentence (cover BOTH the choice of verb and the ending of *situada*):\n\n    Mi ciudad está situada en el este de España.",
+        marks: 2,
+        modelAnswer:
+          "Spanish always uses **estar** (never *ser*) to say where a place is located, so 'it is' must be *está*. *Situado* acts like an adjective and agrees with the noun it describes: *la ciudad* is feminine singular, so it becomes **situada**.",
+        markScheme: [
+          {
+            point: "Location always uses estar (never ser), so 'it is' is está",
+            keywords: ["estar", "location", "where", "ser"],
+          },
+          {
+            point: "Situado behaves like an adjective and agrees with la ciudad (feminine singular → situada)",
+            keywords: ["situada", "feminine", "agrees", "agree", "ciudad"],
+          },
+        ],
+        commonError: "Saying *es situada* because a city's location is permanent — in Spanish, location is ALWAYS *estar*.",
+        difficulty: "warmup",
+        guideRef: "town-adjectives",
+        hints: [
+          "Think about the two verbs for 'to be' (*ser* vs *estar*) — which one is always used for location?",
+          "What gender is *la ciudad*, and how does that affect *situado*?",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q02",
+        question:
+          "Explain in English when **y** ('and') changes to **e** in Spanish. Then write ONE correct Spanish sentence describing a town that uses **e** accurately.",
+        marks: 2,
+        modelAnswer:
+          "*Y* changes to **e** before a word starting with an 'ee' sound (*i-* or *hi-*, since *h* is silent) to avoid two 'ee' sounds running together.\n\n    Mi ciudad es moderna e histórica.\n\n(My city is modern and historic.)",
+        markScheme: [
+          {
+            point: "y changes to e before a word starting with an 'ee' sound (i- or hi-)",
+            keywords: ["i-", "hi-", "ee", "sound", "before"],
+          },
+          {
+            point: "A correct Spanish sentence describing a town using e + histórica/o, interesante, industrial or impresionante",
+            keywords: [
+              "e histórica",
+              "e historica",
+              "e histórico",
+              "e historico",
+              "e interesante",
+              "e industrial",
+              "e impresionante",
+            ],
+          },
+        ],
+        commonError: "Forgetting that *h* is silent in Spanish and writing *moderna y histórica* instead of *moderna e histórica*.",
+        difficulty: "warmup",
+        guideRef: "connectives-and-intensifiers",
+        hints: [
+          "Say *moderna y histórica* aloud — what sound do *y* and *hi-* both make?",
+          "Pick an adjective starting with *i-* or *hi-* (*histórica, interesante, industrial, impresionante*) and check its agreement.",
+        ],
+        strategy: "Say it aloud",
+      },
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q03",
+        question:
+          "Translate this short profile of **Madrid** into Spanish:\n\n    Madrid is a big and lively city. It is located in the centre of Spain. It has about three million inhabitants.",
+        marks: 3,
+        modelAnswer:
+          "*Madrid es una ciudad grande y animada. Está situada en el centro de España. Tiene unos tres millones de habitantes.*\n\n(Check: *grande* stays *-e*, *animada* and *situada* agree with *la ciudad*, location uses *está*, and *millones* is followed by *de*.)",
+        markScheme: [
+          {
+            point: "Madrid es una ciudad grande y animada (noun before adjectives, feminine agreement)",
+            keywords: ["ciudad grande", "animada"],
+          },
+          {
+            point: "Está (situada) en el centro de España (estar for location + feminine situada if included)",
+            keywords: ["está", "esta", "centro"],
+          },
+          {
+            point: "Tiene unos tres millones de habitantes (tener + unos + millones de)",
+            keywords: ["millones de habitantes", "tiene"],
+          },
+        ],
+        commonError: "Leaving out *de* after *millones* (*tres millones habitantes*) or using *es* instead of *está* for location.",
+        difficulty: "core",
+        guideRef: "town-adjectives",
+        hints: [
+          "Sentence 1: put *una ciudad* first, then both adjectives after it. Does *grande* change for feminine?",
+          "Sentence 2: location uses *estar*, and *situado/a* agrees with *ciudad*.",
+          "Sentence 3: population uses *tener* (*tiene*), 'about' = *unos*, and *millones* needs *de* before *habitantes*.",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q04",
+        question:
+          "Each of these three sentences about a neighbourhood contains ONE grammar mistake:\n\n    1. El mejor de mi barrio es que hay una playa limpia.\n    2. Lo malo es que hay demasiado gente los domingos.\n    3. Me gustaría que hay un polideportivo cerca de mi casa.\n\nRewrite all three sentences accurately in Spanish.",
+        marks: 3,
+        modelAnswer:
+          "1. *Lo mejor de mi barrio es que hay una playa limpia.*\n2. *Lo malo es que hay demasiada gente los domingos.*\n3. *Me gustaría que hubiera un polideportivo cerca de mi casa.*",
+        markScheme: [
+          {
+            point: "Sentence 1 fixed: El mejor → Lo mejor (neuter lo for 'the best thing')",
+            keywords: ["lo mejor"],
+          },
+          {
+            point: "Sentence 2 fixed: demasiado gente → demasiada gente (la gente is feminine singular)",
+            keywords: ["demasiada gente"],
+          },
+          {
+            point: "Sentence 3 fixed: Me gustaría que hay → Me gustaría que hubiera (fixed chunk)",
+            keywords: ["me gustaría que hubiera", "me gustaria que hubiera", "hubiera"],
+          },
+        ],
+        commonError: "Changing *me gustaría que hubiera* to *me gustaría que hay* or treating *la gente* as masculine/plural.",
+        difficulty: "core",
+        guideRef: "pros-and-cons",
+        hints: [
+          "Sentence 1: 'the best thing' (no noun after it) does not use *el*.",
+          "Sentence 2: *demasiado* before a noun agrees with it — what gender and number is *la gente*?",
+          "Sentence 3: check the exact fixed chunk for 'I'd like there to be…'.",
+        ],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q05",
+        question:
+          "Explain in English the difference between using **demasiado** before an adjective and using **demasiado** before a noun. Then write ONE Spanish sentence about a town that uses both accurately.",
+        marks: 3,
+        modelAnswer:
+          "Before an **adjective**, *demasiado* means 'too' and acts as an adverb, so it **never changes** (*demasiado ruidosa*, *demasiado sucias*). Before a **noun**, *demasiado/a/os/as* means 'too much / too many' and **agrees** in gender and number with the noun (*demasiado tráfico*, *demasiada basura*, *demasiados coches*).\n\n    Mi ciudad es demasiado ruidosa porque hay demasiados coches en el centro.\n\n(My city is too noisy because there are too many cars in the centre.)",
+        markScheme: [
+          {
+            point: "Before an adjective, demasiado means 'too' and never changes form",
+            keywords: ["adjective", "never changes", "does not change", "doesn't change", "fixed", "adverb"],
+          },
+          {
+            point: "Before a noun, demasiado/a/os/as means 'too much/many' and agrees in gender and number",
+            keywords: ["noun", "agrees", "agree", "gender", "number"],
+          },
+          {
+            point: "A correct Spanish sentence using invariant demasiado + adjective AND agreeing demasiado/a/os/as + noun",
+            keywords: ["demasiado", "demasiada", "demasiados", "demasiadas"],
+          },
+        ],
+        commonError: "Making *demasiado* agree with a feminine adjective (*demasiada ruidosa*) or leaving it masculine before a feminine/plural noun (*demasiado basura*).",
+        difficulty: "core",
+        guideRef: "connectives-and-intensifiers",
+        hints: [
+          "Compare *una ciudad demasiado ruidosa* with *hay demasiada basura* — which one changes ending?",
+          "Link your example with *porque* or *ya que*: describe the town (adjective) and name the problem (noun).",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q06",
+        question:
+          "Upgrade this 3-word sentence into ONE extended sentence using the full 6-block formula:\n\n    Voy al centro.\n\nInclude: a time phrase, a detail (who with / how), an opinion, a reason with an intensifier, and a connective + contrast.",
+        marks: 4,
+        modelAnswer:
+          "*Los fines de semana voy al centro en metro con mis amigos y me encanta porque es muy animado; sin embargo, a veces hay demasiada gente.*\n\n(At weekends I go into the centre by metro with my friends and I love it because it is very lively; however, sometimes there are too many people.)",
+        markScheme: [
+          {
+            point: "Time phrase + accurate core verb voy al centro + detail (who with / transport)",
+            keywords: [
+              "los sábados",
+              "los sabados",
+              "los domingos",
+              "los fines de semana",
+              "normalmente",
+              "a menudo",
+              "voy al centro",
+            ],
+          },
+          {
+            point: "Clear opinion included (me encanta / me gusta / en mi opinión)",
+            keywords: ["me encanta", "me gusta", "en mi opinión", "en mi opinion", "prefiero"],
+          },
+          {
+            point: "Reason with an intensifier (porque / ya que + muy / bastante / realmente / demasiado)",
+            keywords: ["porque", "ya que"],
+          },
+          {
+            point: "Connective + contrast clause (sin embargo / aunque / pero)",
+            keywords: ["sin embargo", "aunque", "pero"],
+          },
+        ],
+        commonError: "Writing *voy a el centro* instead of *voy al centro*, or forgetting that *el centro* is masculine when choosing an adjective (*muy animado*, not *animada*).",
+        difficulty: "core",
+        guideRef: "extended-sentences",
+        hints: [
+          "Keep the core *voy al centro* intact, then add one block at a time: when? who with or how?",
+          "Add an opinion (*y me encanta*) and a reason with an intensifier (*porque es bastante…* — remember *el centro* is masculine).",
+          "Finish with a contrast: *; sin embargo, …* or *, aunque …* (never *aunque… pero…*).",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q07",
+        question:
+          "Translate this three-time-frame mini-diary into Spanish. Check every verb ending and written accent:\n\n    1. Yesterday there was a concert in the square and I ate churros.\n    2. Normally I go to the park with my friends because it is very quiet.\n    3. Next Saturday we are going to visit the museum — it's going to be great!",
+        marks: 4,
+        modelAnswer:
+          "1. *Ayer hubo un concierto en la plaza y comí churros.*\n2. *Normalmente voy al parque con mis amigos porque es muy tranquilo.*\n3. *El sábado que viene vamos a visitar el museo: ¡va a ser genial!*",
+        markScheme: [
+          {
+            point: "Past sentence uses hubo (there was) and comí (I ate, with accent)",
+            keywords: ["hubo", "comí", "comi"],
+          },
+          {
+            point: "Present sentence uses Normalmente voy al parque + porque es muy tranquilo (masculine)",
+            keywords: ["normalmente", "voy al parque", "tranquilo"],
+          },
+          {
+            point: "Future nosotros form: El sábado que viene vamos a visitar el museo",
+            keywords: ["vamos a visitar"],
+          },
+          {
+            point: "Future opinion: va a ser genial (or estupendo / increíble)",
+            keywords: ["va a ser"],
+          },
+        ],
+        commonError: "Dropping the accent on *comí*, writing *voy a visitar* ('I') instead of *vamos a visitar* ('we'), or missing the *a* in *vamos a visitar / va a ser*.",
+        difficulty: "core",
+        guideRef: "three-time-frames",
+        hints: [
+          "Sentence 1: 'there was' (one-off event) = *hubo*; 'I ate' = regular *-er* preterite *comí*.",
+          "Sentence 2: *a + el = al* (*al parque*), and *el parque* is masculine (*tranquilo*).",
+          "Sentence 3: 'we are going to visit' = *vamos a visitar*; 'it's going to be' = *va a ser*.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q08",
+        question:
+          "Write a short speech (4–5 sentences) in Spanish to your local council (*el ayuntamiento*) about improving your town. Include:\n\n- one positive using *Lo mejor de mi ciudad/pueblo es…*\n- two problems using *hay* + agreeing quantity words (*mucho/a, demasiado/a/os/as, pocas*)\n- the double negative *no hay nada para los jóvenes*\n- a wish for change using the fixed chunk *Me gustaría que hubiera…*",
+        marks: 4,
+        modelAnswer:
+          "*Buenos días. Lo mejor de mi ciudad es que es bastante limpia y tiene un parque precioso cerca del centro. Sin embargo, lo malo es que hay demasiado tráfico y mucha contaminación en las calles principales. Además, no hay nada para los jóvenes en mi barrio y hay pocas zonas verdes en el norte. Por eso, me gustaría que hubiera un polideportivo moderno y más parques.*\n\n(Good morning. The best thing about my city is that it is quite clean and has a beautiful park near the centre. However, the bad thing is that there is too much traffic and a lot of pollution on the main streets. In addition, there is nothing for young people in my neighbourhood and there are few green spaces in the north. That's why I would like there to be a modern sports centre and more parks.)",
+        markScheme: [
+          {
+            point: "Positive feature introduced accurately with Lo mejor de mi ciudad/pueblo es (que)…",
+            keywords: ["lo mejor"],
+          },
+          {
+            point: "Two town problems named with accurate agreement on mucho/a, demasiado/a/os/as or pocas",
+            keywords: [
+              "tráfico",
+              "trafico",
+              "contaminación",
+              "contaminacion",
+              "basura",
+              "ruido",
+              "coches",
+              "turistas",
+              "zonas verdes",
+              "gente",
+            ],
+          },
+          {
+            point: "Double negative used accurately: no hay nada para los jóvenes",
+            keywords: ["no hay nada"],
+          },
+          {
+            point: "Wish stated using the exact fixed chunk me gustaría que hubiera…",
+            keywords: ["me gustaría que hubiera", "me gustaria que hubiera", "hubiera"],
+          },
+        ],
+        commonError: "Writing *Hay nada para los jóvenes* (forgetting *no*) or altering the fixed chunk to *me gustaría que hay*.",
+        difficulty: "challenge",
+        guideRef: "pros-and-cons",
+        hints: [
+          "Open with *Lo mejor de mi ciudad es que…* (followed by a verb) or *Lo mejor de mi ciudad es…* (followed by a noun).",
+          "Check gender for every problem noun: *el tráfico / el ruido / los coches* (m) vs *la contaminación / la basura / la gente / las zonas verdes* (f).",
+          "Remember Spanish needs BOTH *no* and *nada*: *no hay nada para los jóvenes*. Copy *me gustaría que hubiera…* without changing a letter.",
+        ],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q09",
+        question:
+          "Read this flawed draft by a student:\n\n    Mi ciudad es muy limpio y es muy moderna y es en la costa. Hay muy tráfico en el centro, porque voy al colegio en metro. Me encanta mi ciudad porque es bonita, aunque pero es un poco ruidoso.\n\nRewrite the whole paragraph in clean, accurate Spanish, fixing ALL **four** types of mistake (gender/location verb, *muy* vs *mucho*, cause/result connective, and *aunque* + agreement).",
+        marks: 4,
+        modelAnswer:
+          "*Mi ciudad es muy limpia y moderna; además, está situada en la costa. Hay mucho tráfico en el centro; por eso voy al colegio en metro. Me encanta mi ciudad porque es bonita, aunque es un poco ruidosa.*\n\n(My city is very clean and modern; what's more, it is located on the coast. There is a lot of traffic in the centre; that's why I go to school by metro. I love my city because it is pretty, although it is a bit noisy.)",
+        markScheme: [
+          {
+            point: "Fixes gender (limpia) and uses estar for location (está / está situada en la costa)",
+            keywords: ["limpia", "está", "esta"],
+          },
+          {
+            point: "Replaces muy tráfico with mucho tráfico (or demasiado tráfico)",
+            keywords: ["mucho tráfico", "mucho trafico", "demasiado tráfico", "demasiado trafico"],
+          },
+          {
+            point: "Replaces porque with a result connective (por eso or así que)",
+            keywords: ["por eso", "así que", "asi que"],
+          },
+          {
+            point: "Removes the extra pero after aunque and makes ruidosa feminine",
+            keywords: ["aunque", "ruidosa"],
+          },
+        ],
+        commonError: "Fixing *aunque pero* by deleting *pero* but forgetting to change *ruidoso* to *ruidosa* to match *la ciudad*.",
+        difficulty: "challenge",
+        guideRef: "extended-sentences",
+        hints: [
+          "Sentence 1: check agreement with *la ciudad* (*limpio → ?*) and which verb expresses location (*es → ?*). Can you also cut the chained *y… y…*?",
+          "Sentence 2: *tráfico* is a noun (so not *muy*), and going by metro is the **result** of the traffic (so not *porque*).",
+          "Sentence 3: *aunque* already contrasts — remove *pero*, then check the gender of *ruidoso*.",
+        ],
+        strategy: "Translate back to check",
+      },
+      {
+        kind: "written",
+        id: "mi-ciudad-p4-q10",
+        question:
+          "Write a 60–80 word blog post in Spanish titled **Un lugar especial** (A special place) about a real or imagined town, moving across **all three time frames**. Include:\n\n- where it is located and two agreeing adjectives (present)\n- a balanced view (*lo bueno / lo malo*) plus at least two varied connectives\n- two activities from a past visit (preterite) + a past opinion (*fue…*)\n- a future plan (*voy a / vamos a* + infinitive) + a future opinion (*va a ser…*)",
+        marks: 5,
+        modelAnswer:
+          "*Un lugar especial: Granada. Granada es una ciudad histórica y preciosa que está situada en el sur de España, cerca de las montañas. Lo bueno es que el casco antiguo es impresionante; sin embargo, en verano hace demasiado calor y hay tantos turistas. El año pasado fui allí con mi familia. Visité la Alhambra y comí tapas en una plaza animada. ¡Fue increíble! El verano que viene voy a volver con mis amigos porque quiero ver más museos. ¡Va a ser genial!*\n\n(A special place: Granada. Granada is a historic and beautiful city located in the south of Spain, near the mountains. The good thing is that the old town is impressive; however, in summer it is too hot and there are so many tourists. Last year I went there with my family. I visited the Alhambra and ate tapas in a lively square. It was incredible! Next summer I am going to go back with my friends because I want to see more museums. It is going to be great!)",
+        markScheme: [
+          {
+            point: "Present description with estar for location and two accurately agreeing adjectives",
+            keywords: ["está", "esta", "situada", "situado", "ciudad", "pueblo"],
+          },
+          {
+            point: "Balanced view with lo bueno/malo/mejor/peor and at least two varied connectives",
+            keywords: ["lo bueno", "lo malo", "lo mejor", "lo peor"],
+          },
+          {
+            point: "Past time signpost + at least two accurate preterite verbs (with accents on regular yo forms)",
+            keywords: ["fui", "fuimos", "visité", "comí", "compré", "vi", "hice", "hubo"],
+          },
+          {
+            point: "Future time signpost + accurate ir a + infinitive",
+            keywords: ["voy a", "vamos a"],
+          },
+          {
+            point: "Opinions given in at least two tenses (past fue… and future va a ser…)",
+            keywords: ["fue", "va a ser"],
+          },
+        ],
+        commonError: "Putting a past verb after a future signpost (or vice versa), or omitting the accents on regular preterites like *visité, comí, compré*.",
+        difficulty: "challenge",
+        guideRef: "three-time-frames",
+        hints: [
+          "Plan three mini-sections with clear signposts: present (*Es / Está / Lo bueno…*), past (*El verano pasado fui…*), future (*El año que viene voy a…*).",
+          "Check regular *yo* preterite accents (*visité, comí, compré*) vs irregulars with no accent (*fui, vi, hice*).",
+          "Show off opinions across time: *¡Fue genial!* in the past and *¡Va a ser increíble!* in the future.",
+        ],
+        strategy: "Use the time phrase",
+      },
+    ],
+  },
 ];

@@ -479,4 +479,345 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+
+  // ---------------------------- PRACTICE PAPER 4 ----------------------------
+  {
+    id: "preterito-p4",
+    title: "Practice Paper 4",
+    questions: [
+      {
+        kind: "written",
+        id: "preterito-p4-q01",
+        question:
+          "Compare these two sentences:\n\n    Compro una camiseta.\n    Compró una camiseta.\n\nExplain in English what each sentence means, and say how the written accent changes both the **person** and the **tense**.",
+        marks: 2,
+        modelAnswer:
+          "*Compro una camiseta* means 'I buy a T-shirt' (present tense, *yo*, stressed on the first syllable: *COM-pro*).\n\n*Compró una camiseta* means 'He/she bought a T-shirt' (preterite/past tense, *él / ella*, stressed on the final syllable: *com-PRÓ*). Adding the accent moves the stress to the end and changes both who did the action (*yo* → *él / ella*) and when it happened (present → past).",
+        markScheme: [
+          {
+            point: "Compro = 'I buy' (present tense, yo)",
+            keywords: ["i buy", "present", "compro"],
+          },
+          {
+            point: "Compró = 'he/she bought' (preterite/past tense, él/ella) — the accent shifts stress and changes both person and tense",
+            keywords: ["bought", "past", "preterite", "he", "she", "stress", "accent"],
+          },
+        ],
+        commonError: "Thinking *compró* means 'I bought' — for *yo*, the *-ar* preterite ending is *-é* (*compré*), not *-ó*.",
+        difficulty: "warmup",
+        guideRef: "regular-ar-preterite",
+        hints: [
+          "Say *COM-pro* and *com-PRÓ* aloud — where does the stress fall in each?",
+          "In the *-ar* preterite, *-é* means 'I' and *-ó* means 'he/she'.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "written",
+        id: "preterito-p4-q02",
+        question:
+          "Explain in English why *comí* and *comió* carry written accents in the preterite, whereas *vi* and *vio* (from *ver*) do **not**.",
+        marks: 2,
+        modelAnswer:
+          "In Spanish, words ending in a vowel are normally stressed on the second-to-last syllable. *Co-MÍ* and *co-MIÓ* each have two syllables with the stress on the **last** syllable, breaking the default rule, so they need a written accent to mark the stress.\n\n*Vi* and *vio* are each only **one syllable** (in *vio*, *io* is pronounced as one quick glide), so there is no choice of syllable to mark and no written accent is needed.",
+        markScheme: [
+          {
+            point: "Comí and comió have two syllables with stress on the last syllable (breaking the default rule), so they need an accent",
+            keywords: ["two syllables", "syllables", "last syllable", "stress", "default"],
+          },
+          {
+            point: "Vi and vio are each only one syllable (one glide), so there is no choice of syllable to mark and no accent",
+            keywords: ["one syllable", "single syllable", "no accent", "glide"],
+          },
+        ],
+        commonError: "Writing *ví* or *vió* by copying the accented endings of *comí* and *comió*.",
+        difficulty: "warmup",
+        guideRef: "regular-er-ir-preterite",
+        hints: [
+          "Count the syllables in *co-mió* and then in *vio*.",
+          "A written accent shows which syllable is stressed — what happens when a word has only one syllable?",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "written",
+        id: "preterito-p4-q03",
+        question:
+          "This short paragraph contains **three** preterite verb mistakes. Copy out the corrected paragraph in Spanish and briefly explain each fix.\n\n> Ayer me despierté a las siete y me duché. Luego yo ayudó a mi madre en la cocina. ¿Y tú? ¿Limpiastes tu dormitorio ayer?",
+        marks: 3,
+        modelAnswer:
+          "*Ayer me desperté a las siete y me duché. Luego yo ayudé a mi madre en la cocina. ¿Y tú? ¿Limpiaste tu dormitorio ayer?*\n\n1. *me despierté* → **me desperté**: *-ar* boot verbs lose the stem change in the preterite.\n2. *ayudó* → **ayudé**: the subject is *yo*, so the *-ar* preterite ending is *-é* (not *-ó*, which means 'he/she').\n3. *limpiastes* → **limpiaste**: the *tú* preterite ending *-aste* never takes a final *-s*.",
+        markScheme: [
+          {
+            point: "me despierté → me desperté (-ar boot verbs lose the boot in the preterite)",
+            keywords: ["me desperté", "desperté", "desperte", "boot"],
+          },
+          {
+            point: "ayudó → ayudé (yo preterite ending for -ar verbs is -é, not -ó)",
+            keywords: ["ayudé", "ayude"],
+          },
+          {
+            point: "limpiastes → limpiaste (the tú preterite ending -aste never has a final -s)",
+            keywords: ["limpiaste"],
+          },
+        ],
+        commonError: "Overlooking *limpiastes* because present-tense *tú* ends in *-s* (*limpias*), or keeping the *e → ie* boot in *despertarse*.",
+        difficulty: "core",
+        guideRef: "regular-ar-preterite",
+        hints: [
+          "Check every verb one by one: *me despierté*, *me duché*, *ayudó*, *limpiastes*.",
+          "Does an *-ar* boot verb (*despertarse*) keep its *ie* stem change in the preterite?",
+          "Check the ending on *yo ayudó* and the final letter of *limpiastes*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "written",
+        id: "preterito-p4-q04",
+        question:
+          "Translate these three sentences into Spanish, paying close attention to spelling changes and where they apply.\n\n1. Yesterday I started my homework at five.\n2. My sister played football in the park.\n3. Last night my cousins read a book.",
+        marks: 3,
+        modelAnswer:
+          "1. *Ayer empecé los deberes a las cinco.* (also *mis deberes*)\n2. *Mi hermana jugó al fútbol en el parque.*\n3. *Anoche mis primos leyeron un libro.*",
+        markScheme: [
+          {
+            point: "Ayer empecé los deberes a las cinco (empezar → empecé: z → c in yo, no boot)",
+            keywords: ["empecé", "empece", "deberes"],
+          },
+          {
+            point: "Mi hermana jugó al fútbol en el parque (regular jugó: no u and no boot in ella)",
+            keywords: ["jugó", "jugo", "fútbol", "futbol"],
+          },
+          {
+            point: "Anoche mis primos leyeron un libro (leer → leyeron: i → y in ellos)",
+            keywords: ["leyeron", "libro"],
+          },
+        ],
+        commonError: "Writing *juguó* or *juegó* for *ella* (the *-gar* change is *yo* only and there is no boot), or writing *leieron* instead of *leyeron*.",
+        difficulty: "core",
+        guideRef: "spelling-changes",
+        hints: [
+          "Sentence 1: *empezar* ends in *-zar* — how does the *yo* form change before *-é*?",
+          "Sentence 2: *mi hermana* = *ella* — remember *-gar* changes happen ONLY in *yo*, and *jugar* loses its boot.",
+          "Sentence 3: *leer* turns *i* into *y* in *él / ella* (*leyó*) and *ellos* (*leyeron*).",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "preterito-p4-q05",
+        question:
+          "Translate these three sentences into Spanish.\n\n1. Yesterday it was very hot and sunny.\n2. Last week it rained a lot, so I was at home all day.\n3. On Sunday I had to wash up.",
+        marks: 3,
+        modelAnswer:
+          "1. *Ayer hizo mucho calor y (hizo) sol.*\n2. *La semana pasada llovió mucho, así que estuve en casa todo el día.*\n3. *El domingo tuve que fregar los platos.* (also *lavar los platos*)",
+        markScheme: [
+          {
+            point: "Ayer hizo mucho calor y (hizo) sol (hizo, not fue; mucho calor, not muy calor)",
+            keywords: ["hizo mucho calor", "hizo", "calor", "sol"],
+          },
+          {
+            point: "La semana pasada llovió mucho, así que estuve en casa todo el día (feminine pasada, llovió, estuve without accent)",
+            keywords: ["la semana pasada", "llovió", "llovio", "estuve"],
+          },
+          {
+            point: "El domingo tuve que fregar / lavar los platos (tuve que + infinitive, no accent on tuve)",
+            keywords: ["tuve que", "fregar", "lavar", "platos"],
+          },
+        ],
+        commonError: "Writing *fue muy calor* instead of *hizo mucho calor*, *la semana pasado* instead of *pasada*, or conjugating the second verb after *tuve que* (*tuve que fregué*).",
+        difficulty: "core",
+        guideRef: "irregular-preterites",
+        hints: [
+          "Sentence 1: past weather uses *hizo* (not *fue*) and *mucho* before *calor*.",
+          "Sentence 2: check agreement in *la semana pasada*, use *llovió* ('it rained') and *estuve* (location).",
+          "Sentence 3: 'I had to' = *tuve que* + infinitive (no accent on *tuve*).",
+        ],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "written",
+        id: "preterito-p4-q06",
+        question:
+          "In the present tense, *volver*, *dormir* and *pedir* are all boot (stem-changing) verbs. Explain in English how **-er** boot verbs and **-ir** boot verbs behave differently in the preterite, and give the *yo* and *él / ella* preterite forms of *volver* and *dormir* to prove your point.",
+        marks: 3,
+        modelAnswer:
+          "**-er boot verbs** lose their stem change completely in the preterite and conjugate regularly: *volver* → *volví* (*yo*) and *volvió* (*él / ella*) — never *vuelví* or *vuelvió*.\n\n**-ir boot verbs** keep a small stem change (*o → u* or *e → i*), but **only** in the *él / ella* and *ellos / ellas* forms. For *dormir*, *yo* is regular (*dormí*), while *él / ella* changes *o → u* (*durmió*; and *ellos* is *durmieron*).",
+        markScheme: [
+          {
+            point: "-er boot verbs lose the boot completely in the preterite, with volver → volví and volvió",
+            keywords: ["volví", "volvi", "volvió", "volvio"],
+          },
+          {
+            point: "-ir boot verbs keep a small vowel change (o → u or e → i) ONLY in él / ella and ellos",
+            keywords: ["él", "ella", "ellos", "only", "change"],
+          },
+          {
+            point: "Correct forms of dormir: dormí (yo — no change) and durmió (él / ella — o → u)",
+            keywords: ["dormí", "dormi", "durmió", "durmio"],
+          },
+        ],
+        commonError: "Applying the *o → u* change to the *yo* form (*durmí*) or keeping the present-tense *ue* boot in *volver* (*vuelvió*).",
+        difficulty: "core",
+        guideRef: "regular-er-ir-preterite",
+        hints: [
+          "First check *-er* boot verbs (*volver, perder*): do they keep any boot in the preterite?",
+          "Then check *-ir* boot verbs (*dormir, pedir, preferir*): in which two persons do they make a small vowel change?",
+          "Give both *yo* and *él / ella* for *volver* and *dormir* to contrast them clearly.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "preterito-p4-q07",
+        question:
+          "Turn these notes about a class trip to Barcelona into a 3–4 sentence paragraph in Spanish. Include at least **three sequencers** (*primero, luego, después, al final*) and **two past opinions** (one with *fue* or *lo pasamos*, and one using *me gustó / me gustaron* accurately).\n\n- When: two weeks ago\n- Activity 1: visited the Sagrada Familia\n- Activity 2: ate churros in a café (liked the churros)\n- Activity 3: went back home by train (had a brilliant time)",
+        marks: 4,
+        modelAnswer:
+          "*Hace dos semanas fui a Barcelona con mi clase. Primero visitamos la Sagrada Familia. Luego comimos churros en una cafetería y me gustaron mucho los churros. Al final volvimos a casa en tren. ¡Lo pasamos bomba y fue genial!*\n\n(Two weeks ago I went to Barcelona with my class. First we visited the Sagrada Familia. Then we ate churros in a café and I liked the churros a lot. In the end we went back home by train. We had a brilliant time and it was great!)",
+        markScheme: [
+          {
+            point: "Past time phrase with hace first: Hace dos semanas",
+            keywords: ["hace dos semanas", "hace"],
+          },
+          {
+            point: "At least three sequencers linking accurate preterite actions (visitamos, comimos, volvimos)",
+            keywords: ["primero", "luego", "después", "despues", "al final"],
+          },
+          {
+            point: "Plural past gustar / encantar opinion for los churros (me gustaron / me encantaron)",
+            keywords: ["gustaron", "encantaron", "churros"],
+          },
+          {
+            point: "Second past opinion using fue or lo pasamos / lo pasé",
+            keywords: ["lo pasamos", "lo pasé", "lo pase", "fue"],
+          },
+        ],
+        commonError: "Writing *dos semanas hace* instead of *hace dos semanas*, or using singular *me gustó los churros* instead of plural *me gustaron los churros*.",
+        difficulty: "core",
+        guideRef: "past-time-phrases",
+        hints: [
+          "'Two weeks ago' starts with *hace*: *Hace dos semanas…*",
+          "Check the *nosotros* preterite of *-er* verbs (*comer* → *comimos*, *volver* → *volvimos*).",
+          "Because *los churros* is plural, use *me gustaron* (or *me encantaron*), not singular *me gustó*.",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+      {
+        kind: "written",
+        id: "preterito-p4-q08",
+        question:
+          "Look at this present-tense sentence:\n\n    Normalmente voy al parque con mi perro y como un helado.\n\nRewrite it for **nosotros** ('we') in **all three time frames**, starting each sentence with the time phrase given:\n\n1. **Past:** *El domingo pasado…*\n2. **Present:** *Normalmente…*\n3. **Near future:** *El domingo que viene…*\n\nThen add a fourth sentence giving an opinion about **next Sunday** (*El domingo que viene…*).",
+        marks: 4,
+        modelAnswer:
+          "1. *El domingo pasado fuimos al parque con nuestro perro y comimos un helado.*\n2. *Normalmente vamos al parque con nuestro perro y comemos un helado.*\n3. *El domingo que viene vamos a ir al parque con nuestro perro y vamos a comer un helado.*\n4. *El domingo que viene va a ser genial.* (also *divertido / estupendo*)",
+        markScheme: [
+          {
+            point: "Past (nosotros): El domingo pasado fuimos al parque … y comimos un helado (comimos, not comemos)",
+            keywords: ["fuimos", "comimos"],
+          },
+          {
+            point: "Present (nosotros): Normalmente vamos al parque … y comemos un helado",
+            keywords: ["vamos", "comemos"],
+          },
+          {
+            point: "Near future (nosotros): El domingo que viene vamos a ir … y (vamos a) comer un helado (infinitives after vamos a)",
+            keywords: ["vamos a ir", "comer"],
+          },
+          {
+            point: "Future opinion using va a ser + adjective (e.g. va a ser genial / divertido)",
+            keywords: ["va a ser"],
+          },
+        ],
+        commonError: "Writing *comemos* in the past sentence (forgetting that *-er* verbs change to *comimos*), or conjugating the second verb in the near future (*vamos a comemos*).",
+        difficulty: "challenge",
+        guideRef: "three-tenses",
+        hints: [
+          "Change the subject of both verbs (*ir* and *comer*) from *yo* to *nosotros* in every sentence.",
+          "In the past, *ir* → *fuimos* and *-er* verb *comer* → *comimos* (different from present *comemos*!).",
+          "In the near future, use *vamos a* + infinitive (*vamos a ir … y vamos a comer*).",
+          "For a future opinion ('it's going to be…'), use *va a ser* + adjective.",
+        ],
+        strategy: "Use the time phrase",
+      },
+      {
+        kind: "written",
+        id: "preterito-p4-q09",
+        question:
+          "Rewrite this short paragraph about **your cousins** (*mis primos*), changing the person from *yo* to *ellos* wherever needed.\n\n> El verano pasado estuve dos semanas en Valencia. Tuve suerte porque hizo sol todos los días. Leí dos libros en la playa, di un paseo por el centro y al final hice natación.",
+        marks: 4,
+        modelAnswer:
+          "*El verano pasado mis primos estuvieron dos semanas en Valencia. Tuvieron suerte porque hizo sol todos los días. Leyeron dos libros en la playa, dieron un paseo por el centro y al final hicieron natación.*\n\n(Last summer my cousins were in Valencia for two weeks. They were lucky because it was sunny every day. They read two books on the beach, went for a walk in the town centre and in the end went swimming.)",
+        markScheme: [
+          {
+            point: "estuvieron and tuvieron (irregular u-family stems + -ieron, no accents)",
+            keywords: ["estuvieron", "tuvieron"],
+          },
+          {
+            point: "hizo sol stays unchanged (weather is impersonal — do not change it to hicieron)",
+            keywords: ["hizo sol", "hizo"],
+          },
+          {
+            point: "leyeron (leer: i → y in ellos)",
+            keywords: ["leyeron"],
+          },
+          {
+            point: "dieron un paseo and hicieron natación (irregular ellos forms, no accents)",
+            keywords: ["dieron", "hicieron"],
+          },
+        ],
+        commonError: "Changing impersonal weather *hizo sol* to *hicieron sol*, writing *leieron* instead of *leyeron*, or writing *daron* instead of *dieron*.",
+        difficulty: "challenge",
+        guideRef: "irregular-preterites",
+        hints: [
+          "Underline all six verbs first: *estuve, tuve, hizo, leí, di, hice*.",
+          "Careful with *hizo sol* — who is the subject of a weather expression? Should it change to *ellos*?",
+          "*Estar*, *tener* and *hacer* keep their irregular stems (*estuv-, tuv-, hic-*) and add *-ieron* with no accents.",
+          "Check *leer* (*i → y* → *leyeron*) and *dar* (takes *-er/-ir* endings → *dieron*).",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "written",
+        id: "preterito-p4-q10",
+        question:
+          "Your Spanish exchange partner Pablo asks about your week and your plans. Write a 5–6 sentence reply in Spanish covering **all five** bullet points:\n\n- something you **had to** do yesterday (*tuve que* + infinitive) and one activity with a spelling-change *yo* verb (*saqué, fregué, empecé, jugué, llegué, toqué…*)\n- what the **weather** was like yesterday (*hizo… / llovió / nevó*)\n- what you **normally** do after school (present tense + present time phrase)\n- what you and your family or friends **are going to do** next weekend (*vamos a* + infinitive + future time phrase)\n- an opinion about next weekend in the **near future** (*va a ser…*)",
+        marks: 5,
+        modelAnswer:
+          "*¡Hola, Pablo! Ayer llovió mucho por la tarde, así que estuve en casa. Primero tuve que ordenar mi dormitorio y luego fregué los platos y empecé los deberes a las cinco. Normalmente después del colegio hago natación o escucho música en mi dormitorio. El fin de semana que viene vamos a ir a la playa con mis primos y vamos a comer en una terraza. ¡Va a ser genial!*\n\n(Hi Pablo! Yesterday it rained a lot in the afternoon, so I was at home. First I had to tidy my bedroom and then I washed up and started my homework at five. Normally after school I go swimming or listen to music in my bedroom. Next weekend we are going to go to the beach with my cousins and we are going to eat on a terrace. It's going to be great!)",
+        markScheme: [
+          {
+            point: "Past obligation (tuve que + infinitive) and a correct spelling-change yo preterite (saqué, fregué, empecé, jugué, llegué, toqué, busqué, pagué)",
+            keywords: ["tuve que", "saqué", "saque", "fregué", "fregue", "empecé", "empece", "jugué", "jugue", "llegué", "llegue", "toqué", "toque", "busqué", "busque", "pagué", "pague"],
+          },
+          {
+            point: "Accurate past weather expression (hizo calor / sol / frío / buen tiempo, llovió or nevó)",
+            keywords: ["hizo", "llovió", "llovio", "nevó", "nevo"],
+          },
+          {
+            point: "Present-tense routine after school with a present time phrase (normalmente, cada día, a veces, los lunes…)",
+            keywords: ["normalmente", "cada día", "cada dia", "a veces", "todos los días", "los "],
+          },
+          {
+            point: "Near future plan for nosotros (vamos a + infinitive) with a future time phrase",
+            keywords: ["vamos a", "que viene", "próxima", "proxima", "mañana", "manana"],
+          },
+          {
+            point: "Future opinion using va a ser + adjective",
+            keywords: ["va a ser"],
+          },
+        ],
+        commonError: "Using *fue calor* for weather, conjugating the second verb after *tuve que* or *vamos a*, or giving the closing opinion in the past (*fue genial*) instead of the future (*va a ser genial*).",
+        difficulty: "challenge",
+        guideRef: "three-tenses",
+        hints: [
+          "Plan in three mini-blocks: yesterday (past) → normally (present) → next weekend (near future).",
+          "Check *tuve que* + infinitive (no accent on *tuve*, keep the second verb as an infinitive) and include one *-car/-gar/-zar* *yo* form.",
+          "For past weather use *hizo calor / sol / frío*, *llovió* or *nevó* — never *fue calor*.",
+          "Finish with *vamos a* + infinitive and a future verdict: *¡Va a ser genial / emocionante!*",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+    ],
+  },
 ];

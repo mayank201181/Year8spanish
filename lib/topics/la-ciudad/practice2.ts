@@ -333,4 +333,363 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+
+  // ============================ Practice Paper 4 ============================
+  {
+    id: "la-ciudad-p4",
+    title: "Practice Paper 4",
+    questions: [
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q01",
+        question:
+          "Write each of these three Spanish nouns with its correct article (*el* or *la*), and briefly explain the gender rule (or exception) for each one:\n\n- *estación de tren*\n- *castillo*\n- *mapa*",
+        marks: 3,
+        modelAnswer:
+          "- **la estación de tren**: feminine because every noun ending in *-ción* is feminine, and in a two-word place the first noun (*estación*) sets the gender.\n- **el castillo**: masculine because nouns ending in *-o* are normally masculine.\n- **el mapa**: masculine even though it ends in *-a* — it is a famous rebel/exception that must be learned with *el*.",
+        markScheme: [
+          {
+            point: "*la estación de tren* — feminine (*-ción* is always feminine; first noun sets gender)",
+            keywords: ["la estación", "ción", "feminine"],
+          },
+          {
+            point: "*el castillo* — masculine (ends in *-o*)",
+            keywords: ["el castillo", "masculine", "-o"],
+          },
+          {
+            point: "*el mapa* — masculine rebel / exception despite ending in *-a*",
+            keywords: ["el mapa", "exception", "rebel"],
+          },
+        ],
+        commonError:
+          "Writing *la mapa* because it ends in *-a*, or changing *la estación de tren* to *el* because *tren* is masculine.",
+        difficulty: "warmup",
+        guideRef: "places-in-town",
+        hints: [
+          "Check the ending of the main noun in each item: *-ción*, *-o*, *-a*.",
+          "Remember the one masculine rebel ending in *-a* from the *Gender detective* list.",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q02",
+        question:
+          "Write the plural (with *los* or *las*) of each place below, and state the spelling or accent rule you used for each one:\n\n- *el hospital*\n- *la estación de metro*\n- *el autobús*",
+        marks: 3,
+        modelAnswer:
+          "- **los hospitales**: *hospital* ends in a consonant, so add *-es*.\n- **las estaciones de metro**: in a *place + de + label* phrase, only the first noun becomes plural, and *-ión → -iones* drops its written accent.\n- **los autobuses**: *autobús* ends in a consonant, so add *-es*, and *-ús → -uses* drops its written accent.",
+        markScheme: [
+          {
+            point: "*los hospitales* — consonant ending adds *-es*",
+            keywords: ["los hospitales", "hospitales", "consonant"],
+          },
+          {
+            point: "*las estaciones de metro* — only the first noun becomes plural and the accent disappears",
+            keywords: ["las estaciones de metro", "estaciones de metro"],
+          },
+          {
+            point: "*los autobuses* — adds *-es* and drops the written accent",
+            keywords: ["los autobuses", "autobuses"],
+          },
+        ],
+        commonError:
+          "Keeping the written accents in the plural (*estaciónes*, *autobúses*) or making *metro* plural (*estaciones de metros*).",
+        difficulty: "warmup",
+        guideRef: "hay-un-una",
+        hints: [
+          "Consonant endings add *-es*; check what happens to written accents on *-ión* and *-ús*.",
+          "In *la estación de metro*, *de metro* is just a label describing the station.",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q03",
+        question:
+          "Explain two Spanish vocabulary traps from this topic:\n\n1. Why English speakers often misunderstand *la librería*, and what the Spanish word for 'the library' actually is.\n2. How context changes the meaning of *el banco* in *Hay un banco en el parque* versus *En el banco se puede sacar dinero*.",
+        marks: 3,
+        modelAnswer:
+          "1. *La librería* is a **false friend**: it looks like 'library', but it actually means **the bookshop** (where you buy a *libro*). The Spanish for 'the library' (where you borrow books) is **la biblioteca**.\n2. *El banco* means both **bench** and **bank**. In *Hay un banco en el parque* ('There is a bench in the park'), the park context shows it is a **bench**; in *En el banco se puede sacar dinero* ('In the bank you can take out money'), *sacar dinero* shows it is a **bank**.",
+        markScheme: [
+          {
+            point: "Identifies *la librería* as a false friend meaning 'the bookshop' (not library)",
+            keywords: ["bookshop", "false friend", "librería"],
+          },
+          {
+            point: "Gives *la biblioteca* as the Spanish for 'the library'",
+            keywords: ["biblioteca"],
+          },
+          {
+            point: "Distinguishes the two meanings of *el banco* using context: 'bench' in the park and 'bank' for taking out money",
+            keywords: ["bench", "bank"],
+          },
+        ],
+        commonError:
+          "Translating *la librería* as 'library' or forgetting that *el banco* can mean 'bench' as well as 'bank'.",
+        difficulty: "core",
+        guideRef: "places-in-town",
+        hints: [
+          "Think about *biblio-* (like 'bibliography') vs *libro* ('book') — one lends books, the other sells them.",
+          "Read the clues around *el banco*: *en el parque* vs *sacar dinero* ('take out money').",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q04",
+        question:
+          "A visitor asks you two questions:\n\n1. *¿Hay un banco por aquí?*\n2. *¿Hay una piscina en tu barrio?*\n\nWrite a short Spanish reply to each question **without repeating** *banco* or *piscina*: say **yes** to the first (it is in the square) and **no, not a single one** (using *ninguna*) to the second. Then explain why the word for 'one' changes in your first reply.",
+        marks: 3,
+        modelAnswer:
+          "1. ***Sí, hay uno en la plaza.***\n2. ***No, no hay ninguna.***\n\n**Explanation:** When a masculine noun is not repeated after *hay*, *un* changes to **uno** (*hay uno*, never *hay un*). Feminine *una / ninguna* stays the same.",
+        markScheme: [
+          {
+            point: "Accurate affirmative reply using *uno*: *Sí, hay uno en la plaza.*",
+            keywords: ["hay uno", "en la plaza"],
+          },
+          {
+            point: "Accurate negative reply with double negative and feminine *ninguna*: *No, no hay ninguna.*",
+            keywords: ["no hay ninguna", "ninguna"],
+          },
+          {
+            point: "Explains that *un* becomes *uno* when the masculine noun is omitted / not repeated",
+            keywords: ["uno", "noun", "repeated"],
+          },
+        ],
+        commonError:
+          "Writing *Sí, hay un en la plaza* (leaving *un* without a noun after it) or dropping *no* before *hay ninguna*.",
+        difficulty: "core",
+        guideRef: "hay-un-una",
+        hints: [
+          "Check the *Asking* replies in the *Hay un, una…* section: what does *un* become when *banco* is left out?",
+          "Spanish needs a double negative with *ningún / ninguna*: *No, ___ hay ___.*",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q05",
+        question:
+          "Explain how ordinal numbers change in *la primera calle* vs *el primer semáforo* (and *la tercera calle* vs *el tercer piso*). Then translate into Spanish using the **tú** form:\n\n'Go up the street as far as the first traffic lights and turn left.'",
+        marks: 3,
+        modelAnswer:
+          "**Explanation:** Ordinal numbers work like adjectives, so they take feminine *-a* with feminine *la calle* (*la primera calle, la tercera calle*). Right before a **masculine singular** noun, *primero* and *tercero* drop their final *-o* to become **primer** and **tercer** (*el primer semáforo, el tercer piso*).\n\n**Translation:** ***Sube la calle hasta el primer semáforo y gira a la izquierda.*** (Also accepted: *…y tuerce a la izquierda.*)",
+        markScheme: [
+          {
+            point: "Explains feminine agreement (*primera / tercera calle*) AND dropping *-o* before masculine singular nouns (*primer semáforo / tercer piso*)",
+            keywords: ["primer", "tercer", "masculine", "feminine"],
+          },
+          {
+            point: "Translates the first clause accurately: *Sube la calle hasta el primer semáforo*",
+            keywords: ["sube la calle", "hasta", "primer semáforo"],
+          },
+          {
+            point: "Translates the turn in *tú* form: *y gira a la izquierda* (or *tuerce a la izquierda*)",
+            keywords: ["gira a la izquierda", "tuerce a la izquierda"],
+          },
+        ],
+        commonError:
+          "Writing *el primero semáforo* without dropping the *-o*, or confusing *izquierda* (left) and *derecha* (right).",
+        difficulty: "core",
+        guideRef: "directions",
+        hints: [
+          "Compare *primera* (before *calle*) with *primer* (before *semáforo*): what changed and why?",
+          "'Go up the street' = *sube la calle*; 'as far as' = *hasta*.",
+          "Remember both *gira* and *tuerce* mean 'turn' in the *tú* form.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q06",
+        question:
+          "Translate these two items into Spanish, then explain **why** *cerca* needs *de* in one sentence but drops *de* in the other:\n\n1. 'The theatre is near the park, five minutes away by bus.'\n2. 'Is the beach far? No, it is very close.'",
+        marks: 4,
+        modelAnswer:
+          "1. ***El teatro está cerca del parque, a cinco minutos en autobús.***\n2. ***¿Está lejos la playa? No, está muy cerca.***\n\n**Explanation:** *Cerca* and *lejos* take **de** when a place follows (*cerca del parque*), because *de* links them to that noun. When they stand **alone** with nothing after them (*Está lejos. Está muy cerca.*), they drop the *de*.",
+        markScheme: [
+          {
+            point: "Sentence 1 location with *estar* and contraction: *El teatro está cerca del parque*",
+            keywords: ["el teatro está", "cerca del parque"],
+          },
+          {
+            point: "Sentence 1 distance with *a* and vehicle preposition *en*: *a cinco minutos en autobús*",
+            keywords: ["a cinco minutos", "en autobús"],
+          },
+          {
+            point: "Sentence 2 question and standalone reply without *de*: *¿Está lejos la playa? No, está muy cerca.*",
+            keywords: ["está lejos", "muy cerca"],
+          },
+          {
+            point: "Explains that *cerca / lejos* take *de* before a noun/place and drop *de* when standing alone",
+            keywords: ["alone", "drop", "nothing after", "place"],
+          },
+        ],
+        commonError:
+          "Leaving a trailing *de* at the end (*Está muy cerca de*), omitting *a* before *cinco minutos*, or using *es* instead of *está*.",
+        difficulty: "core",
+        guideRef: "location-and-distance",
+        hints: [
+          "Use *estar* for location and distance, and contract *de + el parque*.",
+          "Distance frame: *a* + time + *en* + vehicle (*en autobús* — don't forget the accent on *autobús*!).",
+          "Look closely at Sentence 2: is there any place named after *lejos* or *cerca*?",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q07",
+        question:
+          "Compare these two sentences and answer the three tasks below:\n\n- Sentence A: *En el parque se puede montar en bici.*\n- Sentence B: *Nosotros podemos ir a la playa el sábado.*\n\n1. Explain the difference in meaning between *se puede* and *podemos*.\n2. Explain why *podemos* keeps its *-o-* even though *poder* is an *o→ue* boot verb, and why *montar* and *ir* both stay in the infinitive.\n3. Write one rule for a Spanish museum sign using *No se puede…* + infinitive.",
+        marks: 4,
+        modelAnswer:
+          "1. *Se puede* is **impersonal**: it means 'you can / anyone can' in general, not one specific person. *Podemos* is **personal**: it means '**we** can'.\n2. *Poder* is an *o→ue* **boot verb**, which means *nosotros* (*podemos*) and *vosotros* (*podéis*) sit outside the boot and **keep the *o***. Both *montar* and *ir* stay as infinitives because of the **two-verb rule**: when two verbs sit together, only the first verb is conjugated and the second stays in the infinitive.\n3. Example rule: ***En el museo no se puede comer.*** (or *No se puede fumar en el museo.* / *En el museo no se puede correr.*)",
+        markScheme: [
+          {
+            point: "Contrasts impersonal *se puede* ('anyone / people in general can') with personal *podemos* ('we can')",
+            keywords: ["impersonal", "general", "we can"],
+          },
+          {
+            point: "Explains that *poder* is a boot verb so *nosotros* (*podemos*) stays outside the boot and keeps *-o-*",
+            keywords: ["boot", "nosotros", "o"],
+          },
+          {
+            point: "States the two-verb rule: only the first verb is conjugated and the second verb stays as the infinitive",
+            keywords: ["two-verb", "second verb", "infinitive"],
+          },
+          {
+            point: "Writes a valid negative museum rule using *no se puede* + infinitive",
+            keywords: ["no se puede"],
+          },
+        ],
+        commonError:
+          "Writing *puedemos* for 'we can', or conjugating the verb after *no se puede* (e.g. *no se puede come*).",
+        difficulty: "core",
+        guideRef: "what-you-can-do",
+        hints: [
+          "Ask who is doing the action in Sentence A vs Sentence B.",
+          "Sketch the boot shape on the *poder* table (*puedo, puedes, puede, podemos, podéis, pueden*) — which two pronouns sit outside the boot?",
+          "Put *no* right in front of *se puede*, followed by an *-ar/-er/-ir* infinitive.",
+        ],
+        strategy: "Find the infinitive",
+      },
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q08",
+        question:
+          "Look at the town map. A tourist stops you at *Estás aquí* (facing up the main street) and asks politely: *Perdone, ¿por dónde se va al museo?*\n\nWrite a polite reply in Spanish (**usted** form, 2–3 sentences) including:\n\n- going straight on and taking the correct turning\n- where the museum is (*al final de la calle* or *enfrente*)\n- how far away it is on foot\n\nThen explain one vowel or spelling change you made to form an *usted* command.",
+        diagram: MAP_TOWN,
+        marks: 4,
+        modelAnswer:
+          "***Siga todo recto y tome la segunda calle a la izquierda. El museo está al final de la calle. Está a cinco minutos a pie.***\n\n*(Go straight on and take the second street on the left. The museum is at the end of the street. It is five minutes away on foot.)*\n\n**Grammar note:** *Usted* commands swap to the opposite vowel: *-ar* verbs like *tomar* change *-a* to *-e* (*toma → tome*), and *-er/-ir* verbs like *seguir* change to *-a* (*sigue → siga*, dropping the *u* because it is not needed before *a*).",
+        markScheme: [
+          {
+            point: "Uses *usted* command for straight on: *Siga todo recto*",
+            keywords: ["siga todo recto", "siga"],
+          },
+          {
+            point: "Uses *usted* command for the second street on the left: *tome la segunda calle a la izquierda* (or *gire / tuerza*)",
+            keywords: ["tome la segunda calle", "izquierda", "gire", "tuerza"],
+          },
+          {
+            point: "Gives accurate location and walking distance: *El museo está al final de la calle / enfrente. Está a … minutos a pie / andando.*",
+            keywords: ["está", "a pie", "andando"],
+          },
+          {
+            point: "Explains the *usted* opposite-vowel swap (e.g. *toma → tome* or *sigue → siga*)",
+            keywords: ["opposite", "vowel", "tome", "siga"],
+          },
+        ],
+        commonError:
+          "Mixing *tú* and *usted* in the same directions (*Siga todo recto y toma…*), or sending the tourist down the first street (*la biblioteca*) instead of the second (*el museo*).",
+        difficulty: "challenge",
+        guideRef: "directions",
+        hints: [
+          "Count the cross-streets on the map: is *el museo* on the first or second street, and on your left or right?",
+          "Switch EVERY command verb to *usted*: *sigue → siga*, *toma → tome*.",
+          "Finish with *El museo está…* and *Está a [number] minutos a pie.*",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q09",
+        question:
+          "Error hunt! Read this short paragraph carefully. Rewrite the whole paragraph correctly — there are **four** mistakes to fix — and briefly explain each correction:\n\n> *Ayer voy a el castillo con mis amigos. El castillo es detrás de el parque, muy lejos. Hay mucho restaurantes cerca de la plaza mayor, pero no hay un estación de tren.*",
+        marks: 4,
+        modelAnswer:
+          "**Corrected paragraph:**\n*Ayer **fui al** castillo con mis amigos. El castillo **está** detrás **del** parque, muy lejos. Hay **muchos** restaurantes cerca de la plaza mayor, pero **no hay estación** de tren.*\n\n**Four fixes:**\n1. *Ayer voy a el castillo* → *Ayer **fui al** castillo*: *ayer* ('yesterday') needs past *fui*, and *a + el* must contract to *al*.\n2. *es detrás de el parque* → ***está** detrás **del** parque*: location always takes *estar* (*está*), and *de + el* must contract to *del*.\n3. *mucho restaurantes* → ***muchos** restaurantes*: *mucho* agrees with masculine plural *restaurantes*.\n4. *no hay un estación* → ***no hay estación*** (or *no hay ninguna estación*): drop the article after *no hay* (and *estación* is feminine, not *un*).",
+        markScheme: [
+          {
+            point: "Fixes *voy a el* → *fui al* (past tense for *ayer* and mandatory *a + el* contraction)",
+            keywords: ["fui al", "fui", "al castillo"],
+          },
+          {
+            point: "Fixes *es detrás de el* → *está detrás del* (*estar* for location and *de + el* contraction)",
+            keywords: ["está detrás del", "está", "del parque"],
+          },
+          {
+            point: "Fixes *mucho restaurantes* → *muchos restaurantes* (plural agreement)",
+            keywords: ["muchos restaurantes", "muchos"],
+          },
+          {
+            point: "Fixes *no hay un estación* → *no hay estación* (or *no hay ninguna estación*) — drops article after *no hay*",
+            keywords: ["no hay estación", "no hay ninguna estación"],
+          },
+        ],
+        commonError:
+          "Fixing only half of a double trap — for example changing *es* to *está* while leaving *de el* uncontracted, or contracting *al* while leaving present-tense *voy* with *ayer*.",
+        difficulty: "challenge",
+        guideRef: "location-and-distance",
+        hints: [
+          "Check Sentence 1 for both tense (*ayer*) and a missing contraction (*a + el*).",
+          "Check Sentence 2 for both the location verb (*ser* vs *estar*) and a contraction (*de + el*).",
+          "Check Sentence 3 for adjective agreement with *restaurantes* and the article rule after *no hay*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "written",
+        id: "la-ciudad-p4-q10",
+        question:
+          "Write a **5–6 sentence** email in Spanish to a Spanish penfriend recommending a day out in your town or a Spanish city you know. Include all five elements:\n\n- one sentence joining *hay* + a place + *donde se puede* + infinitive\n- one sentence saying what there isn't (*no hay* without an article, or *no hay ningún/ninguna*)\n- one sentence with *ir a* (*voy al… / vamos a la…*) AND a distance (*a … minutos a pie / en metro / en autobús*)\n- one strong recommendation using *Te recomiendo* (+ infinitive) or *Hay que* (+ infinitive), with a reason (*porque…*)\n- one thing you can't do (*no se puede* + infinitive)",
+        marks: 5,
+        modelAnswer:
+          "*¡Hola Mateo! En mi ciudad hay un parque enorme donde se puede montar en bici y pasear con amigos. En mi barrio no hay playa, pero hay una piscina pública muy moderna. Los sábados vamos al centro comercial, que está a diez minutos en metro. Te recomiendo visitar el museo de historia porque es muy interesante, y también hay que ver la plaza mayor. Pero ojo: en el museo no se puede comer ni beber. ¡Un abrazo!*\n\n*(Hi Mateo! In my city there is a huge park where you can ride a bike and go for a walk with friends. In my neighbourhood there isn't a beach, but there is a very modern public swimming pool. On Saturdays we go to the shopping centre, which is ten minutes away by metro. I recommend visiting the history museum because it is very interesting, and you also have to see the main square. But watch out: in the museum you can't eat or drink. Best wishes!)*",
+        markScheme: [
+          {
+            point: "Joins *hay* + place + *donde se puede* + infinitive accurately (no accent on *donde*)",
+            keywords: ["hay ", "donde se puede"],
+          },
+          {
+            point: "States what there isn't with *no hay* (no article, or *ningún / ninguna*)",
+            keywords: ["no hay"],
+          },
+          {
+            point: "Uses *ir a* (with correct *al / a la*) AND a distance (*a … minutos a pie / en…*)",
+            keywords: ["voy ", "vamos ", "minutos"],
+          },
+          {
+            point: "Gives a recommendation with *te recomiendo* or *hay que* + infinitive and a reason (*porque*)",
+            keywords: ["te recomiendo", "hay que", "porque"],
+          },
+          {
+            point: "Includes one restriction using *no se puede* + infinitive",
+            keywords: ["no se puede"],
+          },
+        ],
+        commonError:
+          "Putting an accent on *donde* in a statement (*dónde se puede*), conjugating the verb after *se puede / te recomiendo / hay que*, or leaving out *a* before the distance.",
+        difficulty: "challenge",
+        guideRef: "what-you-can-do",
+        hints: [
+          "Tick off the five bullet points one sentence at a time so nothing gets missed.",
+          "Check every verb pair (*se puede + inf.*, *te recomiendo + inf.*, *hay que + inf.*): never conjugate the second verb.",
+          "Double-check contractions (*al / del*), *estar* for distance (*está a … minutos*), and no article after *no hay*.",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+    ],
+  },
 ];

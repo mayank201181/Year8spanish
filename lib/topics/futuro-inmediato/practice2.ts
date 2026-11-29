@@ -637,4 +637,362 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+
+  // ---------------------------- PRACTICE PAPER 4 -----------------------------
+  {
+    id: "futuro-inmediato-p4",
+    title: "Practice Paper 4",
+    questions: [
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q01",
+        question:
+          "Translate these two sentences into Spanish, paying close attention to *a + article* and transport:\n\n1. My father goes to the market by car.\n2. My sister goes to the library on foot.",
+        marks: 2,
+        modelAnswer:
+          "1. *Mi padre va al mercado en coche.*\n2. *Mi hermana va a la biblioteca a pie.* (Also acceptable: *andando* instead of *a pie*.)",
+        markScheme: [
+          {
+            point: "Correct first sentence with *va al mercado en coche* (*a + el = al* and *en* + transport)",
+            keywords: ["va al mercado", "al mercado", "en coche"],
+          },
+          {
+            point: "Correct second sentence with *va a la biblioteca a pie* (*a la* stays separate; *a pie* / *andando*)",
+            keywords: ["a la biblioteca", "a pie", "andando"],
+          },
+        ],
+        commonError:
+          "Writing *a el mercado* instead of contracting *a + el* to *al*, or over-applying *en* to write *en pie* instead of *a pie*.",
+        difficulty: "warmup",
+        guideRef: "ir-present",
+        hints: [
+          "Check the gender of *el mercado* (masculine) and *la biblioteca* (feminine): only *a + el* contracts to *al*.",
+          "Most transport uses *en* (*en coche*), but 'on foot' is the exception: *a pie*.",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q02",
+        question:
+          "Explain the difference in meaning and use between **¿Dónde?** and **¿Adónde?**, and write one short Spanish question using each word.",
+        marks: 3,
+        modelAnswer:
+          "*¿Dónde?* means 'where?' and asks about **location** (where someone or something is, typically with *estar*), for example: *¿Dónde estás?* (Where are you?). *¿Adónde?* means 'where to?' and asks about **movement** towards a destination (used with *ir*), for example: *¿Adónde vas?* (Where are you going?).",
+        markScheme: [
+          {
+            point: "Explains *¿Dónde?* asks about location / where someone is, and *¿Adónde?* asks about movement / destination ('to where')",
+            keywords: ["location", "movement", "destination", "to where"],
+          },
+          {
+            point: "Gives a correct Spanish question with *¿Dónde?* (e.g. *¿Dónde estás?* or *¿Dónde vives?*)",
+            keywords: ["dónde estás", "donde estas", "dónde está", "donde esta", "dónde vives", "donde vives", "dónde quedamos", "donde quedamos"],
+          },
+          {
+            point: "Gives a correct Spanish question with *¿Adónde?* + a form of *ir* (e.g. *¿Adónde vas?*)",
+            keywords: ["adónde vas", "adonde vas", "adónde va", "adonde va", "adónde vais", "adonde vais", "adónde van", "adonde van", "a dónde vas", "a donde vas"],
+          },
+        ],
+        commonError:
+          "Using *¿Dónde?* with *ir* in an exam, or pairing *¿Adónde?* with a location verb like *estar* (*¿Adónde estás?* ✗).",
+        difficulty: "warmup",
+        guideRef: "ir-present",
+        hints: [
+          "Split *adónde* into *a* ('to') + *dónde* ('where'): what does that tell you about movement?",
+          "Pair *¿Dónde?* with *estar* (*¿Dónde estás?*) and *¿Adónde?* with *ir* (*¿Adónde vas?*).",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q03",
+        question:
+          "Translate into Spanish using *ir a + infinitive*, and show **both** valid ways to place the reflexive pronoun:\n\n'Tomorrow night we are not going to go to bed early.' (Use *acostarse*; *temprano* = early.)",
+        marks: 3,
+        modelAnswer:
+          "1. *Mañana por la noche no nos vamos a acostar temprano.*\n2. *Mañana por la noche no vamos a acostarnos temprano.*",
+        markScheme: [
+          {
+            point: "Correct future time phrase (*mañana por la noche*)",
+            keywords: ["mañana por la noche", "manana por la noche"],
+          },
+          {
+            point: "Correct negative near future with pronoun before *ir*: *no nos vamos a acostar temprano*",
+            keywords: ["no nos vamos a acostar"],
+          },
+          {
+            point: "Correct alternative with pronoun glued to the infinitive: *no vamos a acostarnos temprano*",
+            keywords: ["no vamos a acostarnos"],
+          },
+        ],
+        commonError:
+          "Putting *no* after the reflexive pronoun (*nos no vamos…*), leaving *se* instead of changing it to *nos* (*acostarse*), or using *nos* twice (*no nos vamos a acostarnos*).",
+        difficulty: "core",
+        guideRef: "forming-the-near-future",
+        hints: [
+          "Check the subject ('we' = *nosotros*): which form of *ir* and which reflexive pronoun match?",
+          "In a negative sentence, *no* always goes at the very start of the verb group.",
+          "Place *nos* before *vamos* in one version, and glued to the end of *acostar* in the other — with no stem change in the infinitive.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q04",
+        question:
+          "Write each English time phrase in Spanish in **two different ways** (once with *que viene* and once with *próximo/a*):\n\n1. next Saturday\n2. next month\n3. next week",
+        marks: 3,
+        modelAnswer:
+          "1. *el sábado que viene* / *el próximo sábado*\n2. *el mes que viene* / *el próximo mes*\n3. *la semana que viene* / *la próxima semana*",
+        markScheme: [
+          {
+            point: "Both correct phrases for 'next Saturday' (*el sábado que viene* and *el próximo sábado*)",
+            keywords: ["el sábado que viene", "el sabado que viene", "el próximo sábado", "el proximo sabado"],
+          },
+          {
+            point: "Both correct phrases for 'next month' (*el mes que viene* and *el próximo mes*)",
+            keywords: ["el mes que viene", "el próximo mes", "el proximo mes"],
+          },
+          {
+            point: "Both correct phrases for 'next week' with feminine agreement (*la semana que viene* and *la próxima semana*)",
+            keywords: ["la semana que viene", "la próxima semana", "la proxima semana"],
+          },
+        ],
+        commonError:
+          "Forgetting to make *próximo* feminine for *la semana* (*la próximo semana* ✗), changing *que viene* to *que viena*, or mixing both patterns (*la próxima semana que viene* ✗).",
+        difficulty: "core",
+        guideRef: "future-time-phrases",
+        hints: [
+          "Check the gender of all three nouns: *el sábado* (m), *el mes* (m), *la semana* (f).",
+          "*Que viene* goes after the noun and never changes; *próximo/próxima* goes before the noun and agrees in gender.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q05",
+        question:
+          "Write three different questions in Spanish (*tú* form, near future) to ask a friend about their holiday plans:\n\n1. Where are you going to go?\n2. Who are you going to go with?\n3. What time are you going to leave?",
+        marks: 3,
+        modelAnswer:
+          "1. *¿Adónde vas a ir?*\n2. *¿Con quién vas a ir?*\n3. *¿A qué hora vas a salir?*",
+        markScheme: [
+          {
+            point: "Correct question for 'Where are you going to go?': *¿Adónde vas a ir?*",
+            keywords: ["adónde vas a ir", "adonde vas a ir", "a dónde vas a ir", "a donde vas a ir"],
+          },
+          {
+            point: "Correct question for 'Who are you going to go with?': *¿Con quién vas a ir?*",
+            keywords: ["con quién vas a ir", "con quien vas a ir"],
+          },
+          {
+            point: "Correct question for 'What time are you going to leave?': *¿A qué hora vas a salir?*",
+            keywords: ["a qué hora vas a salir", "a que hora vas a salir"],
+          },
+        ],
+        commonError:
+          "Placing *con* at the end of the sentence like English (*¿Quién vas a ir con?* ✗), leaving out *a* before the infinitive, or forgetting written accents on *adónde, quién, qué*.",
+        difficulty: "core",
+        guideRef: "forming-the-near-future",
+        hints: [
+          "Every question uses *tú*: *vas + a + infinitive* (*ir* or *salir*).",
+          "In Spanish, prepositions like *con* ('with') and *a* ('at') go at the start, right before the question word.",
+          "Remember inverted question marks (*¿…?*) and written accents on question words.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q06",
+        question:
+          "Write a short 4-line dialogue in Spanish between **Sofía** and **Arjun**:\n\n- Sofía invites Arjun to go to the beach on Sunday using *¿Te apetece…?*\n- Arjun refuses politely and gives a reason using *tengo que* or *voy a*\n- Sofía reacts with disappointment and suggests Saturday instead\n- Arjun accepts and asks what time they will meet",
+        marks: 4,
+        modelAnswer:
+          "**Sofía:** *¿Te apetece ir a la playa el domingo?*\n**Arjun:** *Lo siento, no puedo porque voy a visitar a mis abuelos.*\n**Sofía:** *¡Qué pena! ¿Qué tal el sábado?*\n**Arjun:** *¡Vale, qué buena idea! ¿A qué hora quedamos?*",
+        markScheme: [
+          {
+            point: "Invitation using *¿Te apetece* + infinitive to go to the beach on Sunday",
+            keywords: ["te apetece ir", "a la playa"],
+          },
+          {
+            point: "Polite refusal (*Lo siento, no puedo*) with a reason introduced by *porque*",
+            keywords: ["lo siento", "no puedo", "porque"],
+          },
+          {
+            point: "Disappointed reaction (*¡Qué pena!*) and counter-suggestion for Saturday (*¿Qué tal el sábado?*)",
+            keywords: ["qué pena", "que pena", "qué tal el sábado", "que tal el sabado", "otro día", "otro dia"],
+          },
+          {
+            point: "Acceptance (*¡Vale! / ¡Sí, claro! / ¡Qué buena idea!*) and arrangement question (*¿A qué hora quedamos?*)",
+            keywords: ["vale", "de acuerdo", "sí, claro", "buena idea", "a qué hora quedamos", "a que hora quedamos"],
+          },
+        ],
+        commonError:
+          "Conjugating the verb after *¿Te apetece…?* (*¿Te apetece vas…?*) or forgetting the personal *a* before people (*visitar a mis abuelos*).",
+        difficulty: "core",
+        guideRef: "plans-and-predictions",
+        hints: [
+          "After *¿Te apetece…?*, always use the infinitive (*ir*).",
+          "Build the polite refusal with *Lo siento, no puedo porque…* + *tengo que* or *voy a* + infinitive.",
+          "Use *¡Qué pena!* ('What a shame!'), *¿Qué tal el sábado?* ('How about Saturday?'), and *quedar* (*¿A qué hora quedamos?*) to fix a time.",
+        ],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q07",
+        question:
+          "Write four weather and event predictions in Spanish using *ir a + infinitive*:\n\n1. Tomorrow morning it's going to be sunny.\n2. Tonight there is going to be a storm.\n3. The match is going to be exciting.\n4. The school trip is going to be fun.",
+        marks: 4,
+        modelAnswer:
+          "1. *Mañana por la mañana va a hacer sol.*\n2. *Esta noche va a haber una tormenta.*\n3. *El partido va a ser emocionante.*\n4. *La excursión va a ser divertida.*",
+        markScheme: [
+          {
+            point: "Sunny weather prediction keeping *hacer*: *Mañana por la mañana va a hacer sol.*",
+            keywords: ["va a hacer sol", "mañana por la mañana", "manana por la manana"],
+          },
+          {
+            point: "Storm prediction using *hay → va a haber*: *Esta noche va a haber una tormenta.*",
+            keywords: ["va a haber una tormenta", "va a haber"],
+          },
+          {
+            point: "Event prediction with *ser*: *El partido va a ser emocionante.*",
+            keywords: ["el partido va a ser emocionante", "va a ser emocionante"],
+          },
+          {
+            point: "Feminine adjective agreement: *La excursión va a ser divertida.*",
+            keywords: ["la excursión va a ser divertida", "la excursion va a ser divertida", "ser divertida"],
+          },
+        ],
+        commonError:
+          "Writing *va a ser sol* instead of *va a hacer sol*, *va a hay* instead of *va a haber*, or forgetting feminine agreement in *la excursión va a ser divertida*.",
+        difficulty: "core",
+        guideRef: "plans-and-predictions",
+        hints: [
+          "Weather phrases with *hace* (*hace sol*) keep *hacer* in the near future: *va a hacer sol*.",
+          "Remember that *hay* ('there is') becomes *va a haber* ('there is going to be').",
+          "Check adjective agreement in sentence 4: *la excursión* is feminine, so *divertido* becomes *divertida*.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q08",
+        question:
+          "Read Javier's message and answer the four questions in **English**:\n\n> Hoy es martes. Esta noche voy a preparar mi mochila porque mañana por la mañana mi clase va a ir a la sierra en autobús. Pasado mañana tenemos un examen de ciencias, así que voy a repasar el miércoles por la tarde. Dentro de dos semanas empiezan las vacaciones de verano y mi familia va a viajar a Sevilla en tren.\n\n1. On which day of the week is the class trip to the mountains?\n2. On which day of the week is the science exam?\n3. When is Javier going to revise for it?\n4. How is his family going to travel to Seville, and when do the holidays start?",
+        marks: 4,
+        modelAnswer:
+          "1. Wednesday (*mañana* from Tuesday).\n2. Thursday (*pasado mañana* from Tuesday).\n3. On Wednesday afternoon (*el miércoles por la tarde*).\n4. By train (*en tren*), and the summer holidays start in two weeks' time (*dentro de dos semanas*).",
+        markScheme: [
+          {
+            point: "Identifies the mountain trip is on Wednesday (*mañana* from *martes*)",
+            keywords: ["wednesday"],
+          },
+          {
+            point: "Identifies the science exam is on Thursday (*pasado mañana* from *martes*)",
+            keywords: ["thursday"],
+          },
+          {
+            point: "States Javier is going to revise on Wednesday afternoon",
+            keywords: ["wednesday afternoon"],
+          },
+          {
+            point: "States they will travel by train and the holidays start in two weeks' time",
+            keywords: ["by train", "in two weeks"],
+          },
+        ],
+        commonError:
+          "Forgetting that today is Tuesday (*martes*) and counting from Monday instead, or translating *dentro de dos semanas* as 'two weeks ago'.",
+        difficulty: "challenge",
+        guideRef: "future-time-phrases",
+        hints: [
+          "Anchor your calendar first: *hoy es martes* means today is Tuesday.",
+          "Step forward one day from Tuesday for *mañana*, and two days for *pasado mañana*.",
+          "Find *repasar* ('to revise') to check the exact day and part of day.",
+          "*Dentro de* + time period means 'in …'s time', looking forward into the future.",
+        ],
+        strategy: "Use the time phrase",
+      },
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q09",
+        question:
+          "A Year 8 student wrote four sentences about their plans, but **each sentence contains one grammar mistake**. Rewrite all four sentences correctly in Spanish:\n\n1. *Este fin de semana voy jugar al tenis con mi primo.*\n2. *Mañana va a ser mucho calor en la playa.*\n3. *Estoy jugando al baloncesto con mis amigos el domingo.*\n4. *La próximo semana mis padres van a visitar el museo.*",
+        marks: 4,
+        modelAnswer:
+          "1. *Este fin de semana voy a jugar al tenis con mi primo.*\n2. *Mañana va a hacer mucho calor en la playa.*\n3. *El domingo voy a jugar al baloncesto con mis amigos.* (Also acceptable: *El domingo juego al baloncesto con mis amigos.*)\n4. *La próxima semana mis padres van a visitar el museo.* (Also acceptable: *La semana que viene mis padres van a visitar el museo.*)",
+        markScheme: [
+          {
+            point: "Restores the missing *a* in sentence 1: *voy a jugar al tenis*",
+            keywords: ["voy a jugar al tenis", "voy a jugar"],
+          },
+          {
+            point: "Replaces *ser* with *hacer* for weather in sentence 2: *va a hacer mucho calor*",
+            keywords: ["va a hacer mucho calor", "va a hacer calor"],
+          },
+          {
+            point: "Fixes the English '-ing' trap in sentence 3 using *voy a jugar* (or present *juego*) al baloncesto",
+            keywords: ["voy a jugar al baloncesto", "juego al baloncesto"],
+          },
+          {
+            point: "Fixes feminine agreement in sentence 4: *la próxima semana* (or *la semana que viene*)",
+            keywords: ["la próxima semana", "la proxima semana", "la semana que viene"],
+          },
+        ],
+        commonError:
+          "Missing the English '-ing' trap (*estoy jugando* cannot express a future plan in Spanish) or overlooking feminine agreement in *la próxima semana*.",
+        difficulty: "challenge",
+        guideRef: "present-vs-future",
+        hints: [
+          "Sentence 1: check all three building blocks of the near future (*ir + a + infinitive*).",
+          "Sentence 2: which verb does Spanish use with *calor* in the present tense (*hace calor*)?",
+          "Sentence 3: Spanish never uses *estoy …-ando* for future plans — switch to *ir a + infinitive* (or present tense).",
+          "Sentence 4: *semana* is feminine (*la semana*) — check the ending of *próximo*.",
+        ],
+        strategy: "Find the infinitive",
+      },
+      {
+        kind: "written",
+        id: "futuro-inmediato-p4-q10",
+        question:
+          "Write a message (5–6 sentences) in Spanish to your exchange partner about your **upcoming Sunday**, contrasting it with your usual Sunday routine. Include all five elements:\n\n- one habit you normally do on Sundays (present tense + routine time phrase)\n- two sequenced activities for this coming Sunday (*ir a* + infinitive with time linkers)\n- one thing you are **not** going to do\n- a weather forecast prediction for the day\n- an opinion about how the day will turn out with a reason, plus a question for your partner",
+        marks: 5,
+        modelAnswer:
+          "*¡Hola, Lucía! Normalmente los domingos me levanto tarde y como con mis abuelos. Pero este domingo va a ser diferente. Primero voy a jugar al bádminton con mi hermano en el polideportivo y luego vamos a ir al centro comercial. Por la tarde no voy a hacer los deberes porque quiero descansar. Creo que va a hacer sol y calor, así que va a ser genial porque vamos a comer helados. ¿Qué vas a hacer tú este domingo?*\n\n(Hi Lucía! Normally on Sundays I get up late and eat with my grandparents. But this Sunday is going to be different. First I'm going to play badminton with my brother at the sports centre and then we're going to go to the shopping centre. In the afternoon I'm not going to do my homework because I want to rest. I think it's going to be sunny and hot, so it's going to be great because we're going to eat ice cream. What are you going to do this Sunday?)",
+        markScheme: [
+          {
+            point: "One Sunday routine habit in the present tense with a routine time phrase (*normalmente / los domingos / siempre*)",
+            keywords: ["normalmente", "los domingos", "siempre", "generalmente", "todos los domingos"],
+          },
+          {
+            point: "Two sequenced near-future activities (*ir a* + infinitive with linkers such as *primero, luego, después*)",
+            keywords: ["primero", "luego", "después", "despues", "más tarde", "mas tarde", "finalmente"],
+          },
+          {
+            point: "One negative near-future plan (*no + ir + a + infinitive*)",
+            keywords: ["no voy a", "no vamos a", "no va a", "no van a"],
+          },
+          {
+            point: "A near-future weather prediction (*va a hacer… / va a llover… / va a haber…*)",
+            keywords: ["va a hacer", "va a llover", "va a nevar", "va a haber"],
+          },
+          {
+            point: "A future opinion with *porque* plus a friendly question for the partner",
+            keywords: ["va a ser", "porque", "qué vas a hacer", "que vas a hacer", "quieres", "te apetece"],
+          },
+        ],
+        commonError:
+          "Using *voy a* instead of impersonal *va a* for the weather (*voy a hacer calor* ✗), or forgetting to switch from plural *los domingos* (habit) to singular *este domingo* (plan).",
+        difficulty: "challenge",
+        guideRef: "present-vs-future",
+        hints: [
+          "Open with your routine using *Normalmente los domingos…* and a present-tense verb.",
+          "Pivot with *Pero este domingo…* and connect two *voy a / vamos a* plans using *primero* and *luego*.",
+          "Put *no* directly in front of *voy* for your negative plan, and use *va a* (*va a hacer sol / va a llover*) for the weather.",
+          "Finish with *Va a ser… porque…* and ask *¿Qué vas a hacer tú?* or invite your partner with *¿Quieres venir?*",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+    ],
+  },
 ];

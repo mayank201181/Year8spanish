@@ -392,4 +392,358 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+  // ============================== PRACTICE PAPER 4 ==============================
+  {
+    id: "rutina-diaria-p4",
+    title: "Practice Paper 4",
+    questions: [
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q01",
+        question:
+          "Explain the difference in meaning between *Despierto a mi hermano a las siete* and *Me despierto a las siete*, and name what kind of word *me* is.",
+        marks: 2,
+        modelAnswer:
+          "*Despierto a mi hermano a las siete* means 'I wake my brother up at seven' (the action goes out to someone else), whereas *Me despierto a las siete* means 'I wake (myself) up at seven' (the action bounces back to the speaker). The word *me* is a **reflexive pronoun** ('myself').",
+        markScheme: [
+          {
+            point: "Distinguishes the two meanings accurately ('I wake my brother up' vs 'I wake myself up')",
+            keywords: ["brother", "myself", "wake"],
+          },
+          {
+            point: "Identifies *me* as a reflexive pronoun showing the action is done to oneself",
+            keywords: ["reflexive", "pronoun", "yourself", "oneself", "myself"],
+          },
+        ],
+        commonError:
+          "Translating *despierto* as 'I wake up' without noticing that dropping *me* changes who receives the action.",
+        difficulty: "warmup",
+        guideRef: "reflexive-verbs",
+        hints: [
+          "In the first sentence, who is being woken up? In the second, who receives the action?",
+          "What grammatical name do we give to *me, te, se, nos, os, se* when they match the subject?",
+        ],
+        strategy: "Translate back to check",
+      },
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q02",
+        question:
+          "Explain why Spanish says *Me ducho por la mañana* (with *por*) but *Me ducho a las siete de la mañana* (with *de*), and write your own Spanish sentence using *de la tarde* after a clock time.",
+        marks: 2,
+        modelAnswer:
+          "Spanish uses **por** (*por la mañana / por la tarde / por la noche*) when there is **no specific clock time**, and **de** (*de la mañana / de la tarde / de la noche*) **after a specific clock time**.\n\nExample: *Vuelvo a casa a las cuatro y media de la tarde.* (I get home at half past four in the afternoon.)",
+        markScheme: [
+          {
+            point: "States the rule: *por* with no clock time vs *de* after a specific clock time",
+            keywords: ["clock", "time", "por", "de"],
+          },
+          {
+            point: "Writes a correct Spanish sentence combining *a las…* (or *a la una*) with *de la tarde*",
+            keywords: ["a las", "a la una", "de la tarde"],
+          },
+        ],
+        commonError: "Writing *a las cuatro por la tarde* — using *por* after a clock time instead of *de*.",
+        difficulty: "warmup",
+        guideRef: "telling-the-time",
+        hints: [
+          "Compare what appears in the second sentence (*a las siete*) that is missing in the first.",
+          "In your own example, place *a las…* (or *a la una*) directly before *de la tarde*.",
+        ],
+        strategy: "Use the time phrase",
+      },
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q03",
+        question:
+          "A Spanish railway board displays three departures:\n\n- **13:15** — Madrid → Toledo\n- **16:50** — Madrid → Sevilla\n- **22:10** — Madrid → Zaragoza\n\nWrite each time in **everyday 12-hour Spanish** (using words, not digits) with *de la tarde* or *de la noche*, starting each with *a la…* or *a las…*",
+        marks: 3,
+        modelAnswer:
+          "- **13:15**: *a la una y cuarto de la tarde*\n- **16:50**: *a las cinco menos diez de la tarde*\n- **22:10**: *a las diez y diez de la noche*",
+        markScheme: [
+          {
+            point: "13:15 written as *a la una y cuarto de la tarde* (singular *la una*)",
+            keywords: ["a la una", "cuarto", "tarde"],
+          },
+          {
+            point: "16:50 written as *a las cinco menos diez de la tarde* (counts back from 5:00)",
+            keywords: ["cinco", "menos diez", "tarde"],
+          },
+          {
+            point: "22:10 written as *a las diez y diez de la noche*",
+            keywords: ["diez y diez", "noche"],
+          },
+        ],
+        commonError:
+          "Writing *a las una* (forgetting one o'clock is singular) or *a las cuatro menos diez* for 16:50 (forgetting to step up to the next hour with *menos*).",
+        difficulty: "core",
+        guideRef: "telling-the-time",
+        hints: [
+          "Subtract 12 from each 24-hour hour first: 13→1, 16→4, 22→10.",
+          "Remember: one o'clock is singular (*a la una*), and after half past you count back from the **next** hour (*menos*).",
+          "In Spain, *de la tarde* runs through the afternoon and early evening until about 8 or 9 p.m.",
+        ],
+        strategy: "Use the time phrase",
+      },
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q04",
+        question:
+          "Translate this short morning sequence into Spanish:\n\n'First I put on my uniform. Then I have cereal with milk for breakfast. Later I go to school on foot.'",
+        marks: 3,
+        modelAnswer:
+          "*Primero me pongo el uniforme. Luego desayuno cereales con leche. Más tarde voy al colegio a pie.*",
+        markScheme: [
+          {
+            point: "*Primero me pongo el uniforme* (sequencer + irregular *yo* reflexive verb *me pongo*)",
+            keywords: ["primero", "me pongo", "uniforme"],
+          },
+          {
+            point: "*Luego / Después desayuno cereales con leche* (or *para desayunar tomo cereales con leche*)",
+            keywords: ["desayuno", "cereales", "leche"],
+          },
+          {
+            point: "*Más tarde voy al colegio a pie* (accent on *más*, contraction *al*, fixed phrase *a pie*)",
+            keywords: ["más tarde", "mas tarde", "al colegio", "a pie", "andando"],
+          },
+        ],
+        commonError:
+          "Writing *me pono* instead of *me pongo*, *a el colegio* instead of *al colegio*, or *en pie* instead of *a pie*.",
+        difficulty: "core",
+        guideRef: "morning-routine",
+        hints: [
+          "*Ponerse* is an irregular *-go* verb in the *yo* form: *me pongo*.",
+          "*Desayunar* already means 'to have breakfast' (*desayuno cereales con leche*).",
+          "Remember *a + el = al* and 'on foot' is *a pie* (never *en pie*).",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q05",
+        question:
+          "Combine each pair of sentences into **one** natural Spanish sentence using *antes de* or *después de* + infinitive, keeping the exact order of events:\n\n1. *Vuelvo a casa. Luego meriendo un bocadillo de queso.*\n2. *Primero hago los deberes. Después ceno.*\n3. *Me lavo los dientes. Luego me acuesto.* (Keep the speaker as *yo*.)",
+        marks: 3,
+        modelAnswer:
+          "1. *Después de volver a casa, meriendo un bocadillo de queso.* (or *Antes de merendar un bocadillo de queso, vuelvo a casa.*)\n2. *Antes de cenar, hago los deberes.* (or *Después de hacer los deberes, ceno.*)\n3. *Antes de acostarme, me lavo los dientes.* (or *Después de lavarme los dientes, me acuesto.*)",
+        markScheme: [
+          {
+            point: "Sentence 1 uses *después de volver* (or *antes de merendar*) with an infinitive",
+            keywords: ["volver", "merendar", "después de", "despues de", "antes de"],
+          },
+          {
+            point: "Sentence 2 uses *antes de cenar* or *después de hacer los deberes* with an infinitive",
+            keywords: ["cenar", "hacer", "antes de", "después de", "despues de"],
+          },
+          {
+            point: "Sentence 3 attaches *-me* to the reflexive infinitive (*antes de acostarme* or *después de lavarme los dientes*)",
+            keywords: ["acostarme", "lavarme"],
+          },
+        ],
+        commonError:
+          "Putting a conjugated verb after *de* (such as *después de vuelvo*) or leaving the reflexive pronoun as *-se* (*antes de acostarse*) when the speaker is *yo*.",
+        difficulty: "core",
+        guideRef: "evening-routine",
+        hints: [
+          "After *antes de* and *después de*, change the verb back to its *-ar / -er / -ir* infinitive.",
+          "If action A happens first and B second, write *Después de [A], [B]* or *Antes de [B], [A]*.",
+          "In sentence 3, glue the *yo* pronoun *-me* onto the end of the reflexive infinitive.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q06",
+        question:
+          "Conjugate **each** verb in the present tense for both *yo* (inside the boot / irregular) and *nosotros* (outside the boot), and write one short routine sentence using any of them:\n\n1. *despertarse* (e→ie)\n2. *volver* (o→ue)\n3. *salir* (irregular *yo*)",
+        marks: 4,
+        modelAnswer:
+          "1. *despertarse*: *yo* **me despierto** · *nosotros* **nos despertamos**\n2. *volver*: *yo* **vuelvo** · *nosotros* **volvemos**\n3. *salir*: *yo* **salgo** · *nosotros* **salimos**\n\nExample sentence: *Los días de colegio nos despertamos a las seis y media y salimos de casa a las siete y cuarto.*",
+        markScheme: [
+          {
+            point: "*despertarse*: *me despierto* (e→ie) and *nos despertamos* (no stem change, pronoun *nos*)",
+            keywords: ["me despierto", "nos despertamos"],
+          },
+          {
+            point: "*volver*: *vuelvo* (o→ue) and *volvemos* (no stem change)",
+            keywords: ["vuelvo", "volvemos"],
+          },
+          {
+            point: "*salir*: *salgo* (irregular *-go*) and *salimos* (regular *-ir* ending, no *g*)",
+            keywords: ["salgo", "salimos"],
+          },
+          {
+            point: "A grammatically accurate routine sentence using one or more of the conjugated forms",
+            keywords: ["despierto", "despertamos", "vuelvo", "volvemos", "salgo", "salimos"],
+          },
+        ],
+        commonError:
+          "Carrying the stem change or the irregular *g* into *nosotros* — writing *nos despiertamos*, *vuelvemos* or *salgimos*.",
+        difficulty: "core",
+        guideRef: "stem-changes-and-irregular-yo",
+        hints: [
+          "Inside the boot (*yo*) the stem changes; outside the boot (*nosotros*) it stays identical to the infinitive.",
+          "For *despertarse*, remember to change the reflexive pronoun from *me* to *nos*.",
+          "In *salir*, the extra *g* appears **only** in the *yo* form.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q07",
+        question:
+          "Rewrite this routine paragraph about **your parents** (*mis padres* — *ellos*), changing every verb and pronoun that needs to change:\n\n> Durante la semana me levanto a las seis y media. Primero me ducho y luego desayuno café con tostadas. Salgo de casa a las siete y media y vuelvo a casa a las seis. Por la noche me acuesto a las diez y media.",
+        marks: 4,
+        modelAnswer:
+          "*Durante la semana mis padres se levantan a las seis y media. Primero se duchan y luego desayunan café con tostadas. Salen de casa a las siete y media y vuelven a casa a las seis. Por la noche se acuestan a las diez y media.*",
+        markScheme: [
+          {
+            point: "*se levantan* and *se duchan* (pronoun *se* + plural *-an*)",
+            keywords: ["se levantan", "se duchan"],
+          },
+          {
+            point: "*desayunan* (non-reflexive plural *-an*)",
+            keywords: ["desayunan"],
+          },
+          {
+            point: "*salen* (drops the *yo*-only *g*) and *vuelven* (keeps o→ue inside the boot)",
+            keywords: ["salen", "vuelven"],
+          },
+          {
+            point: "*se acuestan* (pronoun *se* + keeps o→ue + *-an*)",
+            keywords: ["se acuestan"],
+          },
+        ],
+        commonError:
+          "Writing *se levanta* (singular instead of plural), *salgen* (keeping the *yo*-only *g*), or *se acostan* (forgetting that *ellos* is inside the boot).",
+        difficulty: "core",
+        guideRef: "someone-elses-routine",
+        hints: [
+          "*Mis padres* = *ellos* (plural), so reflexive verbs take *se* + *-an / -en*.",
+          "Check the irregular *yo* verb *salgo*: in *ellos*, *salir* is regular (*salen*).",
+          "Both *volver* and *acostarse* are o→ue boot verbs — *ellos* sits inside the boot.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q08",
+        question:
+          "Spot and correct **all four** errors in this Year 8 student's paragraph about their morning. For each error, write the corrected phrase and explain briefly why it was wrong.\n\n> Por la mañana me despierto a las seis y media y me lavo mis dientes. Me no baño por la mañana porque prefiero ducharme. Luego voy a vestir me rápido y salgo de casa a las siete y media. ¡Nunca voy al colegio en pie!",
+        marks: 4,
+        modelAnswer:
+          "1. **me lavo los dientes** (not *mis dientes*) — with reflexive verbs and body parts, *me* already shows whose teeth they are, so Spanish uses the definite article *los*.\n2. **No me baño** (not *Me no baño*) — in a negative reflexive sentence, *no* always goes **before** the pronoun.\n3. **voy a vestirme** or **me voy a vestir** (not *voy a vestir me*) — when a reflexive pronoun follows an infinitive it must be glued onto the end as one word (or placed before *voy*).\n4. **a pie** (not *en pie*) — 'on foot' is the fixed Spanish phrase *a pie*; *en* is used for vehicles.",
+        markScheme: [
+          {
+            point: "Corrects *me lavo mis dientes* → *me lavo los dientes* (definite article with body parts)",
+            keywords: ["los dientes"],
+          },
+          {
+            point: "Corrects *Me no baño* → *No me baño* (*no* goes before the reflexive pronoun)",
+            keywords: ["no me baño", "no me bano"],
+          },
+          {
+            point: "Corrects *voy a vestir me* → *voy a vestirme* or *me voy a vestir*",
+            keywords: ["vestirme", "me voy a vestir"],
+          },
+          {
+            point: "Corrects *en pie* → *a pie* (fixed transport phrase)",
+            keywords: ["a pie"],
+          },
+        ],
+        commonError:
+          "Missing the space error in *voy a vestir me* or changing *prefiero ducharme* / *salgo de casa*, which are already completely correct.",
+        difficulty: "challenge",
+        guideRef: "reflexive-verbs",
+        hints: [
+          "Check each sentence in order: there is exactly one mistake in each of the four sentences.",
+          "Look at four key rules: body parts after reflexive verbs, where *no* sits, attaching pronouns to infinitives, and 'on foot'.",
+          "*Me despierto*, *prefiero ducharme* and *salgo de casa* are already correct — leave them alone.",
+        ],
+        strategy: "Eliminate options",
+      },
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q09",
+        question:
+          "Write a 5–6 sentence paragraph in Spanish comparing **your** routine on weekdays with **a friend's or family member's** routine, and mentioning what **both of you** do at weekends. Your paragraph must include:\n\n- *durante la semana* (or *de lunes a viernes*) and *los fines de semana* (or *los sábados / los domingos*)\n- at least **two** comparison expressions (*mientras que, en cambio, más temprano que, más tarde que*)\n- at least one reflexive verb in *yo* and one in *él/ella*\n- at least one verb in *nosotros* (*nos levantamos, desayunamos, vamos…*)\n- at least **two** specific times with *a las…*",
+        marks: 5,
+        modelAnswer:
+          "*Durante la semana me levanto a las seis y media, mientras que mi hermano se levanta más tarde que yo, a las siete y cuarto. Yo salgo de casa a las siete y diez y voy al colegio en metro. Mi hermano, en cambio, va al colegio a pie porque su colegio está cerca. Por la noche me acuesto a las diez, pero él se acuesta a las once. Los fines de semana es diferente: mi hermano y yo nos levantamos a las nueve y desayunamos churros juntos.*\n\n(During the week I get up at 6:30, whereas my brother gets up later than me, at 7:15. I leave home at 7:10 and go to school by metro. My brother, on the other hand, goes to school on foot because his school is nearby. At night I go to bed at ten, but he goes to bed at eleven. At weekends it's different: my brother and I get up at nine and have churros for breakfast together.)",
+        markScheme: [
+          {
+            point: "Uses both a weekday phrase (*durante la semana / de lunes a viernes*) and a weekend phrase (*los fines de semana / los sábados / los domingos*)",
+            keywords: ["durante la semana", "de lunes a viernes", "fines de semana", "los sábados", "los sabados", "los domingos"],
+          },
+          {
+            point: "Uses at least two comparison expressions (*mientras que, en cambio, más temprano que, más tarde que*)",
+            keywords: ["mientras que", "en cambio", "más temprano que", "mas temprano que", "más tarde que", "mas tarde que"],
+          },
+          {
+            point: "Correctly conjugates reflexive verbs in both *yo* (*me…*) and *él / ella* (*se…*)",
+            keywords: ["me levanto", "me despierto", "me ducho", "me acuesto", "se levanta", "se despierta", "se ducha", "se acuesta"],
+          },
+          {
+            point: "Correctly uses at least one *nosotros* form (*nos levantamos, desayunamos, vamos, dormimos…*)",
+            keywords: ["nos levantamos", "nos despertamos", "nos acostamos", "desayunamos", "vamos", "cenamos", "dormimos"],
+          },
+          {
+            point: "Includes at least two accurate clock times with *a las…* (or *a la una*)",
+            keywords: ["a las", "a la una"],
+          },
+        ],
+        commonError:
+          "Writing *en los sábados* (adding *en* before days of the week) or forgetting to switch *me* to *nos* after *mi hermano y yo*.",
+        difficulty: "challenge",
+        guideRef: "someone-elses-routine",
+        hints: [
+          "Plan three parts: (1) weekdays — you vs them, (2) evening contrast, (3) weekends — *nosotros*.",
+          "Remember 'X and I' always takes *nosotros*: *Mi amigo y yo nos levantamos…*",
+          "Never add *en* for 'on' before days: write *los sábados* or *los fines de semana*.",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+      {
+        kind: "written",
+        id: "rutina-diaria-p4-q10",
+        question:
+          "Read this Spanish exchange student's timetable from Madrid and write a **5-sentence** response in Spanish describing how your own afternoon and evening compare with hers.\n\n    14:45  vuelvo del instituto y como con mi familia\n    17:30  meriendo un yogur y fruta\n    18:00  hago los deberes\n    21:30  ceno con mis padres\n    23:00  antes de acostarme, leo un poco\n\nYour response must include:\n- two things she does (in the *ella* form) with their times converted into **everyday 12-hour Spanish words**\n- two things you do (in the *yo* form) contrasted using *en cambio* or *mientras que*\n- one *antes de* or *después de* + infinitive phrase (including a reflexive infinitive such as *antes de acostarme*)",
+        marks: 5,
+        modelAnswer:
+          "*En Madrid, la estudiante vuelve del instituto a las tres menos cuarto de la tarde y come con su familia. Más tarde merienda a las cinco y media y hace los deberes a las seis. Yo, en cambio, vuelvo a casa a las cuatro y meriendo un bocadillo de queso. Ella cena a las nueve y media de la noche, mientras que en mi casa cenamos a las siete y media. Después de cenar veo la tele y, antes de acostarme, me lavo los dientes y leo un libro.*",
+        markScheme: [
+          {
+            point: "Describes at least two of her activities accurately in the *ella* form (*vuelve, come, merienda, hace, cena, se acuesta, lee*)",
+            keywords: ["vuelve", "merienda", "hace", "cena", "se acuesta", "lee"],
+          },
+          {
+            point: "Converts at least two 24-hour times accurately into everyday 12-hour Spanish words (*tres menos cuarto, cinco y media, seis, nueve y media, once*)",
+            keywords: ["tres menos cuarto", "cinco y media", "nueve y media", "once", "seis"],
+          },
+          {
+            point: "Describes at least two of the writer's own afternoon/evening activities accurately in the *yo* form (*vuelvo, meriendo, hago, ceno, veo, leo, me acuesto*)",
+            keywords: ["vuelvo", "meriendo", "hago", "ceno", "veo", "leo", "me acuesto"],
+          },
+          {
+            point: "Uses *en cambio* or *mientras que* to contrast the two routines",
+            keywords: ["en cambio", "mientras que"],
+          },
+          {
+            point: "Uses *antes de* or *después de* + infinitive accurately, including a reflexive infinitive (*antes de acostarme / después de ducharme / lavarme*)",
+            keywords: ["antes de", "después de", "despues de", "acostarme", "ducharme", "lavarme"],
+          },
+        ],
+        commonError:
+          "Converting 14:45 as *las dos menos cuarto* instead of *las tres menos cuarto*, or forgetting to switch *vuelvo / hago / ceno* to *vuelve / hace / cena* for *ella*.",
+        difficulty: "challenge",
+        guideRef: "evening-routine",
+        hints: [
+          "Convert the 24-hour times first: 14:45 = 2:45 (*las tres menos cuarto*), 17:30 = 5:30 (*las cinco y media*), 21:30 = 9:30 (*las nueve y media*), 23:00 = 11:00 (*las once*).",
+          "Switch the timetable verbs from *yo* to *ella*: *vuelvo → vuelve, meriendo → merienda, hago → hace, ceno → cena*.",
+          "Include *en cambio* or *mientras que*, plus an *antes de / después de* + infinitive phrase.",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+    ],
+  },
 ];

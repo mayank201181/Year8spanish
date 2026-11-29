@@ -376,4 +376,335 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+
+  // ---------------------------- PRACTICE PAPER 4 ----------------------------
+  {
+    id: "tiempo-libre-p4",
+    title: "Practice Paper 4",
+    questions: [
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q01",
+        question:
+          "Write two short sentences in Spanish saying:\n1. You ride your bike on Sundays (every Sunday).\n2. Your friend Mateo takes photos in the park.",
+        marks: 2,
+        modelAnswer:
+          "1. *Los domingos monto en bici.* (or *Monto en bici los domingos.*)\n2. *Mi amigo Mateo saca fotos en el parque.*",
+        markScheme: [
+          {
+            point: "Correct habitual time phrase and *yo* verb chunk (*Los domingos monto en bici*)",
+            keywords: ["los domingos", "monto en bici", "monto"],
+          },
+          {
+            point: "Correct third-person singular verb (*saca*) and place chunk (*fotos en el parque*)",
+            keywords: ["saca fotos", "en el parque", "saca"],
+          },
+        ],
+        commonError: "Using singular *el domingo* (one Sunday) instead of *los domingos* (every Sunday), or leaving *sacar* in the *yo* form (*saco*) for Mateo.",
+        difficulty: "warmup",
+        guideRef: "activities",
+        hints: [
+          "A weekly habit uses the plural day (*los domingos*), and *montar en bici* is a regular *-ar* verb.",
+          "For Mateo (*él*), take *-ar* off *sacar* and add *-a*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q02",
+        question:
+          "Write two sentences in Spanish to show these contrasting opinions:\n1. Say that you are crazy about pop music (using *chiflar*).\n2. Say that you don't like game shows at all (using *gustar* and *nada*).",
+        marks: 2,
+        modelAnswer: "1. *Me chifla la música pop.* (or *Me chifla el pop.*)\n2. *No me gustan nada los concursos.*",
+        markScheme: [
+          {
+            point: "Singular *me chifla* + definite article + pop music (*la música pop* or *el pop*)",
+            keywords: ["me chifla", "la música pop", "la musica pop", "el pop"],
+          },
+          {
+            point: "*No me gustan nada* (*no* before *me*, plural *gustan*) + *los concursos*",
+            keywords: ["no me gustan", "nada", "los concursos"],
+          },
+        ],
+        commonError: "Dropping the article (*Me chifla música pop*), using singular *gusta* with plural *los concursos*, or putting *no* after *me*.",
+        difficulty: "warmup",
+        guideRef: "gustar-and-preferences",
+        hints: [
+          "Both *chiflar* and *gustar* agree with the thing liked, and general nouns must keep their article (*la / el / los*).",
+          "In a negative *gustar* sentence, *no* goes right before *me*, and *los concursos* is plural.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q03",
+        question:
+          "Build one detailed Spanish sentence using the five-part sentence builder (*when + what + where + who with + opinion*) for **Elena** (a girl), using these notes:\n- **When:** twice a week, in the afternoon\n- **What:** draw or listen to music\n- **Where:** in my bedroom\n- **Who with:** alone\n- **Opinion:** because it is relaxing\n\nWrite the sentence in the first person (*yo*), as if you are Elena.",
+        marks: 3,
+        modelAnswer:
+          "*Dos veces a la semana por la tarde dibujo o escucho música en mi dormitorio sola porque es relajante.*\n\n(Twice a week in the afternoon I draw or listen to music in my bedroom alone because it is relaxing.)",
+        markScheme: [
+          {
+            point: "Accurate time phrase (*dos veces a la semana* and *por la tarde*)",
+            keywords: ["dos veces a la semana", "por la tarde"],
+          },
+          {
+            point: "Accurate *yo* verbs (*dibujo*, *escucho música* with no *a*) and place (*en mi dormitorio*)",
+            keywords: ["dibujo", "escucho música", "escucho musica", "en mi dormitorio"],
+          },
+          {
+            point: "Feminine *sola* (agreeing with Elena, after the verb/place) + opinion (*porque es relajante*)",
+            keywords: ["sola", "porque es relajante", "relajante"],
+          },
+        ],
+        commonError: "Writing masculine *solo* instead of *sola* for Elena, adding *a* after *escucho* (*escucho a música*), or putting *solo* before the verb (where it means 'only').",
+        difficulty: "core",
+        guideRef: "describing-activities",
+        hints: [
+          "Follow the sentence-builder order: time → activity → place → alone → *porque…*",
+          "Elena is a girl, so check the ending of 'alone', and remember *escuchar* already contains 'to'.",
+        ],
+        strategy: "Build it up (extended sentence)",
+      },
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q04",
+        question:
+          "Explain in English why each of these Spanish phrases is written the way it is (give one clear grammar reason for each):\n1. *Mi **programa favorito*** (not *mi programa favorita*)\n2. *Las **noticias son aburridas*** (not *las noticias es aburrida*)\n3. *Las películas **de terror*** vs *las películas **románticas*** (why does *románticas* change its ending, while *de terror* never changes?)",
+        marks: 3,
+        modelAnswer:
+          "1. *El programa* is **masculine** even though it ends in *-a* (like other Greek *-ma* nouns such as *el problema* and *el tema*), so *favorito* takes the masculine *-o* ending.\n2. *Las noticias* (the news) is always **feminine plural** in Spanish, so both the verb (*son*) and the adjective (*aburridas*) must agree in plural (and feminine).\n3. *De terror* is a **de + noun** label ('of horror'), and noun labels never change to agree; *romántica* is a true **adjective**, so it agrees with feminine plural *las películas* → *románticas*.",
+        markScheme: [
+          {
+            point: "Explains that *el programa* is masculine despite ending in *-a* (Greek *-ma* word), so *favorito* is masculine",
+            keywords: ["masculine", "greek", "el programa", "ends in -a", "ends in a"],
+          },
+          {
+            point: "Explains that *las noticias* is always feminine plural in Spanish, requiring *son* and *aburridas*",
+            keywords: ["plural", "feminine", "son", "aburridas"],
+          },
+          {
+            point: "Contrasts *de terror* (an invariant *de* + noun label) with *románticas* (a true adjective that agrees with *las películas*)",
+            keywords: ["noun", "label", "adjective", "agree", "agrees"],
+          },
+        ],
+        commonError: "Guessing that *programa* is feminine because of *-a*, treating 'the news' as singular like English, or failing to explain that *terror* is a noun rather than an adjective.",
+        difficulty: "core",
+        guideRef: "tv-and-music",
+        hints: [
+          "Think about the definite articles: *el programa* and *las noticias* tell you both gender and number.",
+          "Compare the part of speech of *terror* ('horror', a noun) with *romántica* ('romantic', an adjective).",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q05",
+        question:
+          "Your Spanish friend sends you a message:\n\n> *¡Hola! ¿Te apetece ir de compras al centro comercial el sábado por la mañana?*\n\nWrite a polite reply in Spanish (2–3 sentences) that:\n- **refuses** the Saturday morning invitation and gives a reason using *tener que* + infinitive\n- **suggests** a different activity on Sunday using *¿Quieres…?* + infinitive\n- arranges where or when to meet using *quedar* (*Podemos quedar…* or *¿Dónde / A qué hora quedamos?*)",
+        marks: 3,
+        modelAnswer:
+          "*Lo siento, no puedo el sábado por la mañana porque tengo que ayudar en casa. ¿Quieres ir a la bolera el domingo por la tarde? Podemos quedar en la plaza a las cuatro.*\n\n(Sorry, I can't on Saturday morning because I have to help at home. Do you want to go to the bowling alley on Sunday afternoon? We can meet in the square at four o'clock.)",
+        markScheme: [
+          {
+            point: "Polite refusal (*Lo siento, no puedo*) + valid reason using *tengo que* + infinitive",
+            keywords: ["no puedo", "tengo que", "lo siento"],
+          },
+          {
+            point: "Alternative invitation for Sunday using *¿Quieres* + infinitive?",
+            keywords: ["quieres", "el domingo"],
+          },
+          {
+            point: "Meeting arrangement or question using *quedar* (*quedar / quedamos* + place or time)",
+            keywords: ["quedar", "quedamos", "a las", "a la una", "delante", "en la", "en el"],
+          },
+        ],
+        commonError: "Leaving out *que* after *tengo* (*tengo ayudar*), conjugating both verbs (*quieres vas*), or writing *podo* instead of *puedo*.",
+        difficulty: "core",
+        guideRef: "making-plans",
+        hints: [
+          "Open with *Lo siento, no puedo porque tengo que…* followed by an infinitive (*estudiar, hacer los deberes, ayudar en casa, visitar a mis abuelos*).",
+          "Keep an infinitive after *¿Quieres…?*, and use singular *el domingo* for one particular Sunday.",
+        ],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q06",
+        question:
+          "Explain in English how the present tense of **boot verbs** (*jugar, querer, poder, preferir*) works. Use the *yo* and *nosotros* forms of **two** of those verbs as examples, and explain **why** the stem changes in some forms but stays unchanged in others.",
+        marks: 3,
+        modelAnswer:
+          "In a boot verb, the stem vowel changes in the four forms **inside the boot** (*yo, tú, él/ella, ellos/ellas*), whereas *nosotros* and *vosotros* sit **outside the boot** and keep the original stem vowel. For example, *jugar* (u→ue) gives *yo **juego*** vs *nosotros **jugamos***, and *poder* (o→ue) gives *yo **puedo*** vs *nosotros **podemos*** (or *querer*: *quiero / queremos*; *preferir*: *prefiero / preferimos*). This happens because spoken **stress** lands on the stem inside the boot (*JUE-go, PUE-do*), making the vowel split, whereas in *ju-GA-mos* and *po-DE-mos* the stress shifts onto the ending, so the stem vowel does not change.",
+        markScheme: [
+          {
+            point: "Identifies which persons change (inside the boot: *yo, tú, él/ella, ellos/ellas*) and which stay unchanged (*nosotros, vosotros*)",
+            keywords: ["boot", "nosotros", "vosotros", "outside", "inside"],
+          },
+          {
+            point: "Gives accurate *yo* and *nosotros* example pairs for two of *jugar, querer, poder, preferir*",
+            keywords: ["juego", "jugamos", "quiero", "queremos", "puedo", "podemos", "prefiero", "preferimos"],
+          },
+          {
+            point: "Explains the cause: spoken stress falls on the stem inside the boot, but shifts to the ending in *nosotros/vosotros*",
+            keywords: ["stress", "stressed", "ending", "stem"],
+          },
+        ],
+        commonError: "Claiming that only singular forms change (forgetting that plural *ellos/ellas* is inside the boot), or writing *puedemos / quieremos / juegamos*.",
+        difficulty: "core",
+        guideRef: "activities",
+        hints: [
+          "Picture the boot diagram: which four pronouns sit inside the boot, and which two sit outside?",
+          "Say *QUIE-ro* and *que-RE-mos* aloud — which syllable carries the stress in each one?",
+        ],
+        strategy: "Say it aloud",
+      },
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q07",
+        question:
+          "Translate these four sentences into Spanish, paying careful attention to *a* + person, pronouns, and verb agreement:\n1. My friends love action films.\n2. Documentaries don't interest my sister.\n3. We prefer to play the guitar and sing.\n4. Do you (plural, *vosotros*) like watching TV?",
+        marks: 4,
+        modelAnswer:
+          "1. *A mis amigos les encantan las películas de acción.*\n2. *A mi hermana no le interesan los documentales.*\n3. *Preferimos tocar la guitarra y cantar.*\n4. *¿Os gusta ver la tele?*",
+        markScheme: [
+          {
+            point: "*A mis amigos les encantan las películas de acción* (*A*, *les*, plural *encantan*, *de acción*)",
+            keywords: ["a mis amigos", "les encantan", "películas de acción", "peliculas de accion"],
+          },
+          {
+            point: "*A mi hermana no le interesan los documentales* (*A*, *no* before *le*, plural *interesan*)",
+            keywords: ["a mi hermana", "no le interesan", "los documentales"],
+          },
+          {
+            point: "*Preferimos tocar la guitarra y cantar* (*preferimos* outside the boot, *tocar* for instrument)",
+            keywords: ["preferimos", "tocar la guitarra", "cantar"],
+          },
+          {
+            point: "*¿Os gusta ver la tele?* (*os* for *vosotros*, singular *gusta* before the infinitive *ver*)",
+            keywords: ["os gusta", "ver la tele"],
+          },
+        ],
+        commonError: "Leaving out *A* before *mis amigos / mi hermana*, writing *nos preferimos* (treating *preferir* like *gustar*), or using *os gustan* before the infinitive *ver*.",
+        difficulty: "core",
+        guideRef: "gustar-and-preferences",
+        hints: [
+          "For named people with *encantar* and *interesar*, start with *A* + person + *le/les*, and match the verb to the thing liked or interesting.",
+          "*Preferir* is a normal verb (*nosotros* sits outside the boot); for *vosotros* with *gustar*, use *os* + singular *gusta* before an infinitive.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q08",
+        question:
+          "Error hunt. Tomás wrote this short review, but it contains **four** grammar mistakes. Find all four, write the corrected Spanish for each one, and give a brief reason.\n\n> *En mi casa vemos mucha tele. Mi programa favorita es un concurso porque es muy guay. A mi hermana le gustan las películas de terrores porque dice que son emocionantas. A mis padres les encantan las noticias, pero yo creo que son aburrido.*",
+        marks: 4,
+        modelAnswer:
+          "1. *Mi programa **favorita*** → *Mi programa **favorito*** (*el programa* is masculine even though it ends in *-a*).\n2. *las películas **de terrores*** → *las películas **de terror*** (*de terror* is a fixed *de* + noun label and never becomes plural).\n3. *son **emocionantas*** → *son **emocionantes*** (adjectives ending in *-e* have no feminine *-a* form; just add *-s* for the plural).\n4. *son **aburrido*** → *son **aburridas*** (*las noticias* is feminine plural, so the adjective must match it).",
+        markScheme: [
+          {
+            point: "Corrects *programa favorita* → *programa favorito* (*el programa* is masculine)",
+            keywords: ["favorito", "masculine"],
+          },
+          {
+            point: "Corrects *de terrores* → *de terror* (fixed *de* + noun label does not pluralise)",
+            keywords: ["de terror", "label", "noun"],
+          },
+          {
+            point: "Corrects *emocionantas* → *emocionantes* (adjectives ending in *-e* only add *-s* in plural)",
+            keywords: ["emocionantes", "-e", "ends in e"],
+          },
+          {
+            point: "Corrects *son aburrido* → *son aburridas* (agrees with feminine plural *las noticias*)",
+            keywords: ["aburridas", "feminine", "plural"],
+          },
+        ],
+        commonError: "Missing *de terrores*, or fixing *emocionantas* to singular *emocionante* instead of plural *emocionantes*.",
+        difficulty: "challenge",
+        guideRef: "tv-and-music",
+        hints: [
+          "Read sentence by sentence and check the gender and number of *el programa*, *las películas*, and *las noticias*.",
+          "Remember two key rules: *de* + noun film labels never change, and adjectives ending in *-e* never take *-a/-as*.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q09",
+        question:
+          "Rewrite this paragraph from Mateo's point of view (*yo*) into the **plural (*nosotros*)** — as if Mateo and his sister Lucía do everything together. Start with *Los fines de semana…* and change every verb, pronoun, and possessive that needs to change.\n\n> *Los fines de semana salgo con mis amigos y voy al centro comercial. A mí me gusta ir al cine, pero prefiero jugar al tenis en el parque. Por la noche veo series en casa.*",
+        marks: 4,
+        modelAnswer:
+          "*Los fines de semana salimos con nuestros amigos y vamos al centro comercial. A nosotros nos gusta ir al cine, pero preferimos jugar al tenis en el parque. Por la noche vemos series en casa.*\n\n(At weekends we go out with our friends and go to the shopping centre. We like going to the cinema, but we prefer playing tennis in the park. At night we watch series at home.)\n\nNotice what stays unchanged: *gusta* stays singular because it still agrees with the infinitive *ir al cine*, and *preferimos* drops the *ie* stem change because *nosotros* sits outside the boot.",
+        markScheme: [
+          {
+            point: "*salimos con nuestros amigos y vamos al centro comercial* (*salgo* → *salimos*, *mis* → *nuestros*, *voy* → *vamos*)",
+            keywords: ["salimos", "vamos", "nuestros amigos"],
+          },
+          {
+            point: "*A nosotros nos gusta ir al cine* (*A mí me* → *A nosotros nos*, singular *gusta* kept)",
+            keywords: ["nos gusta", "a nosotros"],
+          },
+          {
+            point: "*preferimos jugar al tenis* (*nosotros* outside the boot — no *ie* stem change)",
+            keywords: ["preferimos"],
+          },
+          {
+            point: "*vemos series en casa* (*veo* → *vemos* — no extra *e*)",
+            keywords: ["vemos"],
+          },
+        ],
+        commonError: "Writing *salgimos* (spreading the *g* of *salgo*), *prefierimos* (putting the boot change in *nosotros*), or *nos gustan* because 'we' is plural.",
+        difficulty: "challenge",
+        guideRef: "describing-activities",
+        hints: [
+          "Convert each verb to *nosotros*: *salir, ir, preferir, ver* — watch out for irregular *yo* forms and boot verbs!",
+          "With *gustar*, change *A mí me* to *A nosotros nos* — does *gusta* change when the thing liked is *ir al cine*?",
+          "Change the possessive too: *mis amigos* → *nuestros amigos*.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "written",
+        id: "tiempo-libre-p4-q10",
+        question:
+          "Write a 5–6 sentence WhatsApp dialogue in Spanish between two friends (**Álex** and **Sara**) making plans for the weekend. Your conversation must include:\n- an invitation from Álex using *¿Quieres…?* or *¿Te apetece…?* + infinitive\n- a polite refusal from Sara with a reason using *no puedo porque tengo que* + infinitive\n- a new suggestion for another day or time that gets accepted (*¡Qué buena idea! / ¡Claro! / Sí, vale. / Sí, me gustaría.*)\n- arranging where and what time to meet using *quedar* (*¿Dónde quedamos? / ¿A qué hora quedamos? / Quedamos…*)\n- at least one plan for afterwards using the immediate future (*vamos a* + infinitive)",
+        marks: 5,
+        modelAnswer:
+          "— **Álex:** *¡Hola, Sara! ¿Quieres ir al cine el sábado por la tarde?*\n— **Sara:** *Lo siento, no puedo porque tengo que estudiar. ¿Te apetece ir a la playa el domingo?*\n— **Álex:** *¡Qué buena idea! ¿Dónde quedamos y a qué hora?*\n— **Sara:** *Quedamos delante de la estación de MRT a las diez y media.*\n— **Álex:** *¡Claro! Después vamos a sacar fotos y vamos a comer churros en el centro.*",
+        markScheme: [
+          {
+            point: "Invitation using *¿Quieres* + infinitive or *¿Te apetece* + infinitive",
+            keywords: ["quieres", "te apetece"],
+          },
+          {
+            point: "Polite refusal with a reason using *no puedo porque tengo que* + infinitive",
+            keywords: ["no puedo", "tengo que"],
+          },
+          {
+            point: "Alternative suggestion that is accepted with a natural chunk (*¡Qué buena idea!*, *¡Claro!*, *Sí, vale.*, *me gustaría*)",
+            keywords: ["buena idea", "claro", "vale", "me gustaría", "me gustaria"],
+          },
+          {
+            point: "Meeting place and time arranged with *quedar* (*quedamos* + place + *a la/las…*)",
+            keywords: ["quedamos", "a las", "a la una", "delante", "en la", "en el"],
+          },
+          {
+            point: "Immediate future plan for afterwards using *vamos a* + infinitive",
+            keywords: ["vamos a"],
+          },
+        ],
+        commonError: "Conjugating the verb after *quieres / tengo que / vamos a* (e.g. *vamos a comemos*), dropping *a* in *vamos a* + infinitive, or confusing *quedar* (to meet) with *quedarse* (to stay).",
+        difficulty: "challenge",
+        guideRef: "making-plans",
+        hints: [
+          "Follow a natural chat arc: invite → refuse with *tengo que* → suggest another day → accept → fix place and time → add a *vamos a* plan.",
+          "Check every two-verb chunk: *quieres + infinitive*, *tengo que + infinitive*, *vamos a + infinitive* — never conjugate the second verb.",
+          "Use singular *el sábado / el domingo* for one specific day, and *a las…* (or *a la una*) for the time.",
+        ],
+        strategy: "Build it up",
+      },
+    ],
+  },
 ];

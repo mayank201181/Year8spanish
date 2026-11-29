@@ -302,4 +302,341 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+
+  // ---------------------------- PRACTICE PAPER 4 -----------------------------
+  {
+    id: "presente-p4",
+    title: "Practice Paper 4",
+    questions: [
+      {
+        kind: "written",
+        id: "presente-p4-q01",
+        question:
+          "Explain why regular *-er* and *-ir* verbs are easy to learn together in the present tense, and name the **only two persons** where their endings differ (giving one verb example for each).",
+        marks: 2,
+        modelAnswer:
+          "Regular *-er* and *-ir* verbs share **four** of their six present-tense endings (*-o, -es, -e, -en*). They only differ in the **nosotros** form (*-emos* vs *-imos*, e.g. *comemos* vs *vivimos*) and the **vosotros** form (*-éis* vs *-ís*, e.g. *coméis* vs *vivís*).",
+        markScheme: [
+          {
+            point: "States that regular -er and -ir verbs share four of their six endings (-o, -es, -e, -en)",
+            keywords: ["four", "share", "same", "-o", "-es", "-e", "-en"],
+          },
+          {
+            point: "Identifies nosotros (-emos/-imos) and vosotros (-éis/-ís) as the only two different persons, with examples",
+            keywords: ["nosotros", "vosotros", "emos", "imos", "éis", "ís"],
+          },
+        ],
+        commonError: "Forgetting the written accent on the *vosotros* endings (*-éis, -ís*) or thinking every form of an *-ir* verb contains an *i*.",
+        difficulty: "warmup",
+        guideRef: "regular-verbs",
+        hints: [
+          "Compare the tables of *comer* and *vivir* row by row: how many rows look identical?",
+          "Look closely at the two plural rows *nosotros* and *vosotros* — and check the accents.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "presente-p4-q02",
+        question:
+          "A student writes:\n\n    ¿Cuántos años eres? — Soy trece años.\n\nCorrect **both** sentences in Spanish and explain the grammar rule.",
+        marks: 2,
+        modelAnswer:
+          "*¿Cuántos años tienes? — Tengo trece años.*\n\n**Rule:** In Spanish, age is always expressed with **tener** ('to have' — literally 'How many years do you have? I have thirteen years'), never *ser* or *estar*.",
+        markScheme: [
+          {
+            point: "Corrects both sentences accurately: ¿Cuántos años tienes? and Tengo trece años.",
+            keywords: ["tienes", "tengo"],
+          },
+          {
+            point: "Explains that Spanish uses tener (not ser) to talk about age",
+            keywords: ["tener", "have", "age"],
+          },
+        ],
+        commonError: "Fixing *soy* to *tengo* in the reply but forgetting to change *eres* to *tienes* in the question (or writing *tenes* without the e→ie change).",
+        difficulty: "warmup",
+        guideRef: "key-irregulars",
+        hints: [
+          "Which verb does Spanish use for ages instead of *ser*?",
+          "Check both forms of that verb: *yo* is a '-go' form, and *tú* changes e→ie.",
+        ],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "written",
+        id: "presente-p4-q03",
+        question:
+          "Translate this short description into Spanish, then briefly justify your choice of *hay*, *ser* and *estar*:\n\n    In my area there is a sports centre. The sports centre is modern and it is next to the park.",
+        marks: 3,
+        modelAnswer:
+          "*En mi barrio hay un polideportivo. El polideportivo es moderno y está al lado del parque.*\n\n- **hay** introduces something new ('there is').\n- **es** (*ser*) describes what the sports centre is like (*moderno*).\n- **está** (*estar*) says where the specific sports centre is located (*al lado del parque*).",
+        markScheme: [
+          {
+            point: "Uses hay correctly to introduce the sports centre (En mi barrio hay un polideportivo)",
+            keywords: ["hay", "polideportivo"],
+          },
+          {
+            point: "Uses ser for description (es moderno) and estar for location (está al lado del parque)",
+            keywords: ["es moderno", "está", "al lado"],
+          },
+          {
+            point: "Justifies all three verb choices (hay = there is/new, ser = description, estar = location)",
+            keywords: ["there is", "new", "description", "location", "where"],
+          },
+        ],
+        commonError: "Writing *El polideportivo es al lado del parque* (using *ser* for location) or *está un polideportivo* instead of *hay*.",
+        difficulty: "core",
+        guideRef: "ser-vs-estar",
+        hints: [
+          "Notice *a sports centre* (introducing something new) vs *the sports centre* (describing it and locating it).",
+          "Use *hay* for 'there is', *ser* for characteristics, and *estar* for location.",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "written",
+        id: "presente-p4-q04",
+        question:
+          "Complete this dialogue using the correct present-tense forms of *poder* (o→ue) and *preferir* (e→ie), then explain why **one** of the three forms shows no stem change:\n\n    — ¿Tú ___ (poder) jugar al tenis hoy?\n    — Lo siento, hoy no ___ (poder). Nosotros ___ (preferir) estudiar para el examen.",
+        marks: 3,
+        modelAnswer:
+          "— ¿Tú **puedes** jugar al tenis hoy?\n— Lo siento, hoy no **puedo**. Nosotros **preferimos** estudiar para el examen.\n\n**Explanation:** *Preferimos* has no stem change because *nosotros* lies **outside the boot** (the stress falls on the ending *-imos* rather than on the stem), so it keeps the infinitive stem *prefer-*. *Tú* and *yo* are inside the boot, so *poder* changes o→ue.",
+        markScheme: [
+          {
+            point: "Correctly conjugates poder inside the boot: puedes (tú) and puedo (yo)",
+            keywords: ["puedes", "puedo"],
+          },
+          {
+            point: "Correctly conjugates preferir outside the boot: preferimos (no ie)",
+            keywords: ["preferimos"],
+          },
+          {
+            point: "Explains that nosotros is outside the boot (keeps the infinitive stem / stress is on the ending)",
+            keywords: ["outside", "boot", "nosotros", "stress", "stem"],
+          },
+        ],
+        commonError: "Writing *prefierimos* by applying the e→ie change to *nosotros*, or forgetting the o→ue change in *puedes / puedo*.",
+        difficulty: "core",
+        guideRef: "stem-changing-verbs",
+        hints: [
+          "Check each subject against the boot shape: *tú*, *yo*, *nosotros*.",
+          "Remember that *preferir* is an *-ir* verb, so *nosotros* ends in *-imos*.",
+          "Think about why the boot exists: where does the spoken stress fall in *prefe-RI-mos*?",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "presente-p4-q05",
+        question:
+          "Translate 'We have to go to bed early tonight' into Spanish in **two different correct ways** using *tener que* + *acostarse*, and state the rule that explains why both positions work.",
+        marks: 3,
+        modelAnswer:
+          "1. *Tenemos que acostarnos temprano esta noche.*\n2. *Nos tenemos que acostar temprano esta noche.*\n\n**Rule:** When a reflexive verb stays in the infinitive after a conjugated verb (*tenemos que*), the matching reflexive pronoun (*nos* for *nosotros*) can either be **glued to the end of the infinitive** or placed **before the conjugated verb**.",
+        markScheme: [
+          {
+            point: "Attaches nos to the end of the infinitive: Tenemos que acostarnos temprano esta noche",
+            keywords: ["tenemos que acostarnos", "acostarnos"],
+          },
+          {
+            point: "Places nos before the conjugated verb: Nos tenemos que acostar temprano esta noche",
+            keywords: ["nos tenemos que acostar", "nos tenemos"],
+          },
+          {
+            point: "Explains the two-position pronoun rule with a conjugated verb + infinitive (and pronoun matching nosotros)",
+            keywords: ["before", "end", "infinitive", "nos", "match"],
+          },
+        ],
+        commonError: "Leaving *-se* on the infinitive (*tenemos que acostarse*), writing *tienemos* for *nosotros*, or repeating *nos* in both places (*nos tenemos que acostarnos*).",
+        difficulty: "core",
+        guideRef: "reflexive-verbs",
+        hints: [
+          "First check *nosotros* of *tener que*: *nosotros* is outside the boot.",
+          "Which reflexive pronoun matches *nosotros*? Swap *-se* for that pronoun.",
+          "With two verbs together (*tenemos que* + infinitive), the pronoun can sit at the very front or attach to the very end.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "presente-p4-q06",
+        question:
+          "Write **two** different Spanish translations for 'I never help in the kitchen' — one using the **negative sandwich** and one starting with **nunca**. Then explain why *no* disappears in the second version.",
+        marks: 3,
+        modelAnswer:
+          "1. Negative sandwich: *No ayudo nunca en la cocina.*\n2. Starting with *nunca*: *Nunca ayudo en la cocina.*\n\n**Explanation:** Spanish treats negatives like agreement. When *nunca* comes **after** the verb, *no* must stand before the verb to switch the sentence to negative. Once *nunca* stands **before** the verb, the sentence is already switched to negative, so *no* is dropped.",
+        markScheme: [
+          {
+            point: "Correct negative sandwich: No ayudo nunca en la cocina",
+            keywords: ["no ayudo nunca"],
+          },
+          {
+            point: "Correct negative-first sentence without no: Nunca ayudo en la cocina",
+            keywords: ["nunca ayudo"],
+          },
+          {
+            point: "Explains that putting nunca before the verb already switches the sentence to negative, so no is dropped",
+            keywords: ["before", "already", "drop", "negative", "no"],
+          },
+        ],
+        commonError: "Writing *No nunca ayudo* or *Nunca no ayudo* — never put both *no* and *nunca* in front of the verb.",
+        difficulty: "core",
+        guideRef: "negatives-and-questions",
+        hints: [
+          "The verb 'to help' is regular *-ar*: *ayudar* → *ayudo*.",
+          "For the negative sandwich, put *no* before the verb and *nunca* after it.",
+          "When *nunca* moves to the front of the verb, check what happens to *no*.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "presente-p4-q07",
+        question:
+          "Rewrite these questions in the **vosotros** form (talking to two Spanish friends), then explain why **one** verb in your rewritten version does **not** carry a written accent:\n\n    ¿Hablas español en casa? ¿Lees muchos libros y compartes un dormitorio? ¿Vas al polideportivo los sábados?",
+        marks: 4,
+        modelAnswer:
+          "*¿Habláis español en casa? ¿Leéis muchos libros y compartís un dormitorio? ¿Vais al polideportivo los sábados?*\n\n**Explanation:** Regular *vosotros* forms always carry a written accent (*-áis, -éis, -ís* → *habláis, leéis, compartís*), but **vais** (from *ir*) has **no accent** because it is only **one syllable** (just like *dais, sois, veis*).",
+        markScheme: [
+          {
+            point: "Correct regular -ar and -er vosotros forms with accents: habláis, leéis",
+            keywords: ["habláis", "leéis"],
+          },
+          {
+            point: "Correct regular -ir vosotros form with accent: compartís",
+            keywords: ["compartís"],
+          },
+          {
+            point: "Correct vosotros form of ir with no accent: vais",
+            keywords: ["vais"],
+          },
+          {
+            point: "Explains that vais takes no accent because it is a one-syllable word",
+            keywords: ["one syllable", "one-syllable", "syllable", "no accent", "vais"],
+          },
+        ],
+        commonError: "Writing *vaís* or *váis* by copying regular *vosotros* accents, or using *-éis* instead of *-ís* on *compartir* (*compartéis*).",
+        difficulty: "challenge",
+        guideRef: "regular-verbs",
+        hints: [
+          "Find the four infinitives first: *hablar* (-ar), *leer* (-er), *compartir* (-ir), *ir* (irregular).",
+          "Apply the three regular *vosotros* endings with accents: *-áis, -éis, -ís*.",
+          "Check the *vosotros* form of *ir* — how many syllables does it have?",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "written",
+        id: "presente-p4-q08",
+        question:
+          "Rewrite this paragraph about **yourself** (change the subject from *mis amigos* to *yo*). Write out the whole paragraph.\n\n    Los sábados mis amigos tienen mucho tiempo libre. Por la mañana hacen la cama, ponen la mesa y salen al parque. Por la tarde dan un paseo, van al cine y ven una película.",
+        marks: 4,
+        modelAnswer:
+          "*Los sábados tengo mucho tiempo libre. Por la mañana hago la cama, pongo la mesa y salgo al parque. Por la tarde doy un paseo, voy al cine y veo una película.*",
+        markScheme: [
+          {
+            point: "Correct -go + boot verb in the yo form: tengo (not tiengo)",
+            keywords: ["tengo"],
+          },
+          {
+            point: "All three Family 2 -go verbs correct: hago, pongo, salgo",
+            keywords: ["hago", "pongo", "salgo"],
+          },
+          {
+            point: "Both -oy verbs correct: doy, voy",
+            keywords: ["doy", "voy"],
+          },
+          {
+            point: "Irregular ver correct in the yo form: veo",
+            keywords: ["veo"],
+          },
+        ],
+        commonError: "Mixing *ie* into *tener* (*tiengo*), treating *poner/salir* as regular (*pono/salo*), or dropping the *y*/*e* in *doy/veo*.",
+        difficulty: "challenge",
+        guideRef: "key-irregulars",
+        hints: [
+          "Underline all seven verbs and sort them into families: '-go' verbs, '-oy' verbs, and *ver*.",
+          "Four verbs take *-go* in the *yo* form (*tener, hacer, poner, salir*) — remember *tengo* has NO *ie*.",
+          "*Dar* and *ir* end in *-oy*, and *ver* keeps its *e* (*veo*).",
+        ],
+        strategy: "Find the infinitive",
+      },
+      {
+        kind: "written",
+        id: "presente-p4-q09",
+        question:
+          "Write the **four** Spanish questions (using the *tú* form) that would receive these exact answers:\n\n1. *Soy de Singapur.*\n2. *Voy al centro comercial.*\n3. *Salgo con mis amigos.*\n4. *Estudio español porque me gusta mucho.*",
+        marks: 4,
+        modelAnswer:
+          "1. *¿De dónde eres?*\n2. *¿Adónde vas?*\n3. *¿Con quién sales?*\n4. *¿Por qué estudias español?*",
+        markScheme: [
+          {
+            point: "Correct origin question with preposition first and ser: ¿De dónde eres?",
+            keywords: ["de dónde eres", "de dónde"],
+          },
+          {
+            point: "Correct destination question with ir: ¿Adónde vas?",
+            keywords: ["adónde vas", "a dónde vas", "adónde"],
+          },
+          {
+            point: "Correct preposition-first question with salir: ¿Con quién sales?",
+            keywords: ["con quién sales", "con quién"],
+          },
+          {
+            point: "Correct why question (two words + accent) matching porque: ¿Por qué estudias español?",
+            keywords: ["por qué estudias", "por qué"],
+          },
+        ],
+        commonError: "Leaving the preposition at the end (*¿Quién sales con?*), writing *¿Porque…?* as one word without an accent, or forgetting the opening *¿*.",
+        difficulty: "challenge",
+        guideRef: "negatives-and-questions",
+        hints: [
+          "Switch each verb from *yo* to *tú*: *soy → eres, voy → vas, salgo → sales, estudio → estudias*.",
+          "In Spanish, prepositions (*de, a, con, por*) always stand **before** the question word.",
+          "Check every question for both *¿ … ?* marks and an accent on every question word (*dónde, adónde, quién, qué*).",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "written",
+        id: "presente-p4-q10",
+        question:
+          "Find and correct the **five** mistakes in Diego's paragraph. For each mistake, write the correction and a short grammar reason.\n\n    Los domingos mi hermana y yo vamos a levantarse a las nueve. Primero me lavo mis dientes y bebo un zumo con mi familia. Mi padre está médico, pero los domingos no trabaja, así que puedemos ir a la playa juntos. ¿Porque no vienes con nosotros?",
+        marks: 5,
+        modelAnswer:
+          "1. *levantarse* → **levantarnos**: with *vamos a* (*nosotros*), the reflexive pronoun attached to the infinitive must match the subject (*-nos*, not *-se*).\n2. *mis dientes* → **los dientes**: with reflexive verbs, body parts take the definite article (*el/la/los*), not a possessive (*mi/mis*).\n3. *está médico* → **es médico**: jobs and professions always take *ser*, not *estar*.\n4. *puedemos* → **podemos**: *poder* is an o→ue boot verb, and *nosotros* lies outside the boot, so there is no stem change.\n5. *¿Porque…?* → **¿Por qué…?**: 'why?' is two words with an accent (*porque* means 'because').\n\n(Note: *vienes* is already correct — *tú* is inside the boot of *venir*.)",
+        markScheme: [
+          {
+            point: "levantarse → levantarnos: reflexive pronoun on the infinitive must match nosotros",
+            keywords: ["levantarnos", "nosotros", "pronoun"],
+          },
+          {
+            point: "mis dientes → los dientes: body parts with reflexives use el/la/los, not mi/mis",
+            keywords: ["los dientes", "article", "los"],
+          },
+          {
+            point: "está médico → es médico: jobs/professions take ser, not estar",
+            keywords: ["es médico", "ser", "job", "profession"],
+          },
+          {
+            point: "puedemos → podemos: nosotros is outside the boot, so no o→ue stem change",
+            keywords: ["podemos", "outside", "boot"],
+          },
+          {
+            point: "Porque → Por qué: 'why?' is two words with an accent (porque = because)",
+            keywords: ["por qué", "two words", "accent", "why"],
+          },
+        ],
+        commonError: "'Correcting' *vienes* to *venes* (*vienes* is already right because *tú* is inside the boot of *venir*), or fixing *levantarse* by changing *vamos* instead.",
+        difficulty: "challenge",
+        guideRef: "reflexive-verbs",
+        hints: [
+          "Scan for five distinct grammar traps: a reflexive infinitive, a body part, a profession, a boot verb in *nosotros*, and a question word.",
+          "Check every verb in *nosotros* — does *nosotros* keep *-se* or take a stem change?",
+          "Leave *vienes* alone: *venir* is e→ie inside the boot, so *tú vienes* is completely accurate.",
+        ],
+        strategy: "Eliminate options",
+      },
+    ],
+  },
 ];

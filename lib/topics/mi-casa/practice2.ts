@@ -255,4 +255,331 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+
+  // =========================== Practice Paper 4 ============================
+  {
+    id: "mi-casa-p4",
+    title: "Practice Paper 4",
+    questions: [
+      {
+        kind: "written",
+        id: "mi-casa-p4-q01",
+        question:
+          "Explain in English why you can say *Vivo en un piso* without the word *yo*, and when you might still choose to include *yo*. Then write one Spanish example sentence using *yo* for contrast.",
+        marks: 2,
+        modelAnswer:
+          "You do not need *yo* because the verb ending *-o* in *vivo* already shows that the subject is 'I'. You include *yo* when you want emphasis or contrast with someone else — for example: *Yo vivo en un piso, pero mi primo vive en una granja.*",
+        markScheme: [
+          {
+            point: "The *-o* ending of *vivo* already shows the person ('I'), so *yo* is optional",
+            keywords: ["ending", "-o", "vivo", "optional", "person", "shows"],
+          },
+          {
+            point: "Include *yo* for contrast or emphasis, with a correct Spanish contrast sentence (e.g. *Yo vivo en un piso, pero mi primo vive en una granja.*)",
+            keywords: ["contrast", "emphasis", "yo vivo", "pero"],
+          },
+        ],
+        commonError: "Putting *yo* before every verb out of English habit, or forgetting to conjugate the second verb (*mi primo vivo* instead of *vive*).",
+        difficulty: "warmup",
+        guideRef: "types-of-home",
+        hints: [
+          "Look at the final letter of *vivo* — what does it tell you about who is doing the verb?",
+          "Use *pero* ('but') to compare where you live with where a friend or family member lives.",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "written",
+        id: "mi-casa-p4-q02",
+        question:
+          "Translate both sentences into Spanish, paying close attention to *estar* and contractions with *de*:\n\n1. My flat is near the school.\n2. My house is far from the shops.",
+        marks: 2,
+        modelAnswer: "1. *Mi piso está cerca del colegio.*\n2. *Mi casa está lejos de las tiendas.*",
+        markScheme: [
+          {
+            point: "Correct first sentence with *está* and *de + el = del*: *Mi piso está cerca del colegio.*",
+            keywords: ["mi piso", "está", "cerca del", "colegio"],
+          },
+          {
+            point: "Correct second sentence with *está* and uncontracted *de las*: *Mi casa está lejos de las tiendas.*",
+            keywords: ["mi casa", "está", "lejos de las", "tiendas"],
+          },
+        ],
+        commonError: "Writing *cerca de el colegio* (forgetting the contraction *del*) or using *es* instead of *está* for location.",
+        difficulty: "warmup",
+        guideRef: "location",
+        hints: [
+          "Location always takes *estar* (*está*).",
+          "Contract *de + el* to *del*, but remember that *de + las* never contracts.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "mi-casa-p4-q03",
+        question:
+          "A student wrote three plural phrases about rooms in a big house, but each phrase has **one** mistake. Write the corrected Spanish for each and briefly explain the rule in English:\n\n1. *dos salónes*\n2. *tres cuartos de baños*\n3. *cuatro pareds*",
+        marks: 3,
+        modelAnswer:
+          "1. **dos salones** — nouns ending in *-ón* lose their written accent in the plural because the stress now falls on the normal second-to-last syllable.\n2. **tres cuartos de baño** — in *cuarto de baño* only the first noun (*cuarto*) becomes plural; *baño* stays singular.\n3. **cuatro paredes** — nouns ending in a consonant (*pared*) add *-es*, not just *-s*.",
+        markScheme: [
+          {
+            point: "*dos salones* (no accent) + rule that *-ón* nouns drop their accent in the plural",
+            keywords: ["dos salones", "accent", "loses", "drops", "disappears"],
+          },
+          {
+            point: "*tres cuartos de baño* + rule that only the first noun (*cuarto*) becomes plural",
+            keywords: ["tres cuartos de baño", "first", "cuarto", "singular"],
+          },
+          {
+            point: "*cuatro paredes* + rule that nouns ending in a consonant add *-es*",
+            keywords: ["cuatro paredes", "consonant", "-es"],
+          },
+        ],
+        commonError: "Keeping the written accent in *salónes* or making both words plural in *cuartos de baños*.",
+        difficulty: "core",
+        guideRef: "rooms",
+        hints: [
+          "Check the plural rules in the guide: vowel + *-s*, consonant + *-es*, and *-ón* / *-ín* accent drop.",
+          "In *cuarto de baño* ('room of bath'), ask yourself which noun is actually being counted.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "mi-casa-p4-q04",
+        question:
+          "Translate these three sentences into Spanish, checking accents, intensifiers and colour agreement:\n\n1. The living room is a bit dark.\n2. The walls of my bedroom are blue.\n3. The terrace is too small.",
+        marks: 3,
+        modelAnswer:
+          "1. *El salón es un poco oscuro.*\n2. *Las paredes de mi dormitorio son azules.*\n3. *La terraza es demasiado pequeña.*",
+        markScheme: [
+          {
+            point: "*El salón es un poco oscuro.* — accent on *salón*, invariable *un poco*, masculine *oscuro*",
+            keywords: ["el salón", "es", "un poco", "oscuro"],
+          },
+          {
+            point: "*Las paredes de mi dormitorio son azules.* — plural *son* and consonant colour *azules* agreeing with *las paredes*",
+            keywords: ["las paredes", "dormitorio", "son", "azules"],
+          },
+          {
+            point: "*La terraza es demasiado pequeña.* — invariable intensifier *demasiado* (not *demasiada*) with feminine *pequeña*",
+            keywords: ["la terraza", "es", "demasiado", "pequeña"],
+          },
+        ],
+        commonError: "Making *demasiado* feminine (*demasiada pequeña*), leaving *azul* singular with plural *paredes*, or forgetting the accent on *salón*.",
+        difficulty: "core",
+        guideRef: "describing-home",
+        hints: [
+          "Intensifiers (*un poco*, *demasiado*) never change their ending.",
+          "In sentence 2, the colour agrees with *las paredes* (plural), not *mi dormitorio* — consonant adjectives add *-es*.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "mi-casa-p4-q05",
+        question:
+          "Write **three questions** in Spanish to ask a new exchange partner (use informal *tú*):\n\n1. Where do you live?\n2. Do you live in a detached house or a flat?\n3. Where does your grandmother live?",
+        marks: 3,
+        modelAnswer: "1. *¿Dónde vives?*\n2. *¿Vives en un chalet o en un piso?*\n3. *¿Dónde vive tu abuela?*",
+        markScheme: [
+          {
+            point: "*¿Dónde vives?* — opening *¿*, accent on *Dónde* and *tú* form *vives*",
+            keywords: ["¿dónde vives?", "dónde vives", "vives"],
+          },
+          {
+            point: "*¿Vives en un chalet o en un piso?* — no extra 'do', masculine *un chalet* and *un piso*",
+            keywords: ["¿vives", "un chalet", "un piso"],
+          },
+          {
+            point: "*¿Dónde vive tu abuela?* — third-person singular *vive* matching *tu abuela*",
+            keywords: ["dónde vive", "tu abuela", "vive"],
+          },
+        ],
+        commonError: "Leaving off the upside-down *¿* or the accent on *¿Dónde?*, or writing *¿Dónde vives tu abuela?* instead of matching the verb to *tu abuela* (*vive*).",
+        difficulty: "core",
+        guideRef: "types-of-home",
+        hints: [
+          "Spanish yes/no questions need no extra word for 'do' — just use the verb and question marks *¿ … ?*.",
+          "In question 3, who is doing the living: 'you' or 'your grandmother'?",
+        ],
+        strategy: "Check the subject",
+      },
+      {
+        kind: "written",
+        id: "mi-casa-p4-q06",
+        question:
+          "Rewrite each sentence in the **negative** in Spanish, and translate your new negative sentence into English:\n\n1. *En mi casa hay un jardín.*\n2. *Mi piso tiene un garaje.*\n3. *Hay una terraza en la primera planta.*",
+        marks: 3,
+        modelAnswer:
+          "1. *En mi casa no hay jardín.* — In my house there isn't a garden.\n2. *Mi piso no tiene garaje.* — My flat doesn't have a garage.\n3. *No hay terraza en la primera planta.* — There isn't a terrace on the first floor.",
+        markScheme: [
+          {
+            point: "*En mi casa no hay jardín.* (dropping *un*) + accurate English meaning",
+            keywords: ["no hay jardín", "isn't a garden", "no garden"],
+          },
+          {
+            point: "*Mi piso no tiene garaje.* (dropping *un*) + accurate English meaning",
+            keywords: ["no tiene garaje", "doesn't have a garage", "no garage"],
+          },
+          {
+            point: "*No hay terraza en la primera planta.* (dropping *una*) + accurate English meaning",
+            keywords: ["no hay terraza", "first floor", "terrace"],
+          },
+        ],
+        commonError: "Keeping *un* or *una* after *no hay* / *no tiene* (*no hay un jardín* instead of *no hay jardín*).",
+        difficulty: "core",
+        guideRef: "rooms",
+        hints: [
+          "Put *no* directly before *hay* or *tiene*.",
+          "Remember the key rule from the guide: after *no hay* or *no tiene*, drop *un* / *una*.",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "mi-casa-p4-q07",
+        question:
+          "Each of these three dream-home sentences has **one** mistake. Write the corrected Spanish sentence and briefly explain why it was wrong:\n\n1. *Me gustaría vivo en un chalet en la costa.*\n2. *Mi casa ideal tendría una librería enorme porque me encanta leer.*\n3. *Me gusta vivir en una casa con piscina en el futuro.* (intended meaning: 'I would like to live in a house with a pool in the future.')",
+        marks: 3,
+        modelAnswer:
+          "1. **Me gustaría vivir en un chalet en la costa.** — After *me gustaría*, always use an infinitive (*vivir*), never a conjugated verb (*vivo*).\n2. **Mi casa ideal tendría una biblioteca enorme porque me encanta leer.** — *Una librería* is a false friend meaning 'a bookshop'; 'a library' is *una biblioteca*.\n3. **Me gustaría vivir en una casa con piscina en el futuro.** — *Me gusta* means 'I like' (present fact); 'I would like' needs the chunk *me gustaría*.",
+        markScheme: [
+          {
+            point: "Corrects *vivo* to *vivir* and explains that *me gustaría* must be followed by an infinitive",
+            keywords: ["me gustaría vivir", "infinitive", "vivir"],
+          },
+          {
+            point: "Corrects *librería* to *biblioteca* and explains that *librería* means 'bookshop'",
+            keywords: ["biblioteca", "bookshop", "false friend"],
+          },
+          {
+            point: "Corrects *me gusta* to *me gustaría* and explains 'I like' vs 'I would like'",
+            keywords: ["me gustaría", "would like", "gustaría"],
+          },
+        ],
+        commonError: "Leaving *librería* unchanged because it looks like 'library', or conjugating the verb after *me gustaría*.",
+        difficulty: "core",
+        guideRef: "my-dream-home",
+        hints: [
+          "Check what verb form always follows *me gustaría*.",
+          "Watch out for the famous false friend for 'library' and the difference between *gusta* and *gustaría*.",
+        ],
+        strategy: "Recycle a chunk",
+      },
+      {
+        kind: "written",
+        id: "mi-casa-p4-q08",
+        question:
+          "Read the two messages from cousins Andrés and Sofía.\n\n> **Andrés:** «Vivo con mis padres en un piso en la planta doce, en el centro de Valencia. Está muy cerca del colegio y de las tiendas, y es bastante moderno. Pero está lejos del campo, es un poco pequeño y no tenemos jardín ni balcón.»\n\n> **Sofía:** «Mi familia vive en una granja antigua en un pueblo de Galicia, en el campo. La casa es enorme y tiene un jardín muy bonito, pero está muy lejos de la ciudad y del colegio, y los dormitorios son demasiado oscuros.»\n\nIn English, give **one advantage and one disadvantage** of Andrés's flat, and **one advantage and one disadvantage** of Sofía's farmhouse. Quote a key Spanish phrase from the text for each of your four points.",
+        marks: 4,
+        modelAnswer:
+          "1. **Andrés — advantage:** His flat is in a very convenient central location near school and shops, and it is quite modern (*muy cerca del colegio y de las tiendas* / *bastante moderno*).\n2. **Andrés — disadvantage:** It is a bit small, far from the countryside, and has no garden or balcony (*no tenemos jardín ni balcón* / *un poco pequeño* / *lejos del campo*).\n3. **Sofía — advantage:** Her farmhouse is huge and has a very pretty garden in the countryside (*es enorme y tiene un jardín muy bonito*).\n4. **Sofía — disadvantage:** It is very far from the city and school, and the bedrooms are too dark (*muy lejos de la ciudad y del colegio* / *los dormitorios son demasiado oscuros*).",
+        markScheme: [
+          {
+            point: "One advantage of Andrés's flat (central, near school/shops, or quite modern) with Spanish quote",
+            keywords: ["cerca del colegio", "tiendas", "moderno", "centro"],
+          },
+          {
+            point: "One disadvantage of Andrés's flat (no garden/balcony, a bit small, or far from countryside) with Spanish quote",
+            keywords: ["no tenemos jardín", "balcón", "un poco pequeño", "lejos del campo"],
+          },
+          {
+            point: "One advantage of Sofía's farm (huge, very pretty garden, or in the countryside) with Spanish quote",
+            keywords: ["enorme", "jardín muy bonito", "campo"],
+          },
+          {
+            point: "One disadvantage of Sofía's farm (very far from city/school, or bedrooms too dark) with Spanish quote",
+            keywords: ["lejos de la ciudad", "colegio", "demasiado oscuros"],
+          },
+        ],
+        commonError: "Giving general ideas about city flats vs farms without quoting the specific Spanish details from Andrés's and Sofía's messages.",
+        difficulty: "challenge",
+        guideRef: "location",
+        hints: [
+          "Split each message at the word *pero* ('but') — positives come before it and negatives come after it.",
+          "Notice *no tenemos jardín ni balcón* and *demasiado oscuros* for clear disadvantages.",
+          "Make sure every single one of your four English points includes a short Spanish quote as proof.",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "written",
+        id: "mi-casa-p4-q09",
+        question:
+          "Rewrite this paragraph in the **plural**, changing *Mi piso* to *Los pisos de mi urbanización* and making every room plural too (*el salón → los salones*, *la cocina → las cocinas*, *el dormitorio → los dormitorios*). Make **every** verb, article, noun and adjective change needed:\n\n> Mi piso está en el este de Singapur. Es bastante moderno y muy luminoso. El salón es grande y gris, la cocina es blanca, y el dormitorio es cómodo pero un poco pequeño.",
+        marks: 4,
+        modelAnswer:
+          "Los pisos de mi urbanización están en el este de Singapur. Son bastante modernos y muy luminosos. Los salones son grandes y grises, las cocinas son blancas, y los dormitorios son cómodos pero un poco pequeños.",
+        markScheme: [
+          {
+            point: "Changes location verb *está* to plural *están*: *Los pisos de mi urbanización están en el este de Singapur.*",
+            keywords: ["los pisos", "están", "singapur"],
+          },
+          {
+            point: "Changes *es* to *son* and makes both adjectives masculine plural while keeping intensifiers unchanged: *Son bastante modernos y muy luminosos.*",
+            keywords: ["son", "bastante modernos", "muy luminosos"],
+          },
+          {
+            point: "Drops accent in *los salones*, forms *-e*/consonant plurals *grandes y grises*, and agrees *las cocinas son blancas*",
+            keywords: ["los salones", "grandes", "grises", "las cocinas", "blancas"],
+          },
+          {
+            point: "Keeps accent on *cómodos*, keeps *un poco* unchanged and agrees *pequeños*: *los dormitorios son cómodos pero un poco pequeños*",
+            keywords: ["los dormitorios", "cómodos", "un poco pequeños"],
+          },
+        ],
+        commonError: "Keeping an accent on *salónes*, making intensifiers plural (*bastantes modernos*, *unos pocos pequeños*), or forgetting to change *está* → *están* and *es* → *son*.",
+        difficulty: "challenge",
+        guideRef: "describing-home",
+        hints: [
+          "Check every verb first: *está* → *están*, and every *es* → *son*.",
+          "Check plural rules: *salón → salones* (no accent), *gris → grises* (*-es* after a consonant), *grande → grandes*.",
+          "Remember that intensifiers (*bastante*, *muy*, *un poco*) NEVER become plural.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "mi-casa-p4-q10",
+        question:
+          "Write a short blog post (5–6 sentences in Spanish) comparing a high-rise flat in Singapore with your ideal future home in Spain. You must include:\n\n- your current flat and a floor above the 10th floor (e.g. *en la planta doce* / *quince*)\n- one positive description and one negative description, both using intensifiers (*muy, bastante, un poco, demasiado*)\n- one room or feature your flat does **not** have, using *no hay* or *no tiene* (without *un/una*)\n- a contrast with *pero* saying where you would like to live (*Me gustaría vivir en…*)\n- at least **two** dream features using *Mi casa ideal tendría…* and a justification with *porque…* or *ya que…*",
+        marks: 5,
+        modelAnswer:
+          "Ahora vivo en un piso en la planta doce, en el este de Singapur. Mi piso es muy luminoso y bastante cómodo, pero la cocina es demasiado pequeña. No hay jardín ni garaje, aunque tenemos un balcón bonito. Pero en el futuro me gustaría vivir en un chalet moderno en la costa de España. Mi casa ideal tendría una piscina en la azotea, vistas al mar y una biblioteca enorme, ya que me encanta leer y me gusta nadar.",
+        markScheme: [
+          {
+            point: "Current flat in Singapore with a floor 11+ using cardinal number (*planta doce / trece / quince…*)",
+            keywords: ["vivo en", "piso", "planta"],
+          },
+          {
+            point: "Positive and negative descriptions with intensifiers (*muy, bastante, un poco, demasiado*) and accurate agreement",
+            keywords: ["muy", "bastante", "un poco", "demasiado"],
+          },
+          {
+            point: "Missing room/feature stated with *no hay* or *no tiene* and no *un/una*",
+            keywords: ["no hay", "no tiene"],
+          },
+          {
+            point: "Contrast using *pero* + *Me gustaría vivir en…* (infinitive after *gustaría*)",
+            keywords: ["pero", "me gustaría vivir"],
+          },
+          {
+            point: "At least two dream features with *Mi casa ideal tendría…* plus justification using *porque* or *ya que*",
+            keywords: ["mi casa ideal tendría", "porque", "ya que"],
+          },
+        ],
+        commonError: "Writing *me gustaría vivo* instead of the infinitive *vivir*, keeping *un/una* after *no hay*, or forgetting to justify the dream home with *porque* / *ya que*.",
+        difficulty: "challenge",
+        guideRef: "my-dream-home",
+        hints: [
+          "From the 11th floor up, Spanish uses ordinary numbers: *en la planta doce*, *en la planta quince*, *en la planta dieciocho*.",
+          "After *no hay* or *no tiene*, drop *un/una* (*No hay jardín*), and after *me gustaría* always use the infinitive (*vivir*).",
+          "Use *ya que* ('since') or *porque* ('because') at the end to explain why you chose those dream features.",
+        ],
+        strategy: "Recycle a chunk",
+      },
+    ],
+  },
 ];

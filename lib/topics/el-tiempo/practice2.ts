@@ -314,4 +314,338 @@ export const morePapers: Paper[] = [
       },
     ],
   },
+  {
+    id: "el-tiempo-p4",
+    title: "Practice Paper 4",
+    questions: [
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q01",
+        question: "Explain in English the difference between *Hace calor* and *Tengo calor*, and explain why *Estoy calor* is wrong.",
+        marks: 2,
+        modelAnswer:
+          "*Hace calor* describes the **weather** ('it is hot' — literally 'it makes heat'), whereas *tengo calor* describes **how a person feels** ('I feel hot' — literally 'I have heat'). *Estoy calor* is wrong because *calor* is a **noun** ('heat'), not an adjective, so Spanish uses *tener* ('to have') for personal feelings of heat or cold — never *estar* or *ser*.",
+        markScheme: [
+          {
+            point: "Distinguishes weather (*hace calor* = the weather is hot) from personal feeling (*tengo calor* = I feel hot)",
+            keywords: ["weather", "feel", "hace calor", "tengo calor"],
+          },
+          {
+            point: "Explains that *calor* is a noun ('heat'), so personal feelings use *tener* ('to have'), never *estar* (*estoy calor*)",
+            keywords: ["noun", "tener", "estar", "estoy"],
+          },
+        ],
+        commonError: "Translating English 'I am hot' word-for-word as *estoy calor* or *soy calor* instead of *tengo calor*.",
+        difficulty: "warmup",
+        guideRef: "weather-expressions",
+        hints: [
+          "One phrase describes the air outside; the other describes how *you* feel.",
+          "Think about what part of speech *calor* ('heat') is — noun or adjective?",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q02",
+        question:
+          "List all **four seasons** in Spanish with their definite articles (*el / la*), and explain in English why Spanish writes *enero* and *el verano* with a lowercase letter while *Madrid* starts with a capital letter.",
+        marks: 2,
+        modelAnswer:
+          "The four seasons are **la primavera** (spring), **el verano** (summer), **el otoño** (autumn) and **el invierno** (winter). Spanish treats months and seasons as ordinary nouns (just like *la lluvia* or *el colegio*), so they stay **lowercase** (*enero, el verano*). Only proper names — people, places and organisations such as *Madrid* — take a capital letter.",
+        markScheme: [
+          {
+            point: "All four seasons accurately spelled with their correct articles: *la primavera, el verano, el otoño, el invierno*",
+            keywords: ["la primavera", "el verano", "el otoño", "el otono", "el invierno"],
+          },
+          {
+            point: "Explains that months and seasons are treated as ordinary nouns (lowercase), whereas *Madrid* is a proper name / place so it takes a capital letter",
+            keywords: ["proper", "noun", "lowercase", "place", "capital"],
+          },
+        ],
+        commonError: "Writing *el primavera* instead of feminine *la primavera*, dropping the *ñ* in *otoño*, or capitalising Spanish months and seasons as in English.",
+        difficulty: "warmup",
+        guideRef: "seasons-and-months",
+        hints: [
+          "Three seasons are masculine (*el*) and one is feminine (*la*).",
+          "In Spanish, which kinds of words get a capital letter — ordinary nouns or proper names like cities?",
+        ],
+        strategy: "Gender detective (el/la)",
+      },
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q03",
+        question:
+          "Correct **all three** errors in this Spanish weather description and briefly explain each fix in English:\n\n> *Hoy llove mucho, hay mucho niebla y está mucho nublado.*",
+        marks: 3,
+        modelAnswer:
+          "Corrected sentence: **Hoy llueve mucho, hay mucha niebla y está muy nublado.**\n\n1. *llove* → **llueve**: *llover* is a stem-changing verb (o→ue) in the present tense.\n2. *mucho niebla* → **mucha niebla**: after *hay*, *mucho* agrees with the noun, and *la niebla* is feminine singular.\n3. *mucho nublado* → **muy nublado**: *nublado* is an adjective describing the sky, so it takes *muy*, not *mucho*.",
+        markScheme: [
+          {
+            point: "*llove* → *llueve* (stem change o→ue in *llover*)",
+            keywords: ["llueve", "stem", "llover"],
+          },
+          {
+            point: "*mucho niebla* → *mucha niebla* (*la niebla* is feminine singular so *mucho* agrees)",
+            keywords: ["mucha niebla", "feminine", "la niebla"],
+          },
+          {
+            point: "*mucho nublado* → *muy nublado* (*nublado* is an adjective so it takes *muy*)",
+            keywords: ["muy nublado", "adjective", "muy"],
+          },
+        ],
+        commonError: "Correcting *mucho nublado* to *muy nublado* but forgetting that *mucho* must also agree as feminine *mucha* before *niebla*.",
+        difficulty: "core",
+        guideRef: "weather-expressions",
+        hints: [
+          "There is one error in each of the three clauses: a verb spelling, a gender agreement and a *muy / mucho* choice.",
+          "Check *llover* (o→ue), the gender of *la niebla*, and whether *nublado* is a noun or an adjective.",
+        ],
+        strategy: "Agreement check",
+      },
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q04",
+        question:
+          "Translate these three weather-map statements into **Spanish**, writing every number **in words**:\n\n1. Valencia is in the east of Spain.\n2. Today it is 26 degrees in Barcelona.\n3. In the Pyrenees it is 2 degrees below zero.",
+        marks: 3,
+        modelAnswer:
+          "1. **Valencia está en el este de España.**\n2. **Hoy hace veintiséis grados en Barcelona.** (Also acceptable: *Hoy en Barcelona la temperatura es de veintiséis grados.*)\n3. **En los Pirineos hace dos grados bajo cero.** (Also acceptable: *En los Pirineos hace menos dos grados.*)",
+        markScheme: [
+          {
+            point: "*Valencia está en el este de España* (uses *está* for location, masculine *el este*)",
+            keywords: ["valencia", "está", "esta", "en el este"],
+          },
+          {
+            point: "*Hoy hace veintiséis grados en Barcelona* (*hace* + *veintiséis* with accent + plural *grados*)",
+            keywords: ["veintiséis", "veintiseis", "grados", "barcelona"],
+          },
+          {
+            point: "*En los Pirineos hace dos grados bajo cero* (or *menos dos grados*)",
+            keywords: ["pirineos", "bajo cero", "menos dos"],
+          },
+        ],
+        commonError: "Writing *Valencia es en el este* (location always uses *estar*), confusing *este* (east) with *oeste* (west), or dropping the accent on *veintiséis*.",
+        difficulty: "core",
+        guideRef: "weather-map",
+        hints: [
+          "For sentence 1, which verb gives location (*ser* or *estar*), and is east *este* or *oeste*?",
+          "For sentence 2, remember the accent on *veintiséis* and use *hace* + *grados*.",
+          "For sentence 3, 'below zero' is *bajo cero* (or *menos* + number).",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q05",
+        question:
+          "Explain in English **three grammar rules** you must apply when changing *Hoy llueve, hace frío y nieva* into the past tense (*Ayer llovió e hizo frío y nevó*).",
+        marks: 3,
+        modelAnswer:
+          "1. **Stem changes disappear in the preterite:** *llueve* (o→ue) becomes **llovió** (not *lluevió*) and *nieva* (e→ie) becomes **nevó** (not *nievó*) because the stress moves off the stem onto the ending.\n2. **Accents depend on regular vs irregular preterite:** regular *llovió* and *nevó* need a written accent on the stressed final *-ó*, whereas irregular **hizo** is stressed on its stem and takes **no** accent.\n3. ***y* changes to *e* before *hizo*:** because the *h* is silent, *hizo* begins with an 'ee' sound, so 'and' becomes **e** (*llovió e hizo frío*) to stop two 'ee' sounds clashing.",
+        markScheme: [
+          {
+            point: "Stem changes disappear in the preterite (*llueve → llovió*, *nieva → nevó*, not *lluevió / nievó*)",
+            keywords: ["stem", "llovió", "llovio", "nevó", "nevo"],
+          },
+          {
+            point: "Accents: regular *llovió* and *nevó* take an accent on *-ó*, while irregular *hizo* takes no accent",
+            keywords: ["accent", "hizo", "stress", "irregular"],
+          },
+          {
+            point: "*y* changes to *e* before *hizo* because *h* is silent and *hizo* starts with an 'ee' sound (*e hizo*)",
+            keywords: ["e hizo", "silent", "ee", "sound"],
+          },
+        ],
+        commonError: "Putting an accent on *hizo* (*hizó*), keeping the present stem changes (*lluevió, nievó*), or writing *y hizo* instead of *e hizo*.",
+        difficulty: "core",
+        guideRef: "past-weather",
+        hints: [
+          "Look first at what happened to the vowels inside *llueve → llovió* and *nieva → nevó*.",
+          "Next compare the written accents on *llovió* and *nevó* versus *hizo*.",
+          "Finally look at the little word connecting *llovió* and *hizo* — why isn't it *y*?",
+        ],
+        strategy: "Look for the pattern",
+      },
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q06",
+        question:
+          "Translate this short message into **Spanish**:\n\n> 'Normally, when it's cool and clear, I go for a walk in the park. Tomorrow it's going to be stormy. If there is a storm, I'm going to stay at home and do my homework.'",
+        marks: 3,
+        modelAnswer:
+          "*Normalmente, cuando hace fresco y está despejado, doy un paseo por el parque. Mañana va a haber tormenta. Si hay tormenta, voy a quedarme en casa y hacer los deberes.* (Also acceptable: *me voy a quedar en casa y voy a hacer los deberes*.)",
+        markScheme: [
+          {
+            point: "Habit with *cuando* + present: *Normalmente, cuando hace fresco y está despejado, doy un paseo por el parque*",
+            keywords: ["cuando", "hace fresco", "despejado", "doy un paseo"],
+          },
+          {
+            point: "Forecast using *va a haber*: *Mañana va a haber tormenta*",
+            keywords: ["mañana", "manana", "va a haber", "tormenta"],
+          },
+          {
+            point: "Conditional plan using *si* (no accent) + present *hay*, then *voy a quedarme* (or *me voy a quedar*) and *hacer los deberes*",
+            keywords: ["si hay tormenta", "quedarme", "me voy a quedar", "deberes"],
+          },
+        ],
+        commonError: "Writing *va a hay tormenta* instead of the infinitive *va a haber tormenta*, using *dar* instead of *doy un paseo*, or putting the future after *si* (*si va a haber tormenta*).",
+        difficulty: "core",
+        guideRef: "weather-and-activities",
+        hints: [
+          "Sentence 1 is a habit: *cuando* + present weather (*hace fresco y está despejado*), + present *yo* form of *dar un paseo* (*doy*).",
+          "Sentence 2 is a forecast: what is the infinitive of *hay* after *va a*?",
+          "Sentence 3 is a plan: *si* (no accent) + present *hay tormenta*, then *voy a* + infinitives.",
+        ],
+        strategy: "Build it up",
+      },
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q07",
+        question:
+          "Read the forecast for Spain and answer all four questions in **English**.\n\n> **Pronóstico del viernes.** En el noroeste, en Galicia, hay mucha niebla por la mañana y llueve por la tarde; la temperatura máxima es de dieciséis grados. En el centro, en Madrid, hace fresco por la mañana (seis grados), pero hace sol por la tarde (veintiún grados). En el este, en Valencia, hace mucho viento y está nublado; máxima de veintidós grados. En el suroeste, en Huelva, está despejado y hace treinta y tres grados.\n\n1. What is the weather like in Galicia in the morning and in the afternoon?\n2. What are the lowest and highest temperatures in Madrid?\n3. Which region/city is windy and cloudy, and what is its maximum temperature?\n4. Where is it clear and 33 degrees?",
+        marks: 4,
+        modelAnswer:
+          "1. In Galicia it is **very foggy in the morning** and **raining in the afternoon**.\n2. In Madrid the lowest temperature is **6 degrees** (in the morning) and the highest is **21 degrees** (in the afternoon).\n3. **The east / Valencia** is very windy and cloudy, with a maximum temperature of **22 degrees**.\n4. It is clear and 33 degrees in **the south-west / Huelva**.",
+        markScheme: [
+          {
+            point: "Galicia: very foggy in the morning and raining in the afternoon",
+            keywords: ["fog", "foggy", "rain", "raining"],
+          },
+          {
+            point: "Madrid: 6 degrees (morning/lowest) and 21 degrees (afternoon/highest)",
+            keywords: ["6", "six", "21", "twenty-one"],
+          },
+          {
+            point: "The east / Valencia, with a maximum temperature of 22 degrees",
+            keywords: ["east", "valencia", "22", "twenty-two"],
+          },
+          {
+            point: "The south-west / Huelva",
+            keywords: ["south-west", "southwest", "huelva"],
+          },
+        ],
+        commonError: "Confusing *noroeste* (north-west) with *noreste* (north-east), mixing up *suroeste* (south-west) with *sureste* (south-east), or misreading *veintiún* (21) and *veintidós* (22).",
+        difficulty: "core",
+        guideRef: "weather-map",
+        hints: [
+          "Match each question to its sentence in the forecast: Galicia, Madrid, Valencia, Huelva.",
+          "Convert the written Spanish numbers carefully: *seis, dieciséis, veintiún, veintidós, treinta y tres*.",
+          "Remember that *oeste* (with the extra *o*) is **west**, so *suroeste* = south-west.",
+        ],
+        strategy: "Use context",
+      },
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q08",
+        question:
+          "Use this weather log from **yesterday** in Santander to write a 4-sentence past-tense weather report in **Spanish** (*Ayer en Santander…*). Include every time of day and every weather condition accurately in the **preterite** (and watch the word for 'and' before *hizo*!).\n\n| Time of day | Weather |\n|---|---|\n| morning (*por la mañana*) | cool and clear sky |\n| midday (*a mediodía*) | cloudy and windy |\n| afternoon (*por la tarde*) | heavy rain and thunder |\n| evening (*por la noche*) | fog and cold |",
+        marks: 4,
+        modelAnswer:
+          "*Ayer en Santander por la mañana hizo fresco y estuvo despejado. A mediodía estuvo nublado e hizo viento. Por la tarde llovió mucho y tronó. Por la noche hubo niebla e hizo frío.*\n\n(Yesterday in Santander in the morning it was cool and clear. At midday it was cloudy and windy. In the afternoon it rained a lot and thundered. In the evening there was fog and it was cold.)",
+        markScheme: [
+          {
+            point: "Morning: *por la mañana hizo fresco y estuvo despejado* (both irregular preterites without accents)",
+            keywords: ["hizo fresco", "estuvo despejado", "mañana", "manana"],
+          },
+          {
+            point: "Midday: *a mediodía estuvo nublado e hizo viento* (*estuvo* + *e hizo*)",
+            keywords: ["mediodía", "mediodia", "estuvo nublado", "e hizo viento", "hizo viento"],
+          },
+          {
+            point: "Afternoon: *por la tarde llovió mucho y tronó* (accent on *-ó*, no stem changes)",
+            keywords: ["llovió", "llovio", "mucho", "tronó", "trono"],
+          },
+          {
+            point: "Evening: *por la noche hubo niebla e hizo frío* (*hubo* + *e hizo frío*)",
+            keywords: ["hubo niebla", "e hizo frío", "e hizo frio", "hizo frío", "hizo frio"],
+          },
+        ],
+        commonError: "Writing *y hizo* instead of *e hizo*, putting accents on irregular *hizo / estuvo / hubo*, or keeping stem changes in *llovió* and *tronó* (*lluevió, truenó*).",
+        difficulty: "challenge",
+        guideRef: "past-weather",
+        hints: [
+          "Match each weather item to its preterite family: *hizo* (+ fresco, viento, frío), *estuvo* (+ despejado, nublado), *llovió / tronó*, *hubo* (+ niebla).",
+          "Check accents: *llovió* and *tronó* need an accent; *hizo, estuvo, hubo* take NONE.",
+          "Whenever 'and' comes right before *hizo*, change *y* to *e* (*e hizo*).",
+        ],
+        strategy: "Mind the accent",
+      },
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q09",
+        question:
+          "Your Spanish pen-pal in **Madrid** and your cousin in **Buenos Aires (Argentina)** are comparing their year. Write 4 sentences in **Spanish** comparing the seasons and weather in the two cities in **January** and in **July**. Include:\n\n- the season and weather in Madrid in January and in July\n- the season and weather in Buenos Aires in January and in July\n- at least two frequency words (*siempre, normalmente, a veces, casi nunca, nunca*)\n- lowercase spelling for all months and seasons",
+        marks: 4,
+        modelAnswer:
+          "*En Madrid, en enero es invierno y normalmente hace mucho frío, pero en julio es verano y siempre hace mucho calor. En cambio, en Buenos Aires las estaciones son al revés porque está al sur del ecuador. En enero es verano en Buenos Aires y normalmente hace calor y sol. En julio es invierno allí, hace fresco o frío, pero casi nunca nieva.*\n\n(In Madrid, in January it's winter and it's normally very cold, but in July it's summer and it's always very hot. By contrast, in Buenos Aires the seasons are the other way round because it's south of the equator. In January it's summer in Buenos Aires and it's normally hot and sunny. In July it's winter there, it's cool or cold, but it hardly ever snows.)",
+        markScheme: [
+          {
+            point: "Accurately describes Madrid in January (winter, cold) and July (summer, hot)",
+            keywords: ["madrid", "invierno", "verano", "frío", "frio", "calor"],
+          },
+          {
+            point: "Accurately flips the seasons for Buenos Aires / Argentina: summer & hot in January, winter & cool/cold in July",
+            keywords: ["buenos aires", "argentina", "enero", "julio"],
+          },
+          {
+            point: "Uses at least two frequency words accurately (*siempre, normalmente, a veces, casi nunca, nunca*)",
+            keywords: ["siempre", "normalmente", "a veces", "casi nunca", "nunca"],
+          },
+          {
+            point: "Keeps months and seasons lowercase (*enero, julio, invierno, verano*) and uses correct weather expressions (*hace frío / calor*, not *muy calor*)",
+            keywords: ["hace", "en enero", "en julio"],
+          },
+        ],
+        commonError: "Forgetting to reverse the seasons for Argentina (putting winter in January for Buenos Aires), capitalising *Enero / Julio*, or writing *hace muy calor* instead of *mucho calor*.",
+        difficulty: "challenge",
+        guideRef: "seasons-and-months",
+        hints: [
+          "Remember: Spain is north of the equator (January = *invierno*, July = *verano*); Argentina is south of the equator, so flip them!",
+          "Drop in frequency words like *normalmente, siempre, a veces* or *casi nunca* before the weather verb.",
+          "Check every month and season — all lowercase (*enero, julio, invierno, verano*) — and use *mucho* with *calor / frío*.",
+        ],
+        strategy: "Build it up",
+      },
+      {
+        kind: "written",
+        id: "el-tiempo-p4-q10",
+        question:
+          "Your class is planning a **three-day trip to Barcelona** (Friday, Saturday and Sunday). Look at the forecast and write a 5-sentence plan in **Spanish** for the group using *nosotros* (*vamos a…*):\n\n| Day | Forecast | Group plan |\n|---|---|---|\n| Friday (*el viernes*) | sunny, 24 °C | go to the beach |\n| Saturday (*el sábado*) | windy and cloudy | go for a walk or go to the shopping centre |\n| Sunday (*el domingo*) | possible rain / possible clear sky | if it rains: watch a film; if it's clear: play football in the park |\n\nUse *va a* + infinitive for each day's forecast, write 24 in words, and use *si* + present with *vamos a* + infinitive for Sunday's two plans.",
+        marks: 5,
+        modelAnswer:
+          "*El viernes va a hacer sol y va a hacer veinticuatro grados en Barcelona, así que vamos a ir a la playa. El sábado va a hacer viento y va a estar nublado. Por eso el sábado vamos a dar un paseo o vamos a ir al centro comercial. El domingo no sabemos si va a llover o si va a estar despejado. Si llueve, vamos a ver una película, pero si está despejado, vamos a jugar al fútbol en el parque.*\n\n(On Friday it's going to be sunny and 24 degrees in Barcelona, so we're going to go to the beach. On Saturday it's going to be windy and cloudy. Therefore on Saturday we're going to go for a walk or go to the shopping centre. On Sunday we don't know if it's going to rain or be clear. If it rains, we're going to watch a film, but if it's clear, we're going to play football in the park.)",
+        markScheme: [
+          {
+            point: "Friday forecast with *va a hacer sol* and *veinticuatro grados* + plan *vamos a ir a la playa*",
+            keywords: ["viernes", "va a hacer sol", "veinticuatro", "playa"],
+          },
+          {
+            point: "Saturday forecast with *va a hacer viento* and *va a estar nublado* (using infinitives *hacer* and *estar*)",
+            keywords: ["sábado", "sabado", "va a hacer viento", "estar nublado"],
+          },
+          {
+            point: "Saturday group plan using *vamos a*: *dar un paseo* and/or *ir al centro comercial*",
+            keywords: ["vamos a", "dar un paseo", "centro comercial"],
+          },
+          {
+            point: "Sunday rain plan with *si llueve* (present, no accent on *si*) + *vamos a ver una película*",
+            keywords: ["si llueve", "película", "pelicula", "vamos a ver"],
+          },
+          {
+            point: "Sunday clear-sky plan with *si está despejado* + *vamos a jugar al fútbol en el parque*",
+            keywords: ["despejado", "jugar al fútbol", "jugar al futbol", "parque"],
+          },
+        ],
+        commonError: "Conjugating verbs after *va a* (*va a está nublado*), putting the future after *si* (*si va a llover*), or dropping *al* in *jugar al fútbol*.",
+        difficulty: "challenge",
+        guideRef: "weather-and-activities",
+        hints: [
+          "For every forecast use singular *va a* + infinitive: *va a hacer sol, va a hacer viento, va a estar nublado, va a llover, va a estar despejado*.",
+          "For every group plan use *vamos a* + infinitive (*vamos a ir, vamos a dar un paseo, vamos a ver, vamos a jugar al fútbol*).",
+          "After *si* ('if', no accent), switch back to the **present tense**: *Si llueve,…* and *Si está despejado,…*.",
+        ],
+        strategy: "Build it up",
+      },
+    ],
+  },
 ];
