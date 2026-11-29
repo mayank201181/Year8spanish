@@ -512,7 +512,7 @@ export const mcqPapers: Paper[] = [
         options: ["leió", "leyó", "leó", "lió"],
         answerIndex: 1,
         explanation:
-          "*Leer* has a stem ending in a vowel (*le-*). Spanish won't put an unstressed *i* between two vowels, so it becomes *y*: **leyó**. *Leió* is the version without that change; *leó* drops the *i* altogether; *lió* is a different verb (*liar*).",
+          "*Leer* has a stem ending in a vowel (*le-*). Spanish won't put an unstressed *i* between two vowels, so it becomes *y*: **leyó**. *Leió* is the version without that change; *leó* drops the *i* altogether; *lió* is not a form of *leer* (the similar-looking *lio*, from *liar*, is a different verb).",
         difficulty: "core",
         guideRef: "spelling-changes",
         hints: [

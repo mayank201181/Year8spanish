@@ -260,13 +260,13 @@ export const mcqPapers: Paper[] = [
         question: "Your friend asks *¿Te gusta dibujar?* Which reply uses *encantar* **correctly**?",
         options: [
           "Sí, me encanta dibujar.",
-          "Sí, me encanta mucho dibujar.",
+          "Sí, me encanto dibujar.",
           "Sí, me muy encanta dibujar.",
           "Sí, me encantan dibujar.",
         ],
         answerIndex: 0,
         explanation:
-          "*Me encanta* already means 'I love' (literally 'it delights me'), so you never add *muy* or *mucho* — writing *me encanta mucho* or *me muy encanta* is a classic exam slip. Because *dibujar* is an infinitive, the verb stays singular: **Sí, me encanta dibujar.**",
+          "*Me encanta* already means 'I love' (literally 'it delights me'), and *muy* can never go between the pronoun and the verb (*me muy encanta*). *Me encanto* wrongly uses the *yo* ending: the verb agrees with *dibujar*, not with 'I'. Because *dibujar* is an infinitive, the verb stays singular: **Sí, me encanta dibujar.**",
         difficulty: "core",
         guideRef: "gustar-and-preferences",
         hints: [
@@ -947,12 +947,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "Una vez a la semana cocino en la casa con mi madre.",
           "Dos veces a la semana cocino en casa con mi madre.",
-          "Dos veces a la semana cocino en la casa con mi madre.",
+          "Dos vez a la semana cocino en casa con mi madre.",
           "Todos los días cocino en casa con mi madre.",
         ],
         answerIndex: 1,
         explanation:
-          "'Twice a week' = **dos veces a la semana** (not *una vez*, which is 'once', and not *todos los días*, which is 'every day'), and 'at home' takes **no article**: **en casa**, never *en la casa*.",
+          "'Twice a week' = **dos veces a la semana** (not *una vez*, which is 'once', and not *todos los días*, which is 'every day'); *dos vez* forgets the plural *veces*; and 'at home' is normally **en casa**.",
         difficulty: "core",
         guideRef: "describing-activities",
         hints: [

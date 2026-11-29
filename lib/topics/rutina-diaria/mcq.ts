@@ -1022,7 +1022,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "*Coger* ('to catch' in Spain) changes *g* to **j** before *o* to keep the hard *h* sound: **cojo el autobús**. Writing *cogo* keeps the infinitive spelling by mistake, while *llego* ('I arrive') and *voy* ('I go') do not mean 'catch'.",
+          "*Coger* ('to catch' in Spain) changes *g* to **j** before *o* to keep the throaty 'h' sound of *coger* (*g* before *o* would sound like the hard 'g' in *gol*): **cojo el autobús**. Writing *cogo* keeps the infinitive spelling by mistake, while *llego* ('I arrive') and *voy* ('I go') do not mean 'catch'.",
         difficulty: "core",
         guideRef: "morning-routine",
         hints: [

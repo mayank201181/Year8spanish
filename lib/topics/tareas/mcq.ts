@@ -657,12 +657,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "treinta y uno",
           "treinta y un",
-          "treintaiún",
+          "treinta y una",
           "treinta un",
         ],
         answerIndex: 1,
         explanation:
-          "Numbers from 31 to 99 are written as **three words** with *y*, and before a masculine noun *uno* shortens to **un**: **treinta y un euros**. Common errors are forgetting to drop the *-o* (*treinta y uno euros*), merging the thirties into one word like the twenties (*treintaiún*), or leaving out *y*.",
+          "Numbers from 31 to 99 are written as **three words** with *y*, and before a masculine noun *uno* shortens to **un**: **treinta y un euros**. Common errors are forgetting to drop the *-o* (*treinta y uno euros*), using the feminine *una* with masculine *euros* (*treinta y una*), or leaving out *y*.",
         difficulty: "core",
         guideRef: "frequency-and-pocket-money",
         hints: [
@@ -1037,12 +1037,12 @@ export const mcqPapers: Paper[] = [
         options: [
           "¡No tienes que planchar sin ayuda!",
           "¡No debes planchar sin ayuda!",
-          "¡No hay que planchar sin ayuda!",
+          "¡Debes planchar sin ayuda!",
           "¡Debes no planchar sin ayuda!",
         ],
         answerIndex: 1,
         explanation:
-          "To say something is **not allowed** ('mustn't'), Spanish uses **no debes** + infinitive: **¡No debes planchar sin ayuda!** A huge student trap is using *no tienes que* (or *no hay que*), which means 'you don't have to' (no need), not 'you mustn't'. And *no* always goes BEFORE the conjugated verb, never *debes no*.",
+          "To say something is **not allowed** ('mustn't'), Spanish uses **no debes** + infinitive: **¡No debes planchar sin ayuda!** A huge student trap is using *no tienes que*, which means 'you don't have to' (no need), not 'you mustn't'; *debes planchar sin ayuda* says the opposite ('you must iron without help'). And *no* always goes BEFORE the conjugated verb, never *debes no*.",
         difficulty: "challenge",
         guideRef: "obligation",
         hints: [
@@ -1433,14 +1433,14 @@ export const mcqPapers: Paper[] = [
         id: "tareas-m4-q19",
         question: "Only one of these opinion sentences follows every Spanish grammar rule (infinitive, adjective agreement, and double negative). Which one?",
         options: [
-          "Detesto sacar la basura porque es asquerosa y nadie no ayuda.",
+          "Detesto sacar la basura porque es asqueroso y nadie no ayuda.",
           "Detesto sacar la basura porque es asqueroso y no ayuda nadie.",
           "Detesto saco la basura porque es asqueroso y nadie ayuda.",
           "Detesto sacar la basura porque es asqueroso y ayuda nadie.",
         ],
         answerIndex: 1,
         explanation:
-          "Every piece fits in **Detesto sacar la basura porque es asqueroso y no ayuda nadie**: infinitive *sacar* after *detesto*, masculine singular *asqueroso* for a chore, and the valid double negative *no ayuda nadie* (*no* before the verb when *nadie* follows). The traps are feminine *asquerosa* + *nadie no*, conjugated *saco* after *detesto*, and missing *no* in *ayuda nadie*.",
+          "Every piece fits in **Detesto sacar la basura porque es asqueroso y no ayuda nadie**: infinitive *sacar* after *detesto*, masculine singular *asqueroso* for a chore, and the valid double negative *no ayuda nadie* (*no* before the verb when *nadie* follows). The traps are *nadie no* (two negatives before the verb), conjugated *saco* after *detesto*, and missing *no* in *ayuda nadie*.",
         difficulty: "challenge",
         guideRef: "opinions-on-chores",
         hints: [
@@ -2009,14 +2009,14 @@ export const mcqPapers: Paper[] = [
         id: "tareas-m6-q08",
         question: "A new video game costs €99. How should you write that price in words in Spanish?",
         options: [
-          "noventainueve euros",
+          "noventa nueve euros",
           "noventa y nueve euros",
           "ochenta y nueve euros",
           "nueve y nueve euros",
         ],
         answerIndex: 1,
         explanation:
-          "90 is **noventa**, and numbers from 31 to 99 are written as **three words** with *y*: **noventa y nueve euros**. Merging them into one word (*noventainueve*) copies the 21–29 rule by mistake, *ochenta y nueve* is 89, and *nueve y nueve* says 'nine and nine'.",
+          "90 is **noventa**, and numbers from 31 to 99 are written as **three words** with *y*: **noventa y nueve euros**. Leaving out *y* (*noventa nueve*) is wrong, *ochenta y nueve* is 89, and *nueve y nueve* says 'nine and nine'.",
         difficulty: "core",
         guideRef: "frequency-and-pocket-money",
         hints: [

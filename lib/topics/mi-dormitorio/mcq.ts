@@ -1632,11 +1632,11 @@ export const mcqPapers: Paper[] = [
           "dos relojs viejos",
           "dos relojes viejos",
           "dos relojes viejas",
-          "dos viejos relojes",
+          "dos reloj viejos",
         ],
         answerIndex: 1,
         explanation:
-          "*El reloj* is masculine and ends in a consonant (*-j*), so its plural adds **-es** (*relojes*), and *viejo* follows the noun in masculine plural: **dos relojes viejos**. Watch out for forgetting *-es* (*relojs*), using English word order (*viejos relojes*), or using feminine *viejas*.",
+          "*El reloj* is masculine and ends in a consonant (*-j*), so its plural adds **-es** (*relojes*), and *viejo* follows the noun in masculine plural: **dos relojes viejos**. Watch out for forgetting *-es* (*relojs*), leaving the noun singular (*dos reloj*), or using feminine *viejas*.",
         difficulty: "challenge",
         guideRef: "furniture",
         hints: [

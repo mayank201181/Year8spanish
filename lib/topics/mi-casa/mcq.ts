@@ -271,7 +271,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "mi-casa-m1-q20",
         question:
-          "Read Elena's message about her dream home.\n\n> Ahora vivo en un apartamento pequeño en el centro de Bilbao, pero en el futuro me gustaría vivir en una casa enorme en la costa. Mi casa ideal tendría una piscina en la azotea, una pista de tenis y vistas al mar, ya que me encanta nadar. También tendría un ascensor porque tiene cuatro plantas.\n\nWhy does Elena want a pool and sea views, and what extra feature would help with the four floors?",
+          "Read Elena's message about her dream home.\n\n> Ahora vivo en un apartamento pequeño en el centro de Bilbao, pero en el futuro me gustaría vivir en una casa enorme en la costa. Mi casa ideal tendría una piscina en la azotea, una pista de tenis y vistas al mar, ya que me encanta nadar. También tendría un ascensor porque tendría cuatro plantas.\n\nWhy does Elena want a pool and sea views, and what extra feature would help with the four floors?",
         options: [
           "She loves the countryside, and it would have a cinema.",
           "She loves reading, and it would have a big library.",
@@ -1339,7 +1339,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "mi-casa-m5-q10",
-        question: "Read: *Mi casa ideal tendría un ascensor porque tiene cuatro plantas.* What feature does the speaker want?",
+        question: "Read: *Mi casa ideal tendría un ascensor porque tendría cuatro plantas.* What feature does the speaker want?",
         options: ["a balcony", "a flat roof", "a lift", "a garage"],
         answerIndex: 2,
         explanation:

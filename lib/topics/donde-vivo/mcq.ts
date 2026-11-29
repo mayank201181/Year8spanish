@@ -1146,14 +1146,14 @@ export const mcqPapers: Paper[] = [
         id: "donde-vivo-m4-q06",
         question: "A student wants to say 'I love my neighbourhood.' Which sentence is **natural, correct** Spanish?",
         options: [
-          "Me encanta mucho mi barrio.",
+          "Me encanto mi barrio.",
           "Me encanta mi barrio.",
           "Me gustan mucho mi barrio.",
           "Me chiflan mucho mi barrio.",
         ],
         answerIndex: 1,
         explanation:
-          "*Encantar* is already strong ('to love'), so you never add *mucho* after it — say **Me encanta mi barrio.** (Or *Me gusta mucho mi barrio.*) *Me encanta mucho* is one of the most common exam mistakes; *me gustan* and *me chiflan* are plural verbs used wrongly with singular *mi barrio*.",
+          "*Encantar* is already strong ('to love'), so the natural sentence is **Me encanta mi barrio.** (Or *Me gusta mucho mi barrio.*) *Me encanto* uses the 'I' ending, but with *encantar* the verb agrees with the thing you love (*mi barrio*), so it must be *encanta*; *me gustan* and *me chiflan* are plural verbs used wrongly with singular *mi barrio*.",
         difficulty: "core",
         guideRef: "opinion-phrases",
         hints: [
@@ -1278,7 +1278,7 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "donde-vivo-m4-q13",
         question:
-          "Read the text.\n\n> Vivo en Tampines con mi familia. A mí me chifla el polideportivo y los centros comerciales. A mi hermana menor le gustan los parques, ya que monta en bici allí. En cambio, mis padres dicen que nuestro barrio está demasiado lejos del centro de Singapur.\n\nWho complains about the distance to the city centre?",
+          "Read the text.\n\n> Vivo en Tampines con mi familia. A mí me chiflan el polideportivo y los centros comerciales. A mi hermana menor le gustan los parques, ya que monta en bici allí. En cambio, mis padres dicen que nuestro barrio está demasiado lejos del centro de Singapur.\n\nWho complains about the distance to the city centre?",
         options: ["The writer", "The parents", "The younger sister", "The whole family"],
         answerIndex: 1,
         explanation:
@@ -1896,7 +1896,7 @@ export const mcqPapers: Paper[] = [
         options: ["when I'm older", "when I was younger", "when I'm at home", "next summer"],
         answerIndex: 0,
         explanation:
-          "**Cuando sea mayor** is a fixed future-tense chunk meaning **when I'm older** (learn it as a whole block without changing *sea*). It always points forward in time, never to the past.",
+          "**Cuando sea mayor** is a fixed chunk that refers to the future, meaning **when I'm older** (learn it as a whole block without changing *sea*). It always points forward in time, never to the past.",
         difficulty: "warmup",
         guideRef: "future-home",
         hints: ["*Mayor* means 'older' (as in *mi hermana mayor*)."],
