@@ -266,7 +266,7 @@ export const mcqPapers: Paper[] = [
         options: ["por la mañana", "en la mañana", "de la mañana", "a la mañana"],
         answerIndex: 2,
         explanation:
-          "After a specific clock time (*a las seis y media*), Spanish uses **de**: **de la mañana**. *Por la mañana* is only used when there is no clock time (*Me ducho por la mañana*), which is the most common mistake here. *En la mañana* and *a la mañana* are literal translations from English.",
+          "After a specific clock time (*a las seis y media*), Spanish uses **de**: **de la mañana**. *Por la mañana* is only used when there is no clock time (*Me ducho por la mañana*), which is the most common mistake here. *En la mañana* and *a la mañana* are regional alternatives to *por la mañana* (parts of Latin America), but they are not used straight after a clock time either.",
         difficulty: "warmup",
         guideRef: "telling-the-time",
         hints: ["There is a clock time (*a las seis y media*) right before the gap — does Spanish use *por* or *de* after a clock time?"],
@@ -1047,7 +1047,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "core",
         guideRef: "someone-elses-routine",
         hints: [
-          "Spanish never uses *en* before days of the week — how do you say 'every Sunday'?",
+          "Spanish doesn't use *en* for 'on Sundays' — how do you say 'every Sunday'?",
           "Is *mi familia* singular or plural in Spanish grammar?",
         ],
         strategy: "Agreement check",
@@ -2116,11 +2116,11 @@ export const mcqPapers: Paper[] = [
         options: ["a la / al", "al / al", "a la / a el", "a el / a la"],
         answerIndex: 0,
         explanation:
-          "*La estación* is feminine (words ending in *-ión* are feminine), so 'to the station' is **a la** (*a la estación* — no contraction). *El colegio* is masculine, so *a + el* contracts to **al** (*al colegio*). Writing *al estación* or *a el colegio* breaks gender or contraction rules.",
+          "*La estación* is feminine (words ending in *-ción* are feminine), so 'to the station' is **a la** (*a la estación* — no contraction). *El colegio* is masculine, so *a + el* contracts to **al** (*al colegio*). Writing *al estación* or *a el colegio* breaks gender or contraction rules.",
         difficulty: "core",
         guideRef: "morning-routine",
         hints: [
-          "Check the gender of *estación* (words in *-ión* are feminine) and *colegio* (masculine).",
+          "Check the gender of *estación* (words in *-ción* are feminine) and *colegio* (masculine).",
           "Only *a + el* contracts to *al*; *a + la* stays two words.",
         ],
         strategy: "Gender detective (el/la)",

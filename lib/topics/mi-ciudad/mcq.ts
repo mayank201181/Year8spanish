@@ -1176,12 +1176,12 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "Location in Spanish ALWAYS uses **estar** (**está**), never *ser* (*es*) — even though a city never moves! Writing *Córdoba es en el sur* or *Mi pueblo es en la costa* is the classic *ser/estar* trap caused by translating English 'is' too quickly.",
+          "The location of a place or thing uses **estar** (**está**), not *ser* (*es*) — even though a city never moves! Writing *Córdoba es en el sur* or *Mi pueblo es en la costa* is the classic *ser/estar* trap caused by translating English 'is' too quickly.",
         difficulty: "core",
         guideRef: "town-adjectives",
         hints: [
           "Remember where *estar* comes from: Latin *stare*, 'to stand'.",
-          "Which verb — *es* or *está* — is ALWAYS used for location?",
+          "Which verb — *es* or *está* — is used for the location of a place?",
         ],
         strategy: "Look for the pattern",
       },
@@ -1441,7 +1441,7 @@ export const mcqPapers: Paper[] = [
         question: "Only ONE of these extended sentences contains ZERO grammar mistakes. Which one is completely accurate?",
         options: [
           "Cuando hace buen tiempo voy a el parque con mis amigos porque es muy tranquilo.",
-          "Los domingos voy al centro con mi familia, aunque es demasiado ruidosa.",
+          "Los domingos voy al centro con mi hermano, aunque es demasiado ruidosa.",
           "Normalmente voy a la playa porque hay muy viento y me encanta.",
           "Los sábados voy al mercado con mi madre y me encanta porque es bastante animado; sin embargo, hay demasiada gente.",
         ],
@@ -1715,7 +1715,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "mi-ciudad-m5-q12",
-        question: "Choose the correct word to mean 'so many' in this sentence.\n\n    En agosto no voy al casco antiguo porque hay ___ turistas.",
+        question: "Choose the correct word to mean 'so many' (tourists in general, a mixed crowd) in this sentence.\n\n    En agosto no voy al casco antiguo porque hay ___ turistas.",
         options: ["tan", "tanto", "tantos", "tantas"],
         answerIndex: 2,
         explanation:
@@ -1753,7 +1753,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "mi-ciudad-m5-q14",
-        question: "Which sentence accurately says 'Next Saturday there is going to be a market in the square'?",
+        question: "Which sentence uses the near future (*ir a* + infinitive) to say 'Next Saturday there is going to be a market in the square'?",
         options: [
           "El sábado que viene hubo un mercado en la plaza.",
           "El sábado que viene hay un mercado en la plaza.",
@@ -2183,11 +2183,11 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "Every part shifts to plural: *es → **son*** (permanent description uses *ser*, not *están*), vowel-ending adjectives add *-s* (**históricos, bonitos**), consonant-ending *industrial* adds *-es* (**industriales**), and **e** stays **e** before *i-*. Switching *e* back to *y* (*y industriales*) or switching *ser* to *estar* (*están*) are sneaky traps.",
+          "Every part shifts to plural: *es → **son*** (describing what a place is like uses *ser*, not *están*), vowel-ending adjectives add *-s* (**históricos, bonitos**), consonant-ending *industrial* adds *-es* (**industriales**), and **e** stays **e** before *i-*. Switching *e* back to *y* (*y industriales*) or switching *ser* to *estar* (*están*) are sneaky traps.",
         difficulty: "challenge",
         guideRef: "town-adjectives",
         hints: [
-          "Make *ser* plural (*es → son*) — permanent characteristics never switch to *estar*.",
+          "Make *ser* plural (*es → son*) — describing what a place is like still uses *ser*, not *estar*.",
           "Pluralise ALL three adjectives: *-s* after vowels, *-es* after a consonant (*industrial → ?*).",
           "Keep *e* before *industriales* because it still begins with an *i-* sound!",
         ],

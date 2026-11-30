@@ -667,7 +667,7 @@ export const mcqPapers: Paper[] = [
         difficulty: "challenge",
         guideRef: "comparing-places",
         hints: [
-          "'Worse' is irregular (*peor*), never *más malo*.",
+          "'Worse' is irregular (*peor*); *más malo* is only for wicked people or bad-tasting food.",
           "Does *peor* change for plural nouns (*las calles*)?",
           "Remember: *mejor* and *peor* have NO feminine form — only plural *-es*.",
         ],
@@ -1784,7 +1784,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "To say 'better than', Spanish uses the irregular **mejor que** — never *más bueno que*! So *El centro es más bueno que las afueras…* should be *El centro es mejor que las afueras…*. The other three correctly use plural *mejores*, infinitive subject *vivir → caro* with *tan … como*, and noun comparison *menos contaminación que*.",
+          "To say 'better than', Spanish uses the irregular **mejor que**, not *más bueno que* (which is kept for 'kinder' or 'tastier'). So *El centro es más bueno que las afueras…* should be *El centro es mejor que las afueras…*. The other three correctly use plural *mejores*, infinitive subject *vivir → caro* with *tan … como*, and noun comparison *menos contaminación que*.",
         difficulty: "challenge",
         guideRef: "comparing-places",
         hints: [

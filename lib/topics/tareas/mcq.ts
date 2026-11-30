@@ -199,7 +199,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "*No tener que* = **not have to**: there's no obligation, so it's your choice. It does NOT mean 'mustn't' — for a ban Spanish uses *no debes* (*No debes lavar los platos* = you mustn't wash the dishes). *Didn't* would need the preterite, and 'aren't going to' would be *no vas a*.",
+          "*No tener que* = **not have to**: there's no obligation, so it's your choice. Here it does not mean 'mustn't' — for a clear ban Spanish uses *no debes* (*No debes lavar los platos* = you mustn't wash the dishes). *Didn't* would need the preterite, and 'aren't going to' would be *no vas a*.",
         difficulty: "challenge",
         guideRef: "obligation",
         hints: [
@@ -1035,19 +1035,19 @@ export const mcqPapers: Paper[] = [
         id: "tareas-m3-q19",
         question: "A parent warns a young child: 'You mustn't iron without help!' Which Spanish sentence gives the right warning?",
         options: [
-          "¡No tienes que planchar sin ayuda!",
+          "¡No debes que planchar sin ayuda!",
           "¡No debes planchar sin ayuda!",
           "¡Debes planchar sin ayuda!",
           "¡Debes no planchar sin ayuda!",
         ],
         answerIndex: 1,
         explanation:
-          "To say something is **not allowed** ('mustn't'), Spanish uses **no debes** + infinitive: **¡No debes planchar sin ayuda!** A huge student trap is using *no tienes que*, which means 'you don't have to' (no need), not 'you mustn't'; *debes planchar sin ayuda* says the opposite ('you must iron without help'). And *no* always goes BEFORE the conjugated verb, never *debes no*.",
+          "To say something is **not allowed** ('mustn't'), Spanish uses **no debes** + infinitive: **¡No debes planchar sin ayuda!** A common trap is adding *que* after *deber* (*no debes que planchar*) — only *tener* takes *que*; *debes planchar sin ayuda* says the opposite ('you must iron without help'). And *no* always goes BEFORE the conjugated verb, never *debes no*.",
         difficulty: "challenge",
         guideRef: "obligation",
         hints: [
           "English 'don't have to' and 'mustn't' mean very different things — which Spanish verb expresses a rule/ban?",
-          "*No tienes que* means there's no need; which negative verb means 'mustn't'?",
+          "*No tienes que* usually means there's no need; which negative verb clearly means 'mustn't'?",
           "Check where *no* goes relative to the conjugated verb.",
         ],
         strategy: "Translate back to check",

@@ -1188,7 +1188,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "describing-activities",
         hints: [
           "Check two things: Pablo's gender (*solo* vs *sola*) and where 'alone' goes in the sentence.",
-          "Before a verb, *solo* means 'only'; after the activity, it means 'alone'.",
+          "Before the verb, *solo* is read as 'only'; after the verb it can mean 'alone' and then agrees with the speaker (*solo/sola*).",
         ],
         strategy: "Agreement check",
       },
@@ -1927,7 +1927,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "On their own, music genres take masculine *el* (*el pop, el rap, **el rock***), which is singular → *Me encanta* and *es emocionante*. The traps: *rap* on its own is *el rap* (masculine, not *la rap*); *música* is feminine (*la música clásica*, not *el música*); and *el pop* is singular (*me gusta … es guay*, not *me gustan … son*).",
+          "On their own, these music genres take masculine *el* (*el pop, el rap, **el rock***), which is singular → *Me encanta* and *es emocionante*. The traps: *rap* on its own is *el rap* (masculine, not *la rap*); *música* is feminine (*la música clásica*, not *el música*); and *el pop* is singular (*me gusta … es guay*, not *me gustan … son*).",
         difficulty: "core",
         guideRef: "tv-and-music",
         hints: [

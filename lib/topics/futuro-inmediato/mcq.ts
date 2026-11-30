@@ -1747,14 +1747,14 @@ export const mcqPapers: Paper[] = [
         id: "futuro-inmediato-m5-q12",
         question: "Which question correctly invites a friend to the park using *¿Por qué no…?*?",
         options: [
-          "¿Por qué no ir al parque?",
+          "¿Por qué no imos al parque?",
           "¿Por qué no vas a el parque?",
           "¿Por qué no vamos al parque?",
           "¿Por qué no voy al parque?",
         ],
         answerIndex: 2,
         explanation:
-          "'Why don't we go to the park?' uses *nosotros* (**vamos**) + *al parque*: **¿Por qué no vamos al parque?** Using *voy* asks 'Why don't I go?', *a el parque* forgets to contract *a + el = al*, and *ir* leaves the verb unconjugated.",
+          "'Why don't we go to the park?' uses *nosotros* (**vamos**) + *al parque*: **¿Por qué no vamos al parque?** Using *voy* asks 'Why don't I go?', *a el parque* forgets to contract *a + el = al*, and *imos* is not a real form of *ir* (the *nosotros* form is *vamos*).",
         difficulty: "core",
         guideRef: "plans-and-predictions",
         hints: [

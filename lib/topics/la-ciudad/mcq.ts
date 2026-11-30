@@ -1554,11 +1554,11 @@ export const mcqPapers: Paper[] = [
           "Hay un parque grande dónde se puede montar en bici.",
           "Hay un parque grande donde se puede montar en bici.",
           "Hay un parque grande donde se puede monta en bici.",
-          "Hay un parque grande donde puede montar en bici.",
+          "Hay un parque grande donde se puede montar a bici.",
         ],
         answerIndex: 1,
         explanation:
-          "When *donde* joins two halves of a statement (not a question), it carries **no** accent, and *se puede* takes the infinitive *montar*: **Hay un parque grande donde se puede montar en bici.** Putting an accent on *dónde* in a statement is a subtle exam trap; *monta* wrongly conjugates the second verb, and dropping *se* loses the impersonal 'you can'.",
+          "When *donde* joins two halves of a statement (not a question), it carries **no** accent, and *se puede* takes the infinitive *montar*: **Hay un parque grande donde se puede montar en bici.** Putting an accent on *dónde* in a statement is a subtle exam trap; *monta* wrongly conjugates the second verb, and *montar a bici* uses the wrong preposition (it is *en bici*).",
         difficulty: "core",
         guideRef: "what-you-can-do",
         hints: ["Does *donde* take a written accent in a statement, or only in a question?", "Check the full chunk *se puede* + infinitive."],
@@ -1934,7 +1934,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 0,
         explanation:
-          "*Ningún / ninguna* is always **singular**, and masculine *ninguno* drops its *-o* and gains an accent before a masculine singular noun: **No hay ningún museo en mi pueblo.** Writing *ningunos museos* wrongly makes it plural, *ninguno museo* forgets to shorten before *museo*, and *ninguna* is feminine.",
+          "*Ningún / ninguna* is normally **singular**, and masculine *ninguno* drops its *-o* and gains an accent before a masculine singular noun: **No hay ningún museo en mi pueblo.** Writing *ningunos museos* wrongly makes it plural, *ninguno museo* forgets to shorten before *museo*, and *ninguna* is feminine.",
         difficulty: "challenge",
         guideRef: "hay-un-una",
         hints: ["Is *ningún / ninguna* used with singular or plural nouns?", "Check the gender of *el museo* and what happens to *ninguno* right before a masculine noun."],

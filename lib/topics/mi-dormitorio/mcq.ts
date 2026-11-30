@@ -311,14 +311,14 @@ export const mcqPapers: Paper[] = [
         id: "mi-dormitorio-m1-q20",
         question: "Choose the best Spanish translation:\n\n    My bedroom is tidier than my brother's bedroom.",
         options: [
-          "Mi dormitorio es más ordenado que el dormitorio de mi hermano.",
+          "Mi dormitorio está más ordenado como el dormitorio de mi hermano.",
           "Mi dormitorio está más ordenado que el dormitorio de mi hermano.",
           "Mi dormitorio está más ordenado que mi hermano's dormitorio.",
           "Mi dormitorio está más ordenada que el dormitorio de mi hermano.",
         ],
         answerIndex: 1,
         explanation:
-          "A room's tidiness (*ordenado*) is a changeable state, so Spanish uses **estar**: *está más ordenado que*, and 'my brother's bedroom' is *el dormitorio de mi hermano* (no *'s* in Spanish). A frequent trap is using *es* instead of *está* with *ordenado*, copying English *'s*, or making *ordenada* feminine when *dormitorio* is masculine.",
+          "A room's tidiness (*ordenado*) is a changeable state, so Spanish uses **estar**: *está más ordenado que*, and 'my brother's bedroom' is *el dormitorio de mi hermano* (no *'s* in Spanish). A frequent trap is writing *como* instead of *que* after *más*, copying English *'s*, or making *ordenada* feminine when *dormitorio* is masculine.",
         difficulty: "challenge",
         guideRef: "describing-my-room",
         hints: [
@@ -697,7 +697,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "mi-dormitorio-m3-q04",
-        question: "Complete the question:\n\n    ¿Qué ___ en tu dormitorio?",
+        question: "Complete the question 'What is there in your bedroom?':\n\n    ¿Qué ___ en tu dormitorio?",
         options: ["está", "hay", "es", "están"],
         answerIndex: 1,
         explanation:
@@ -1772,7 +1772,7 @@ export const mcqPapers: Paper[] = [
         options: ["*ser*", "*tener*", "*estar*", "*compartir*"],
         answerIndex: 2,
         explanation:
-          "Location **always** uses **estar** (*La cama está al lado de la puerta*), never *ser* (*es* is the most common learner mistake in Spanish room descriptions). *Tener* means 'to have' and *compartir* means 'to share'.",
+          "The location of objects uses **estar** (*La cama está al lado de la puerta*), not *ser* (*es* is the most common learner mistake in Spanish room descriptions). *Tener* means 'to have' and *compartir* means 'to share'.",
         difficulty: "warmup",
         guideRef: "hay-vs-esta",
         hints: ["Remember the rhyme: 'How you feel and where you are — that is when you use…'"],
@@ -1850,17 +1850,17 @@ export const mcqPapers: Paper[] = [
           "You sit on the sofa watching a film on the television across the room. Which sentence describes the television's position most accurately?",
         options: [
           "La televisión está enfrente del sofá.",
-          "La televisión está delante del sofá.",
+          "La televisión es enfrente del sofá.",
           "La televisión está detrás del sofá.",
           "La televisión está enfrente de la sofá.",
         ],
         answerIndex: 0,
         explanation:
-          "*Enfrente de* means 'opposite / facing' across a gap, and *el sofá* is masculine so *de + el = del*: **La televisión está enfrente del sofá.** *Delante del sofá* means right up in front of it (like a coffee table), and *de la sofá* gets the gender of *el sofá* wrong.",
+          "*Enfrente de* means 'opposite / facing' across a gap, and *el sofá* is masculine so *de + el = del*: **La televisión está enfrente del sofá.** *Es enfrente del sofá* wrongly uses *ser* for location, and *de la sofá* gets the gender of *el sofá* wrong.",
         difficulty: "core",
         guideRef: "prepositions-of-place",
         hints: [
-          "There is space across the room between the sofa and the TV — *delante de* or *enfrente de*?",
+          "Which phrase means 'opposite / facing' — *enfrente de* or *detrás de*? And which verb gives location?",
           "Check the gender of *sofá* so you get *del* vs *de la* right.",
         ],
         strategy: "Gender detective (el/la)",

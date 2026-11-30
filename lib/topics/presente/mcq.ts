@@ -469,7 +469,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "presente-m2-q09",
-        question: "Complete with the correct form of *volver*:\n\n    Nosotros ___ a casa a las cinco.",
+        question: "Complete with the correct present-tense form of *volver*:\n\n    Nosotros ___ a casa a las cinco.",
         options: ["vuelvemos", "volvemos", "vuelven", "volvimos"],
         answerIndex: 1,
         explanation:
@@ -913,7 +913,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "presente-m3-q16",
-        question: "Which pair of *nosotros* forms is completely correct for *vender* (to sell) and *compartir* (to share)?",
+        question: "Which pair of present-tense *nosotros* forms is completely correct for *vender* (to sell) and *compartir* (to share)?",
         options: [
           "vendimos / compartimos",
           "vendemos / compartimos",
@@ -1115,7 +1115,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "presente-m4-q07",
-        question: "Complete the question with the correct form of *acostarse* (to go to bed):\n\n    ¿A qué hora ___ entre semana?",
+        question: "Complete the question with the correct form of *acostarse* (to go to bed):\n\n    ¿A qué hora ___ tú entre semana?",
         options: ["te acostas", "te acuestas", "se acuesta", "acuestas"],
         answerIndex: 1,
         explanation:

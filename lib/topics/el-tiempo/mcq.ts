@@ -1193,7 +1193,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 1,
         explanation:
-          "A conditional plan uses **si** + present weather (*Si hace viento*), followed by *voy a* + infinitive (**voy a leer un libro en casa**). Putting the future after *si* (*si va a hacer viento*) is a common error; *leo* turns the plan into a present habit; and *cuando* means 'when/whenever', not 'if'.",
+          "A conditional plan uses **si** + present weather (*Si hace viento*), followed by *voy a* + infinitive (**voy a leer un libro en casa**). *Si va a hacer viento* is grammatical but means 'if it is going to be windy', not 'if it's windy'; *leo* turns the plan into a present habit; and *cuando* means 'when/whenever', not 'if'.",
         difficulty: "core",
         guideRef: "weather-and-activities",
         hints: [
@@ -1928,7 +1928,7 @@ export const mcqPapers: Paper[] = [
         ],
         answerIndex: 2,
         explanation:
-          "With a reflexive verb (*quedarse*) in the immediate future, the pronoun *me* can either attach to the end of the infinitive (**voy a quedarme en casa**) or sit right before *voy* (**me voy a quedar en casa**). Putting *me* between *a* and the infinitive (*voy a me quedar*), dropping *a* (*voy quedarme*), or putting future after *si* (*si va a llover*) are all incorrect.",
+          "With a reflexive verb (*quedarse*) in the immediate future, the pronoun *me* can either attach to the end of the infinitive (**voy a quedarme en casa**) or sit right before *voy* (**me voy a quedar en casa**). Putting *me* between *a* and the infinitive (*voy a me quedar*), dropping *a* (*voy quedarme*), or using the wrong person (*va a quedarme*) are all incorrect; *si va a llover* is grammatical, but it means 'if it is going to rain', not 'if it rains'.",
         difficulty: "core",
         guideRef: "weather-and-activities",
         hints: [

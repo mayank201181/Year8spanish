@@ -524,7 +524,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "preterito-m2-q10",
-        question: "Complete: *El domingo mis padres ___ en casa todo el día.* (estar)",
+        question: "Complete: *El domingo pasado mis padres ___ en casa todo el día.* (estar)",
         options: ["estaron", "estuvo", "están", "estuvieron"],
         answerIndex: 3,
         explanation:
@@ -1033,7 +1033,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "preterito-m3-q17",
-        question: "Complete: *Después de cenar, mis padres y yo ___ un paseo por el parque.* (dar)",
+        question: "Complete: *Anoche, después de cenar, mis padres y yo ___ un paseo por el parque.* (dar)",
         options: ["damos", "dimos", "daron", "dieron"],
         answerIndex: 1,
         explanation:
@@ -1070,7 +1070,7 @@ export const mcqPapers: Paper[] = [
       {
         kind: "mcq",
         id: "preterito-m3-q19",
-        question: "Complete: *En el restaurante, mis amigos ___ arroz con verduras y zumo de naranja.* (pedir)",
+        question: "Complete: *Anoche, en el restaurante, mis amigos ___ arroz con verduras y zumo de naranja.* (pedir)",
         options: ["pidieron", "pedieron", "pediron", "piden"],
         answerIndex: 0,
         explanation:

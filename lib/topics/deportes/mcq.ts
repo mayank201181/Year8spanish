@@ -269,7 +269,7 @@ export const mcqPapers: Paper[] = [
         guideRef: "jugar-hacer-practicar",
         hints: [
           "Is *bolos* singular or plural?",
-          "*Jugar* always needs *a* before a game — does *a* contract with *los*?",
+          "In Spain (and in your exams) *jugar* needs *a* before a game — does *a* contract with *los*?",
         ],
         strategy: "Look for the pattern",
       },
@@ -688,7 +688,7 @@ export const mcqPapers: Paper[] = [
         options: ["¿Qué deportes practica tú?", "¿Qué deporte haces al?", "¿Qué deportes practicas?", "¿Cuál deportes practicas?"],
         answerIndex: 2,
         explanation:
-          "**¿Qué deportes practicas?** — *practicas* is the *tú* form of *practicar* (-ar verb → -as). 'Practica tú' uses the *él/ella* ending with *tú*; 'cuál' isn't used directly before a noun (use *qué*); 'haces al' adds a stray *al*.",
+          "**¿Qué deportes practicas?** — *practicas* is the *tú* form of *practicar* (-ar verb → -as). 'Practica tú' uses the *él/ella* ending with *tú*; singular 'cuál' doesn't agree with plural *deportes* (and before a noun Spain normally uses *qué*); 'haces al' adds a stray *al*.",
         difficulty: "warmup",
         guideRef: "jugar-hacer-practicar",
         hints: ["To a friend → *tú*. Which ending goes with *tú* for an *-ar* verb?"],
@@ -850,14 +850,14 @@ export const mcqPapers: Paper[] = [
         id: "deportes-m3-q14",
         question: "Which sentence correctly contrasts what you normally do with what you're going to do tomorrow?",
         options: [
-          "Normalmente voy a jugar al tenis, pero mañana juego al squash.",
+          "Normalmente jugar al tenis, pero mañana voy a hacer natación.",
           "Normalmente juego al tenis, pero mañana voy a hacer natación.",
           "Normalmente juego al tenis, pero mañana voy hacer natación.",
           "Normalmente juego al tenis, pero mañana voy a hago natación.",
         ],
         answerIndex: 1,
         explanation:
-          "Habits (*normalmente*) take the present (*juego*); plans (*mañana*) take *voy a* + infinitive: **Normalmente juego al tenis, pero mañana voy a hacer natación.** 'Normalmente voy a jugar… mañana juego' swaps the two tenses; 'voy hacer' drops the *a*; 'voy a hago' conjugates the verb that should stay an infinitive.",
+          "Habits (*normalmente*) take the present (*juego*); plans (*mañana*) take *voy a* + infinitive: **Normalmente juego al tenis, pero mañana voy a hacer natación.** 'Normalmente jugar' leaves the habit verb unconjugated; 'voy hacer' drops the *a*; 'voy a hago' conjugates the verb that should stay an infinitive.",
         difficulty: "challenge",
         guideRef: "sport-plans",
         hints: [
@@ -1535,10 +1535,10 @@ export const mcqPapers: Paper[] = [
         kind: "mcq",
         id: "deportes-m5-q11",
         question: "Which of these sports is written WITHOUT any spelling or accent mistake?",
-        options: ["el kárate", "el futbol", "la natacion", "el esqui"],
+        options: ["el kárate", "la equitacion", "la natacion", "el esqui"],
         answerIndex: 0,
         explanation:
-          "**El kárate** is spelt accurately with its accent on *ká-*. The other three all miss essential accents: *el fútbol*, *la natación* (every *-ción* word takes an accent on *ó*), and *el esquí* (stressed *-í*).",
+          "**El kárate** is spelt accurately with its accent on *ká-*. The other three all miss essential accents: *la equitación* and *la natación* (every *-ción* word takes an accent on *ó*), and *el esquí* (stressed *-í*).",
         difficulty: "core",
         guideRef: "sports-vocab",
         hints: [

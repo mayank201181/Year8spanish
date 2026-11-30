@@ -616,7 +616,7 @@ export const morePapers: Paper[] = [
         kind: "written",
         id: "la-ciudad-p4-q09",
         question:
-          "Error hunt! Read this short paragraph carefully. Rewrite the whole paragraph correctly — there are **four** mistakes to fix — and briefly explain each correction:\n\n> *Ayer voy a el castillo con mis amigos. El castillo es detrás de el parque, muy lejos. Hay mucho restaurantes cerca de la plaza mayor, pero no hay un estación de tren.*",
+          "Error hunt! Read this short paragraph carefully. Rewrite the whole paragraph correctly — there are **four** faulty phrases to fix (two of them contain two mistakes each) — and briefly explain each correction:\n\n> *Ayer voy a el castillo con mis amigos. El castillo es detrás de el parque, muy lejos. Hay mucho restaurantes cerca de la plaza mayor, pero no hay un estación de tren.*",
         marks: 4,
         modelAnswer:
           "**Corrected paragraph:**\n*Ayer **fui al** castillo con mis amigos. El castillo **está** detrás **del** parque, muy lejos. Hay **muchos** restaurantes cerca de la plaza mayor, pero **no hay estación** de tren.*\n\n**Four fixes:**\n1. *Ayer voy a el castillo* → *Ayer **fui al** castillo*: *ayer* ('yesterday') needs past *fui*, and *a + el* must contract to *al*.\n2. *es detrás de el parque* → ***está** detrás **del** parque*: location always takes *estar* (*está*), and *de + el* must contract to *del*.\n3. *mucho restaurantes* → ***muchos** restaurantes*: *mucho* agrees with masculine plural *restaurantes*.\n4. *no hay un estación* → ***no hay estación*** (or *no hay ninguna estación*): drop the article after *no hay* (and *estación* is feminine, not *un*).",
