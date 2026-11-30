@@ -1150,7 +1150,8 @@ function convertItem(rng: Rng, tier: 1 | 2 | 3): DrillItem {
   const clauses = (t: Tense): string[] => {
     const first = `${conjugate(act.inf, t, p)} ${act.rest}`;
     if (second) {
-      const out = [`${first} y ${conjugate(second.inf, t, p)} ${second.rest}`];
+      const second1 = conjugate(second.inf, t, p);
+      const out = [`${first} ${andWord(second1)} ${second1} ${second.rest}`];
       if (t === "near-future") out.push(`${first} y ${second.inf} ${second.rest}`);
       return out;
     }

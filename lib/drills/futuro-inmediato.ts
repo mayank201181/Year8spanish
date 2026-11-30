@@ -376,7 +376,7 @@ export const drills: Drill[] = [
       const shown = s.es ?? rng.pick(SUBJECT_PRONOUNS[s.p].filter((x) => x !== "usted" && x !== "ustedes"));
       const useNote = s.es && s.es.toLowerCase() !== s.en.toLowerCase() ? ` (Use *${s.es}*.)` : s.p === "tú" ? " (*tú*)" : s.p === "vosotros" ? " (*vosotros*)" : "";
       const prompt = english
-        ? `Write in Spanish: '${cap(s.en)} ${enVerb} to ${pl.en}.'${useNote} Place: ${placeHint}.`
+        ? `Write in Spanish: '${cap(s.en)} ${enVerb} ${pl.noun === "casa" ? "" : "to "}${pl.en}.'${useNote} Place: ${placeHint}.`
         : `Complete the sentence with the right form of *ir* + *a / al / a la / a los / a las* and the place ${placeHint}:\n\n    ${cap(shown)} ___.`;
       const why =
         pl.art === "el"
@@ -693,9 +693,9 @@ export const drills: Drill[] = [
           { p: "él" as Person, ask: "Ask what Lucía is going to do", subj: "Lucía" },
         ]);
         const q = `qué ${irP(who.p)} a hacer`;
-        const accept = who.subj
-          ? [`${q} ${who.subj} ${time.es}`, `${q} ${time.es} ${who.subj}`, `${time.es} qué ${irP(who.p)} a hacer ${who.subj}`]
-          : uniq([`${q} ${time.es}`, `${time.es} ${q}`, ...SUBJECT_PRONOUNS[who.p].filter((x) => !["usted", "ustedes"].includes(x)).flatMap((pr) => [`${q} ${pr} ${time.es}`, `${pr} ${q} ${time.es}`])]);
+        const accept = uniq(timeSyn(time.es).flatMap((ts) => who.subj
+          ? [`${q} ${who.subj} ${ts}`, `${q} ${ts} ${who.subj}`, `${ts} qué ${irP(who.p)} a hacer ${who.subj}`]
+          : [`${q} ${ts}`, `${ts} ${q}`, ...SUBJECT_PRONOUNS[who.p].filter((x) => !["usted", "ustedes"].includes(x)).flatMap((pr) => [`${q} ${pr} ${ts}`, `${pr} ${q} ${ts}`])]));
         const display = `¿${cap(accept[0])}?`;
         return {
           prompt: `${who.ask} ${time.en[0]}. Write the question in Spanish.`,

@@ -209,6 +209,7 @@ const WRONG: Record<string, Record<Person, string>> = {
 const BOOT_IN: Record<Person, boolean> = { yo: true, tú: true, él: true, nosotros: false, vosotros: false, ellos: true };
 
 function bootFeedback(inf: string, p: Person): string {
+  if (inf === "tener" && p === "yo") return "The *yo* form of *tener* is irregular: **tengo** (a -go form). The e→ie boot change only shows in *tienes, tiene, tienen*.";
   const change = verbInfo(inf)?.tags.find((t) => t.startsWith("stem-"))?.replace("stem-", "").replace("-", "→") ?? "";
   return BOOT_IN[p]
     ? `*${cap(inf)}* is a boot verb (${change}) and *${PSHORT[p]}* is inside the boot — the stem changes: **${conjugate(inf, "present", p)}**.`
@@ -235,6 +236,7 @@ function presentSteps(inf: string, p: Person): string[] {
   if (real !== stem) {
     if (inf === "hacer") steps.push("*Hacer* is irregular in the *yo* form only: the stem becomes *hag-*.");
     else if (inf === "esquiar") steps.push(`In the boot forms *esquiar* puts an accent on the *í* to keep the stress there: *${real}-*.`);
+    else if (inf === "tener" && p === "yo") steps.push("*Tener* has an irregular *yo* form: the stem becomes *teng-* (a -go verb, like *hago, pongo, salgo*). The e→ie boot change only shows in *tienes, tiene, tienen*.");
     else steps.push(`*${cap(inf)}* is a boot verb and *${PSHORT[p]}* is inside the boot: *${stem}-* → *${real}-*.`);
   } else if (verbInfo(inf)?.tags.some((t) => t.startsWith("stem-"))) {
     steps.push(`*${cap(PSHORT[p])}* is outside the boot, so the stem keeps its vowel: *${stem}-*.`);

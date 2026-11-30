@@ -77,6 +77,11 @@ function genderReason(n: Noun): string {
   if (w.endsWith("a")) return `*${w}* ends in *-a*, so it is feminine`;
   return `*${w}* doesn't end in *-o* or *-a* — it is ${n.g === "m" ? "masculine" : "feminine"} and has to be learnt with its article`;
 }
+/** One reason when every accepted noun has the same gender; one reason per noun when they differ (dormitorio / habitación). */
+function genderReasons(forms: Noun[], art?: (n: Noun) => string): string {
+  const list = forms.every((n) => n.g === forms[0].g) ? [forms[0]] : forms;
+  return list.map((n) => (art ? `${genderReason(n)} → *${art(n)}*` : genderReason(n))).join("; ");
+}
 const regularEnding = (n: Noun) => {
   const w = n.sg.split(" ")[0];
   return (w.endsWith("o") && n.g === "m") || (w.endsWith("a") && n.g === "f");
@@ -370,7 +375,7 @@ const genderDetective: Drill = {
       answer: text(accept),
       solution: [`${cap(genderReason(it.n))}.`, `Masculine → *un*, feminine → *una*.`, `**${indef(it.n)}**`],
       hint: "Look at the last letter of the noun — and remember that a few nouns just have to be learnt with their article.",
-      traps: mkTraps(accept, [{ wrong, feedback: `Check the gender: ${genderReason(it.n)} → *${art}*.` }]),
+      traps: mkTraps(accept, [{ wrong, feedback: `Check the gender: ${mode === 1 ? genderReasons(it.enAnswers, (n) => indefArt(n.g)) : `${genderReason(it.n)} → *${art}*`}.` }]),
     };
   },
 };
@@ -394,7 +399,7 @@ const roomsEsEn: Drill = {
     const n = rng.pick(r.forms);
     const pl = tier >= 2 && rng.bool(tier === 3 ? 0.5 : 0.3);
     const es = def(n, pl);
-    const extra = !pl && n.sg === "habitación" ? ["room"] : [];
+    const extra = n.sg === "habitación" ? [pl ? "rooms" : "room"] : [];
     const accept = enAccepts(r, pl, extra);
     const mode = rng.int(0, 2);
     const prompt =
@@ -444,7 +449,7 @@ const roomsEnEs: Drill = {
           : `Your exchange partner asks where something is. How do you say *the ${enWord}* in Spanish? Include ${art}.`;
     const n0 = r.forms[0];
     const wrongs: { wrong: string[]; feedback: string }[] = [
-      { wrong: r.forms.map((n) => `${defArt(n.g === "m" ? "f" : "m", pl)} ${pl ? n.pl : n.sg}`), feedback: `Check the gender: ${genderReason(n0)}.` },
+      { wrong: r.forms.map((n) => `${defArt(n.g === "m" ? "f" : "m", pl)} ${pl ? n.pl : n.sg}`), feedback: `Check the gender: ${genderReasons(r.forms)}.` },
     ];
     const badPl = r.forms.filter((n) => !n.sg.includes(" ") && !/[aeiouáéíóú]$/.test(n.sg));
     if (pl && badPl.length) {
@@ -500,7 +505,7 @@ const vivoEn: Drill = {
     const start = cap(w.es ? `${w.es} ${verb}` : verb);
     const canonical = `${start} ${homeEs[0]}.`;
     const wrongs = [
-      { wrong: home.forms.map((n) => `${w.es ? w.es + " " : ""}${verb} en ${indefArt(n.g === "m" ? "f" : "m")} ${n.sg}${condo ? " en una urbanización" : ""}${loc ? ` ${loc.es}` : ""}`), feedback: `Gender detective: ${genderReason(n0)} → *${indefArt(n0.g)}*.` },
+      { wrong: home.forms.map((n) => `${w.es ? w.es + " " : ""}${verb} en ${indefArt(n.g === "m" ? "f" : "m")} ${n.sg}${condo ? " en una urbanización" : ""}${loc ? ` ${loc.es}` : ""}`), feedback: `Gender detective: ${genderReasons(home.forms, (n) => indefArt(n.g))}.` },
       { wrong: home.forms.map((n) => `${w.es ? w.es + " " : ""}${verb} ${indef(n)}${condo ? " en una urbanización" : ""}${loc ? ` ${loc.es}` : ""}`), feedback: "You live *in* it — keep *en*: *vivo en…*" },
     ];
     accept[0] = canonical;
@@ -898,9 +903,9 @@ const floors: Drill = {
         return {
           prompt: `Write '${f.en}' in Spanish.`,
           answer: text(accept),
-          solution: [`'${f.en}' → **${f.es}**.`, f.level === "down" ? "*baja* = low: the low floor." : "*primera* = first: the first floor above the ground."],
+          solution: [`'${f.en}' → **${f.es}**.`, !f.es.includes("planta") ? "*arriba* = up(stairs), *abajo* = down(stairs) — no article." : f.level === "down" ? "*baja* = low: the low floor." : "*primera* = first: the first floor above the ground."],
           hint: "*planta* = floor; *baja* = low; *primera* = first. *arriba* / *abajo* need no article.",
-          traps: mkTraps(accept, [{ wrong: ["en la planta primera", "en el primer piso"], feedback: "The course phrase is *en la primera planta* — the number comes first." }]),
+          traps: mkTraps(accept, f.es === "en la primera planta" ? [{ wrong: ["en la planta primera", "en el primer piso"], feedback: "The course phrase is *en la primera planta* — the number comes first." }] : []),
         };
       }
       const accept = uniq([f.en, f.en.replace(/^on /, "")]);

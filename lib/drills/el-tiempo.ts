@@ -396,7 +396,7 @@ const TIMES: TimeP[] = [
   { es: "el fin de semana pasado", en: "last weekend", tense: "preterite" },
   { es: "el fin de semana que viene", en: "next weekend", tense: "future" },
 ];
-const PLACES = ["en el norte", "en el sur", "en Madrid", "en Sevilla", "en Bilbao", "en Singapur", "en la costa", "en los Pirineos"];
+const PLACES = ["en el norte", "en el sur", "en Madrid", "en Sevilla", "en Bilbao", "en la costa", "en los Pirineos"];
 
 const TENSE_NAME: Record<WxTense, string> = { preterite: "the preterite (past)", present: "the present", future: "the immediate future (*va a* + infinitive)" };
 
@@ -736,6 +736,7 @@ export const drills: Drill[] = [
         const as = wxPresentAll(a), bs = wxPresentAll(b);
         const acc: string[] = [];
         for (const t of SE) for (const x of as) for (const y of bs) acc.push(`${t} ${x} y ${y}`, `${x} y ${y} ${t}`, `${t} ${y} y ${x}`, `${y} y ${x} ${t}`);
+        if (a.fam === "hacer" && b.fam === "hacer") for (const t of SE) acc.push(`${t} hace ${a.tail} y ${b.tail}`, `hace ${a.tail} y ${b.tail} ${t}`, `${t} hace ${b.tail} y ${a.tail}`, `hace ${b.tail} y ${a.tail} ${t}`);
         acc[0] = sent(acc[0]);
         const whenEn = (w: Wx) => (w.key === "lluvia" || w.key === "nieve" ? w.en[1] : w.en[0]);
         return mk(

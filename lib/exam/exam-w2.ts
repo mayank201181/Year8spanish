@@ -490,7 +490,7 @@ export const paper: ExamPaper = {
       traps: [
         { spec: { type: "text", accept: ["Anoche veo una película en casa", "Anoche voy a ver una película en casa"] }, feedback: "*Anoche* (last night) needs the preterite. 'I watched' = *vi*." },
         { spec: { type: "text", accept: ["Anoche vio una película en casa", "Anoche vió una película en casa"] }, feedback: "*Vio* is 'he/she watched'. 'I watched' = *vi*." },
-        { spec: { type: "text", accept: ["Anoche miré una película en casa"] }, feedback: "For films Spain uses *ver*, not *mirar*: 'I watched a film' = *vi una película*." },
+        { spec: { type: "text", accept: ["Anoche miré una película en casa"] }, feedback: "In Spain *ver* is the usual verb for films: 'I watched a film' = *vi una película*." },
       ],
       solution: [
         "*Last night* = *anoche* → preterite.",

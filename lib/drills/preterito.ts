@@ -284,7 +284,7 @@ function pretSteps(inf: string, p: Person): string[] {
       return [`*ver* → stem *v-* + *-er* endings, but one-syllable forms need no accent: *vi, viste, vio, vimos, visteis, vieron*.`, `*${PD(p)}* → **${form}**.`];
     case "leer":
       return p === "él" || p === "ellos"
-        ? [`*leer* → stem *le-* + *-ió / -ieron*.`, `An unstressed *i* between two vowels becomes *y*: *leió* → **${form}**.`]
+        ? [`*leer* → stem *le-* + *-ió / -ieron*.`, `An unstressed *i* between two vowels becomes *y*: *${p === "él" ? "leió" : "leieron"}* → **${form}**.`]
         : [`*leer* → stem *le-* + *-${PRET_END.er[p]}*; the accent keeps the vowels separate.`, `*${PD(p)}* → **${form}**.`];
   }
   const end = PRET_END[g][p];
@@ -833,7 +833,7 @@ export const drills: Drill[] = [
       if (p === "él") raw.push([[pret(inf, "yo")], `*${pret(inf, "yo")}* means 'I …'. For he/she: *${form}*.`]);
       if (inf !== "ir" && inf !== "ser") {
         const regular = regStem(inf) + PRET_END[g][p];
-        raw.push([[regular], `*${inf}* is irregular in the preterite — the regular pattern gives *${regular}*, which isn't a word.`]);
+        raw.push([[regular], `*${inf}* is irregular in the preterite — the regular pattern gives *${regular}*, which is not the preterite.`]);
       }
       if (inf === "hacer" && p === "él") raw.push([["hico"], "*c* becomes *z* before *o* to keep the sound: *hizo*."]);
       raw.push([[pres(inf, p)], "That's the present tense."]);
@@ -1085,7 +1085,7 @@ export const drills: Drill[] = [
     generate(rng, tier) {
       const TIME: Record<Tense, string[]> = {
         preterite: ["Ayer", "Anoche", "El sábado pasado", "La semana pasada", "Hace dos días"],
-        present: ["Normalmente", "Hoy", "Los sábados", "Cada día", "A veces"],
+        present: ["Normalmente", "Todos los días", "Los sábados", "Cada día", "A veces"],
         "near-future": ["Mañana", "El sábado que viene", "La semana que viene", "El año que viene"],
       };
       const tense = rng.pick(["preterite", "present", "near-future", "preterite"] as const);

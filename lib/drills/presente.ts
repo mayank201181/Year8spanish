@@ -778,7 +778,7 @@ const serEstar: Drill = {
     const wrong = PRES(otherVerb(c.verb), s.p);
     const accept = acceptedForms(c.verb, "present", s.p);
     return {
-      prompt: `${intro}\n\n*${cap(s.es)} ___ ${compText(c, s)}.*`,
+      prompt: `${intro}\n\n*${c.state ? `Hoy ${s.es}` : cap(s.es)} ___ ${compText(c, s)}.*`,
       answer: { type: "text", accept },
       solution: [
         `*${compText(c, s)}* = ${c.reason} → *${c.verb}*.`,
@@ -1137,7 +1137,7 @@ const questionWords: Drill = {
         prompt: `How do you say "${item.en}" in Spanish?`,
         answer: { type: "text", accept },
         solution: [`"${item.en}" = **${item.es}**${item.note ? ` (${item.note})` : ""}`],
-        hint: es.includes("é") || es.includes("ó") || es.includes("á") || es.includes("í") ? "Question words always carry an accent." : "Think of a sentence where you'd use it.",
+        hint: item.es.includes("¿") ? "Question words always carry an accent." : "Think of a sentence where you'd use it.",
         traps: makeTraps(accept, es === "porque" ? [["por qué", "*¿Por qué?* (two words, accent) is 'why?'. 'Because' is *porque*."]] : es === "por qué" ? [["porque", "*porque* is 'because'. 'Why?' is two words with an accent: *¿Por qué?*"]] : []),
       };
     }
@@ -1217,7 +1217,7 @@ const englishToSpanish: Drill = {
       answer: { type: "text", accept },
       solution: [
         `The verb: *${inf}* (${info(inf).en}). The person: *${P_NAME[p]}*.`,
-        stemType(inf) && inBoot(p)
+        stemType(inf) && inBoot(p) && !(info(inf).tags.includes("yo-go") && p === "yo")
           ? `It's a boot verb (${STEM_LABEL[stemType(inf)!]}) and *${P_NAME[p]}* is inside the boot.`
           : info(inf).tags.includes("irregular") || info(inf).tags.includes("yo-go")
             ? `It's irregular: ${PERSONS.map((q) => `*${PRES(inf, q)}*`).join(", ")}.`

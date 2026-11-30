@@ -294,7 +294,7 @@ function pictureSvg(s: Subj, pos: Pos, a: Noun, b: Noun | null): string {
       derecha: [244, 150],
       izquierda: [74, 150],
       delante: [160, 162],
-      detras: [160, s === "gato" ? 82 : 74],
+      detras: [160, s === "gato" ? 82 : 84],
     };
     const [cx, by] = spot[pos as Exclude<Pos, "entre">];
     const subj = subjSvg(s, cx, by);
@@ -523,7 +523,7 @@ export const drills: Drill[] = [
         const preps = tier === 1 ? ["al lado", "encima", "debajo"] : ["al lado", "encima", "debajo", "delante", "detrás", "cerca", "lejos", "enfrente", "a la derecha", "a la izquierda"];
         const prep = rng.pick(preps);
         const places = PLACES.filter((p) => p.es !== "cajón" && (prep === "encima" ? p.flat : prep === "debajo" ? p.under : true));
-        const plPlaces = ["cortina", "ventana", "estantería", "libro", "cojín", "silla", "ventilador"].map(byEs);
+        const plPlaces = ["cortina", "ventana", "estantería", "armario", "cojín", "silla", "ventilador"].map(byEs);
         const pl = tier === 2 && rng.bool(0.3) && prep !== "encima" && prep !== "debajo";
         const n = rng.pick(pl ? plPlaces : places);
         const ans = pl ? (n.g === "m" ? "de los" : "de las") : n.g === "m" ? "del" : "de la";
@@ -820,9 +820,8 @@ export const drills: Drill[] = [
           const m = rng.pick(pool.filter((x) => x !== n));
           en = `In my bedroom there is ${aAn(n.en[0])} and ${aAn(m.en[0])}.`;
           const cores = indefs(n).flatMap((x) => indefs(m).map((y) => `hay ${x} y ${y}`));
-          accept = around(cores);
-          steps = ["'there is' = *hay* — just once for the whole list.", `*${indef(n)}* y *${indef(m)}*.`];
-          traps.push({ wrong: around(indefs(n).flatMap((x) => indefs(m).map((y) => `hay ${x} y hay ${y}`))).slice(0, 4), feedback: "Fine in speech, but one *hay* covers the whole list: *hay una cama y un armario*." });
+          accept = [...around(cores), ...around(indefs(n).flatMap((x) => indefs(m).map((y) => `hay ${x} y hay ${y}`)))];
+          steps = ["'there is' = *hay* — once is enough for the whole list (repeating *hay* is also fine).", `*${indef(n)}* y *${indef(m)}*.`];
           traps.push({ wrong: around([`hay ${def(n)} y ${def(m)}`]), feedback: "After *hay* use *un/una*, not *el/la*." });
           break;
         }
