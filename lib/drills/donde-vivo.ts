@@ -185,7 +185,7 @@ function englishAccepts(item: VItem): string[] {
 }
 
 const ES_EN_TRAPS: Record<string, { wrong: string[]; feedback: string }> = {
-  "la costa": { wrong: ["cost", "the cost"], feedback: "False friend! *La costa* is the coast. 'Cost' is a different word (*el precio*)." },
+  "la costa": { wrong: ["cost", "the cost"], feedback: "False friend! *La costa* is the coast. 'Cost' is a different word (*el coste*)." },
   "el campo": { wrong: ["camp", "the camp"], feedback: "*El campo* is the countryside (or a field). A camp is *un campamento*." },
   "aburrido": { wrong: ["bored"], feedback: "Describing a place with *ser*, *aburrido* means **boring**. 'Bored' is *estar aburrido* — a feeling, not a place." },
   "el pueblo": { wrong: ["people", "the people"], feedback: "*El pueblo* can mean 'a people', but in this topic it's a **village / small town**." },

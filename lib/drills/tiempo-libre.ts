@@ -166,7 +166,7 @@ function actForms(a: Act): { inf: string; rest: string }[] {
 
 function enVariants(en: string): string[] {
   const out: string[] = [];
-  for (const part of en.split(/,\s*/)) {
+  for (const part of /[.?!]$/.test(en) ? [en] : en.split(/,\s*/)) {
     const base = part.replace(/\s*\([^)]*\)/g, "").trim();
     if (!base) continue;
     out.push(base);
@@ -648,7 +648,7 @@ export const drills: Drill[] = [
       const form = gForm(verb, thing);
       const ans = `${neg ? "no " : ""}${who.pron} ${form}`;
       const q = who.person === "tú" || who.person === "vosotros";
-      const sentence = `${q ? "¿" : ""}${who.es} ___ ${thing.es}${neg ? " nada" : ""}${q ? "?" : "."}`;
+      const sentence = `${q ? "¿" : ""}${who.es} ___${neg ? " nada" : ""} ${thing.es}${q ? "?" : "."}`;
       const accept = [ans];
       const wrongPron: Record<string, string> = { le: "les", les: "le", me: "mi", nos: "nosotros", te: "ti", os: "vos" };
       return {
@@ -657,7 +657,7 @@ export const drills: Drill[] = [
         solution: [
           `Who is pleased? *${who.es}* → pronoun **${who.pron}**.`,
           whyNumber(thing, form),
-          `${neg ? "*No* goes in front of the pronoun. " : ""}**${q ? "¿" : ""}${join(who.es, neg ? "no" : "", who.pron, form, thing.es, neg ? "nada" : "")}${q ? "?" : "."}**`,
+          `${neg ? "*No* goes in front of the pronoun. " : ""}**${q ? "¿" : ""}${join(who.es, neg ? "no" : "", who.pron, form, neg ? "nada" : "", thing.es)}${q ? "?" : "."}**`,
         ],
         hint: "Two questions: WHO is pleased (→ me/te/le/nos/os/les)? and is the THING liked one thing/an activity or plural (→ -a or -an)?",
         traps: safeTraps(accept, [

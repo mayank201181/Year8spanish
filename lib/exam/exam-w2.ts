@@ -367,7 +367,7 @@ export const paper: ExamPaper = {
         type: "text",
         accept: [
           ...combos(["Cuando llueve"], ["", "yo"], ["veo la tele", "veo la televisión", "miro la tele", "miro la televisión"]),
-          ...combos(["", "yo"], ["veo la tele", "veo la televisión"], ["cuando llueve"]),
+          ...combos(["", "yo"], ["veo la tele", "veo la televisión", "miro la tele", "miro la televisión"], ["cuando llueve"]),
         ],
       },
       traps: [

@@ -216,7 +216,7 @@ function pluralRule(n: Noun): string {
   if (/[aeiouáéíóú]/.test(last)) return `*${n.es}* ends in a vowel → add *-s*: *${n.pl}*.`;
   const base = `*${n.es}* ends in a consonant → add *-es*: *${n.pl}*.`;
   if (n.accent === "drop") return `${base} The written accent drops, because the stress now falls naturally on the second-to-last syllable.`;
-  if (n.accent === "keep") return `${base} The accent stays: the stress is still three syllables from the end.`;
+  if (n.accent === "keep") return `${base} The accent stays: the stress stays on the same syllable, which is now third from the end.`;
   return base;
 }
 
@@ -971,7 +971,7 @@ export const drills: Drill[] = [
       let frame = frames[person]();
       const time =
         tense === "preterite"
-          ? rng.pick(["El año pasado", "Ayer", "En las vacaciones"])
+          ? rng.pick(["El año pasado", "Ayer", "El verano pasado"])
           : tense === "near-future"
             ? rng.pick(["El año que viene", "Mañana", "En el futuro"])
             : tier === 3

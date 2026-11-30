@@ -719,7 +719,7 @@ const REL_JOB: Record<Rel, string> = {
 };
 const REL_ACCEPT: Record<Rel, string[]> = {
   porque: ["porque", "ya que"],
-  aunque: ["aunque"],
+  aunque: ["aunque", "pero"],
   "por eso": ["por eso", "así que"],
   "sin embargo": ["sin embargo"],
   además: ["además"],

@@ -579,7 +579,7 @@ export const drills: Drill[] = [
       const subjects = tier === 1 ? [PRON[0], PRON[1], PRON[2], PRON[3], NOUN_SUBJ[0], NOUN_SUBJ[2]] : [...PRON, ...NOUN_SUBJ];
       const s = rng.pick(subjects);
       const sp = tier === 1 ? rng.pick(BALL) : rng.bool(tier === 2 ? 0.35 : 0.5) ? rng.pick(GAMES) : rng.pick(BALL);
-      const tail = tier === 3 ? rng.pick(["los sábados", "en el polideportivo", "todos los días", "en el colegio", "con sus primos"]) : "";
+      const tail = tier === 3 ? rng.pick(["los sábados", "en el polideportivo", "todos los días", "en el colegio", "con unos amigos"]) : "";
       const v = conjugate("jugar", "present", s.p);
       const ans = `${v} ${sp.art === "el" ? "al" : `a ${sp.art}`}`;
       const accept = [ans];

@@ -5206,7 +5206,7 @@ export const SHORTS: ShortClip[] = [
     "index": 6,
     "totalInTopic": 6,
     "title": "The Near Future — 3 Quick-Fire Exam Challenges",
-    "summary": "Q1: Say “We are going to watch a film.” → Vamos a ver una película · Q2: Translate: “She is going to have a shower.” (ducharse) → Se va a duchar · Q3: Translate: “It's going to rain this afternoon....",
+    "summary": "Q1: Say “We are going to watch a film.” → Vamos a ver una película · Q2: Translate: “She is going to have a shower.” (ducharse) → Se va a duchar / Va a ducharse · Q3: Translate: “It's going to rain this afternoon....",
     "startSec": 419.75,
     "endSec": 474.5,
     "durationSec": 54.75,
@@ -5221,7 +5221,7 @@ export const SHORTS: ShortClip[] = [
       {
         "t": 438.88,
         "who": "Quiz",
-        "text": "Translate: “She is going to have a shower.” (ducharse) — Answer: Se va a duchar"
+        "text": "Translate: “She is going to have a shower.” (ducharse) — Answer: Se va a duchar / Va a ducharse"
       },
       {
         "t": 457.66,

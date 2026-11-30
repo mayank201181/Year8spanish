@@ -934,7 +934,7 @@ export const drills: Drill[] = [
           solution: [`'do' = *hacer* → ${PERSON_LABEL[s.p]}: *${hace}*.`, "Spanish uses a double negative: *no* + verb + *nada*.", `→ **${accept[0]}.**`],
           hint: "*No … nada* — Spanish needs both negatives.",
           traps: makeTraps(accept, [
-            { wrong: [`${s.es} ${hace} nada`], feedback: "With *nada* after the verb, put *no* in front: *no hace nada*." },
+            { wrong: [`${s.es} ${hace} nada`], feedback: `With *nada* after the verb, put *no* in front: *no ${hace} nada*.` },
             { wrong: [`${s.es} no ${hace} algo`, `${s.es} no ${hace} nothing`], feedback: "'Not … anything' = *no … nada*." },
           ]),
         };
