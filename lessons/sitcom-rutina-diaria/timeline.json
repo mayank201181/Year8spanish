@@ -1,0 +1,580 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Mi rutina diaria — Daily Routine",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 82.857,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.149,
+     "cap": "Room S3, Marina Cove School, Singapore. Seven forty-five before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "vlog",
+     "start": 7.449,
+     "end": 24.751,
+     "cap": "**Sam:** My Madrid vlog! **Levanto a las seis y media y me lavo mis dientes. Es las siete y cuarto. Voy al colegio en pie. Después de ceno, hago los deberes. Mi hermano me acuesta a las diez, y nosotros nos acuestamos a las once!**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 25.051,
+     "end": 34.309,
+     "cap": "**Tilde:** ¡Ay, Sam! Without **me**, **levanto** means lifting furniture! **Mis dientes** adds an extra 'my', and **Es las siete** breaks singular one o'clock!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 34.609,
+     "end": 44.636,
+     "cap": "**Verbo:** My cape is fainting! **Después de ceno** clashes after **de**, **me acuesta** says your brother tucks YOU in, and **nos acuestamos** breaks the boot rule!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 44.936,
+     "end": 50.419,
+     "cap": "**Sol:** Plus **en pie** instead of **a pie** sounds like riding inside your shoe! Pause that upload!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 50.719,
+     "end": 63.156,
+     "cap": "**Señora Cruz:** Relax, Sam! Soon you'll say: **Durante la semana me levanto a las seis y cuarto. Primero me ducho y luego desayuno. Salgo de casa a las siete y voy al colegio en metro.**",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 63.456,
+     "end": 75.659,
+     "cap": "**Sam:** Six scenes to save my vlog: reflexives, telling the time, morning sequencers, evening **antes de / después de**, boot verbs and irregular **yo** forms, plus other routines!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 75.959,
+     "end": 81.057,
+     "cap": "**¡NO ME DIGAS!** — Episode 3: Mi rutina diaria — Daily Routine.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "reflexive",
+   "title": "Reflexive verbs: me levanto, me ducho",
+   "short": "Reflexive verbs",
+   "card": true,
+   "start": 82.857,
+   "end": 178.6,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 84.657,
+     "end": 96.732,
+     "cap": "**Señora Cruz:** Compare **Lavo el coche** vs **Me lavo**, **Despierto a mi hermano** vs **Me despierto**, **Levanto la mano** vs **Me levanto**. Without **me**, action goes OUT; with **me**, it bounces BACK!",
+     "who": "cruz"
+    },
+    {
+     "id": "rule",
+     "start": 97.032,
+     "end": 112.947,
+     "cap": "**Verbo:** **Reflexive verbs** describe actions done to yourself and end in **-se** — like **levantarse** or **ducharse**. Drop **-se**, conjugate normally, and place the matching **reflexive pronoun** (myself, yourself…) in front!",
+     "who": "verbo"
+    },
+    {
+     "id": "table",
+     "start": 113.247,
+     "end": 126.836,
+     "cap": "**Verbo:** Six forms of **levantarse**: **me levanto, te levantas, se levanta, nos levantamos, os levantáis** (accent on **-áis**!), **se levantan**. **Ducharse** matches: **me ducho** to **se duchan**!",
+     "who": "verbo"
+    },
+    {
+     "id": "vocab",
+     "start": 127.136,
+     "end": 139.061,
+     "cap": "**Sol:** Ten routine verbs: **me despierto** (wake up), **me levanto**, **me ducho**, **me baño**, **me lavo la cara / los dientes**, **me visto** (dress), **me peino**, **me maquillo**, **me acuesto** (bed). Three are boot verbs!",
+     "who": "sol"
+    },
+    {
+     "id": "bodyparts",
+     "start": 139.361,
+     "end": 150.348,
+     "cap": "**Tilde:** No 'my' with body parts! Say **me lavo los dientes** ('wash myself the teeth'), NEVER **me lavo mis dientes**. **Me** already shows whose teeth, so use **los dientes, la cara, el pelo**!",
+     "who": "tilde"
+    },
+    {
+     "id": "position",
+     "start": 150.648,
+     "end": 165.645,
+     "cap": "**Verbo:** Pronoun order: before a **conjugated verb** (**Me ducho por la mañana**); **no** goes first (**No me ducho por la noche**). With an **infinitive** (base verb), glue it on: **Me voy a levantar** = **Voy a levantarme**!",
+     "who": "verbo"
+    },
+    {
+     "id": "worked",
+     "start": 165.945,
+     "end": 177.7,
+     "cap": "**Señora Cruz:** Worked checks! 'We get up at seven' → **Nos levantamos a las siete.** 'I brush my teeth' → **Me lavo los dientes.** **Vosotros**: **¿Vosotros os ducháis por la mañana o por la noche?** **Ellos**: **se duchan**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "Telling the time: ¿A qué hora…?",
+   "short": "Telling the time",
+   "card": true,
+   "start": 178.6,
+   "end": 289.597,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 180.4,
+     "end": 191.579,
+     "cap": "**Sam:** Spot the pattern: **Es la una**, **Son las dos**, **Son las tres y cuarto**, **Son las cuatro menos cuarto**. Why **es** for one o'clock, but **son** for two, three, and four?",
+     "who": "sam"
+    },
+    {
+     "id": "lonely",
+     "start": 191.879,
+     "end": 202.012,
+     "cap": "**Señora Cruz:** Hidden noun **la hora**! **One is lonely** — one hour is singular, so ONLY one o'clock gets **Es la una**. Hours two to twelve are plural: **Son las dos** through **son las doce**!",
+     "who": "cruz"
+    },
+    {
+     "id": "past",
+     "start": 202.312,
+     "end": 215.411,
+     "cap": "**Señora Cruz:** Hook: **Add on, then take off!** Up to half past, add with **y**: **y cinco, y diez, y cuarto** (3:15), **y veinte, y media** (3:30). Plus **en punto**, **Es mediodía** (noon), **Es medianoche** (midnight)!",
+     "who": "cruz"
+    },
+    {
+     "id": "to",
+     "start": 215.711,
+     "end": 230.196,
+     "cap": "**Verbo:** Past half past, name the **next** hour and take off with **menos**: 3:35 is **Son las cuatro menos veinticinco**, 3:45 is **menos cuarto**, 3:50 is **menos diez**, 12:55 is **Es la una menos cinco**!",
+     "who": "verbo"
+    },
+    {
+     "id": "questions",
+     "start": 230.496,
+     "end": 240.949,
+     "cap": "**Tilde:** Two questions! **¿Qué hora es?** ('What time is it now?') → **Son las siete / Es la una**. **¿A qué hora…?** ('At what time…?') → **A las siete / A la una**: **Me levanto a las siete.**",
+     "who": "tilde"
+    },
+    {
+     "id": "dayparts",
+     "start": 241.249,
+     "end": 254.54,
+     "cap": "**Sol:** Clock time + **de**: **de la mañana**, **de la tarde** (in Spain, until 8 or 9 p.m.!), **de la noche**. No clock time → **por** (**por la mañana**). Canary radio: **Son las ocho, las siete en Canarias!**",
+     "who": "sol"
+    },
+    {
+     "id": "clock24",
+     "start": 254.84,
+     "end": 270.541,
+     "cap": "**Sol:** Timetables use the **24-hour clock** — plain numbers, no **y cuarto** or **menos**! 13:15 = **las trece quince**; 16:30 = **las dieciséis treinta**; 19:45 = **las diecinueve cuarenta y cinco**; 22:10 = **las veintidós diez**.",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 270.841,
+     "end": 288.697,
+     "cap": "**Señora Cruz:** Worked times! 9:40 → **Son las diez menos veinte.** 6:45 → **Son las siete menos cuarto.** 10:30 p.m. → **Me acuesto a las diez y media de la noche.** Train 16:50 → **las dieciséis cincuenta** = **las cinco menos diez de la tarde**.",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "morning",
+   "title": "Morning routine & sequencers",
+   "short": "Morning & sequencers",
+   "card": true,
+   "start": 289.597,
+   "end": 372.261,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 291.397,
+     "end": 305.797,
+     "cap": "**Sam:** Unscramble Lucía's morning! **Primero me levanto → Luego me ducho → Después desayuno → Más tarde salgo de casa → Finalmente llego al colegio.** Those signposts are **sequencers**!",
+     "who": "sam"
+    },
+    {
+     "id": "verbs",
+     "start": 306.097,
+     "end": 321.244,
+     "cap": "**Verbo:** Morning chunks! **desayuno** (verb + **el desayuno** — try **tostadas con kaya y un zumo de naranja**!), **me pongo el uniforme**, **salgo de casa**, **cojo / tomo el autobús**, **voy / llego al colegio**, **las clases empiezan**!",
+     "who": "verbo"
+    },
+    {
+     "id": "transport",
+     "start": 321.544,
+     "end": 332.744,
+     "cap": "**Sol:** Transport takes **en** for vehicles — **en autobús, en coche, en metro, en tren, en bici**. Feet aren't a vehicle, so 'on foot' is **a pie** or **andando**: **Priya va al colegio a pie.** Never **en pie**!",
+     "who": "sol"
+    },
+    {
+     "id": "contraction",
+     "start": 333.044,
+     "end": 342.239,
+     "cap": "**Tilde:** Remember the **contraction** (two short words locking into one): **a + el = al**! Always write **voy al colegio** and **llego al colegio**, NEVER **a el colegio**!",
+     "who": "tilde"
+    },
+    {
+     "id": "sequencers",
+     "start": 342.539,
+     "end": 355.829,
+     "cap": "**Tilde:** Vary six sequencers — no repeating **y luego… y luego…**: **primero, luego, después** (accent!), **más tarde** (accent!), **entonces**, **finalmente / por último**. Follow Lucía from 6:30 to 7:45!",
+     "who": "tilde"
+    },
+    {
+     "id": "worked",
+     "start": 356.129,
+     "end": 371.361,
+     "cap": "**Señora Cruz:** Worked lines! **Primero me levanto a las seis y media, luego me ducho y después desayuno.** And: **Salgo de casa a las siete y cuarto y llego al colegio a las ocho menos cuarto.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "evening",
+   "title": "Afternoon and evening routine",
+   "short": "Evening routine",
+   "card": true,
+   "start": 372.261,
+   "end": 449.912,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 374.061,
+     "end": 386.477,
+     "cap": "**Señora Cruz:** Spot the rule: **Después de cenar, veo la tele.** **Antes de acostarme, leo.** **Después de hacer los deberes, juego con el móvil.** Straight after **antes de** and **después de**, use the **infinitive**!",
+     "who": "cruz"
+    },
+    {
+     "id": "vocab",
+     "start": 386.777,
+     "end": 399.151,
+     "cap": "**Sol:** After school (**después del colegio**): **vuelvo a casa**, **meriendo**, **hago los deberes** (always plural!), **ceno**, **veo la tele** (extra **e**!), **leo**, **juego con el móvil**, **chateo con mis amigos**, **me acuesto**!",
+     "who": "sol"
+    },
+    {
+     "id": "merienda",
+     "start": 399.451,
+     "end": 408.731,
+     "cap": "**Sol:** In Spain, **la comida** (main meal) is around 2 p.m. and **la cena** (dinner) at 9 p.m. or later — so around 5 or 6 p.m. kids enjoy **la merienda**: **un bocadillo de queso**, fruit, or **un yogur**!",
+     "who": "sol"
+    },
+    {
+     "id": "infinitive",
+     "start": 409.031,
+     "end": 424.241,
+     "cap": "**Verbo:** **De** is a **preposition** (linking word), so any verb after it stays in the **-ar / -er / -ir** infinitive: **después de cenar**, **antes de hacer los deberes**. Reflexives glue the pronoun on: **acostarme, acostarte, acostarse**!",
+     "who": "verbo"
+    },
+    {
+     "id": "nounvsverb",
+     "start": 424.541,
+     "end": 437.725,
+     "cap": "**Tilde:** Noun vs verb! Before a noun with **el**, **de + el = del**: **después del colegio**. Before a verb, keep **de** + infinitive: **después de comer**, **después de cenar** — NEVER **después de ceno**!",
+     "who": "tilde"
+    },
+    {
+     "id": "worked",
+     "start": 438.025,
+     "end": 449.012,
+     "cap": "**Señora Cruz:** Worked joins! **Hago los deberes. Luego ceno.** → **Después de hacer los deberes, ceno** (or **Antes de cenar, hago los deberes**). Reflexive: **Antes de acostarme, leo** and **me lavo los dientes**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "boot",
+   "title": "Boot verbs and irregular yo forms",
+   "short": "Boot verbs & GO gang",
+   "card": true,
+   "start": 449.912,
+   "end": 537.973,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 451.712,
+     "end": 464.469,
+     "cap": "**Verbo:** Behold **dormir**: **duermo, duermes, duerme, dormimos, dormís, duermen**! **DUER-mo** stresses the **stem** (front of the verb), breaking **o** into **ue**; **dor-MI-mos** stresses the ending, keeping **o** plain!",
+     "who": "verbo"
+    },
+    {
+     "id": "bootart",
+     "start": 464.769,
+     "end": 479.575,
+     "cap": "**Verbo:** Hook: **Draw the boot!** Singular left, plural right for **acostarse** (**o → ue**): **me acuesto, te acuestas, se acuesta, se acuestan** form a boot! **Nos acostamos** and **os acostáis** sit OUTSIDE!",
+     "who": "verbo"
+    },
+    {
+     "id": "families",
+     "start": 479.875,
+     "end": 493.592,
+     "cap": "**Señora Cruz:** Four boot families! **e → ie**: **despertarse, empezar, merendar**. **o → ue**: **acostarse, volver, dormir**. **e → i**: **vestirse** (**me visto**). Sole **u → ue**: **jugar** (**juego… jugamos**). Reflexives need BOTH changes!",
+     "who": "cruz"
+    },
+    {
+     "id": "gogang",
+     "start": 493.892,
+     "end": 508.121,
+     "cap": "**Verbo:** Hook: **The GO gang!** Regular verbs whose **yo** form ends in **-go**: **hacer → hago** (not **haco**), **salir → salgo** (not **salo**), **ponerse → me pongo**. Other persons drop **-go**: **haces, sale, se pone**. And **ver** gives **veo**!",
+     "who": "verbo"
+    },
+    {
+     "id": "ir",
+     "start": 508.421,
+     "end": 521.328,
+     "cap": "**Sam:** **Ir** (to go) is irregular all through — chant all six: **voy, vas, va, vamos, vais, van**! Together: **Me pongo el uniforme, salgo de casa y voy al colegio.**",
+     "who": "sam"
+    },
+    {
+     "id": "worked",
+     "start": 521.628,
+     "end": 537.073,
+     "cap": "**Señora Cruz:** Worked checks! **Volver**: **volvemos** (outside) vs **vuelve** (inside); **ellos** of **dormir** → **duermen**. **Me pongo el uniforme y salgo de casa a las siete.** **Mis hermanas se visten muy rápido** · **Las clases empiezan a las ocho**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "others",
+   "title": "Describing someone else's routine",
+   "short": "Other routines",
+   "card": true,
+   "start": 537.973,
+   "end": 630.429,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 539.773,
+     "end": 556.221,
+     "cap": "**Sam:** Read Pablo: **Me levanto a las seis, pero mi hermana se levanta a las ocho. Mis padres se levantan a las siete. Los fines de semana, mi hermana y yo nos levantamos tarde.** Why do both ends change?",
+     "who": "sam"
+    },
+    {
+     "id": "thirdperson",
+     "start": 556.521,
+     "end": 574.185,
+     "cap": "**Verbo:** Pronoun and ending are two halves of one ticket! **Se** covers he, she, AND they, so the ending splits singular from plural: **se levanta / se levantan**, **se acuesta / se acuestan**. Non-reflexives drop **-go**: **desayuna, sale, va, vuelve, hace, duerme**!",
+     "who": "verbo"
+    },
+    {
+     "id": "xandi",
+     "start": 574.485,
+     "end": 584.917,
+     "cap": "**Tilde:** Watch 'X and I'! **Mi hermana y yo** equals **nosotros**, so both halves match: **Mi hermana y yo nos levantamos temprano** and **Mi hermano y yo desayunamos a las siete**!",
+     "who": "tilde"
+    },
+    {
+     "id": "compare",
+     "start": 585.217,
+     "end": 597.889,
+     "cap": "**Señora Cruz:** Compare with six linkers: **pero** (but), **mientras que** (whereas), **también** (also), **en cambio** (on the other hand), **más temprano que**, **más tarde que**: **Mi hermano se acuesta más tarde que yo!**",
+     "who": "cruz"
+    },
+    {
+     "id": "weekends",
+     "start": 598.189,
+     "end": 613.336,
+     "cap": "**Sol:** **Durante la semana** / **de lunes a viernes** vs **los fines de semana**, **los sábados / los domingos** (NO word for 'on'!), **temprano** vs **tarde**. Sundays: **churros a las diez**; Singapore: **me ducho dos veces al día!**",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 613.636,
+     "end": 629.529,
+     "cap": "**Señora Cruz:** Worked rewrite (**yo → ella**): **Mi hermana se despierta a las seis. Se ducha, se viste y desayuna. Sale de casa a las siete.** Parents: **Mis padres se acuestan a las once.** Weekdays 6:00, weekends 10:00!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 630.429,
+   "end": 707.464,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 632.229,
+     "end": 636.539,
+     "cap": "**Señora Cruz:** Final bell! Four memory hooks and six exam traps that save easy marks!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 636.839,
+     "end": 647.719,
+     "cap": "**Sol:** Four hooks: 1) **Draw the boot** — **nosotros / vosotros** stay outside. 2) **One is lonely** — only **Es la una**. 3) **The GO gang** — **hago, pongo, salgo**. 4) **Add on, then take off** — **y** then **menos**!",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 648.019,
+     "end": 655.4,
+     "cap": "**Verbo:** Trap 1: dropping **me** (**Levanto / ducho** → **Me levanto / me ducho**), or **Me lavo mis dientes** instead of **los dientes**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t2",
+     "start": 655.7,
+     "end": 665.023,
+     "cap": "**Verbo:** Trap 2: wrong pronoun! **Mi hermano me levanta** means he wakes YOU; **mi madre me acuesta** means she tucks YOU in. Always **se levanta, se acuesta**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t3",
+     "start": 665.323,
+     "end": 674.837,
+     "cap": "**Tilde:** Trap 3: time errors! Never **Es las dos** (**Son las dos**); **¿A qué hora…?** takes **A las siete**; clock times take **de la mañana**, NOT **por**!",
+     "who": "tilde"
+    },
+    {
+     "id": "t4",
+     "start": 675.137,
+     "end": 683.372,
+     "cap": "**Sol:** Trap 4: **en pie** instead of **a pie**, and repeating **y luego… y luego…** instead of varying **primero, luego, después, más tarde, finalmente**!",
+     "who": "sol"
+    },
+    {
+     "id": "t5",
+     "start": 683.672,
+     "end": 692.227,
+     "cap": "**Señora Cruz:** Trap 5: conjugating after **antes de / después de**! Never **Después de ceno** — always infinitive **Después de cenar** and **Antes de acostarme**!",
+     "who": "cruz"
+    },
+    {
+     "id": "t6",
+     "start": 692.527,
+     "end": 706.564,
+     "cap": "**Sam:** Trap 6: boot changes in **nosotros** (**nos acostamos, volvemos, nos despertamos**), forgetting **salgo / hago**, and missing accents on **después, más tarde, os levantáis, dieciséis, veintidós**!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 707.464,
+   "end": 827.057,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 709.264,
+     "end": 714.448,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 714.748,
+     "end": 719.569,
+     "cap": "**Señora Cruz:** Question 1: Say 'We get up at seven' and 'I brush my teeth' — watch the body-part rule!",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 723.869,
+     "end": 728.648,
+     "cap": "**Señora Cruz:** **Nos levantamos a las siete.** And **Me lavo los dientes.** (**los**, not **mis**!)",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 728.948,
+     "end": 736.265,
+     "cap": "**Tilde:** Question 2: Answer **¿Qué hora es?** for 6:45, then **¿A qué hora te acuestas?** for 10:30 p.m.!",
+     "who": "tilde"
+    },
+    {
+     "id": "a2",
+     "start": 740.565,
+     "end": 747.904,
+     "cap": "**Tilde:** **Son las siete menos cuarto.** And **Me acuesto a las diez y media de la noche.** (**a las** + **de**!)",
+     "who": "tilde"
+    },
+    {
+     "id": "q3",
+     "start": 748.204,
+     "end": 754.092,
+     "cap": "**Sol:** Question 3: Translate 'I leave home at 7:15 and I walk to school' — GO gang and 'on foot'!",
+     "who": "sol"
+    },
+    {
+     "id": "a3",
+     "start": 758.392,
+     "end": 762.851,
+     "cap": "**Sol:** **Salgo de casa a las siete y cuarto y voy al colegio a pie.** (**salgo**, **al**, **a pie**!)",
+     "who": "sol"
+    },
+    {
+     "id": "q4",
+     "start": 763.151,
+     "end": 769.487,
+     "cap": "**Verbo:** Question 4: Translate 'After having dinner, I watch TV' and 'Before going to bed, I read'!",
+     "who": "verbo"
+    },
+    {
+     "id": "a4",
+     "start": 773.787,
+     "end": 779.184,
+     "cap": "**Verbo:** **Después de cenar, veo la tele.** And **Antes de acostarme, leo.** (Infinitive + glued **-me**!)",
+     "who": "verbo"
+    },
+    {
+     "id": "q5",
+     "start": 779.484,
+     "end": 785.052,
+     "cap": "**Señora Cruz:** Question 5: Translate 'My parents go to bed at eleven' — then give the **nosotros** form of **acostarse**!",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 789.352,
+     "end": 794.899,
+     "cap": "**Señora Cruz:** **Mis padres se acuestan a las once** (inside the boot!), and **nosotros nos acostamos** (outside — NO **ue**!)",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 795.199,
+     "end": 800.66,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Mi rutina diaria drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 800.96,
+     "end": 818.731,
+     "cap": "**Sam:** Take 2 for Madrid! **Me levanto a las seis y media y me lavo los dientes. Son las siete y cuarto y voy al colegio a pie. Después de cenar, hago los deberes. Mi hermano se acuesta a las diez, ¡y nosotros nos acostamos a las once!**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 819.031,
+     "end": 825.857,
+     "cap": "**Señora Cruz:** **¡Perfecto!** Every reflexive, clock time, infinitive, and boot verb fixed — hit upload, Sam! **¡Rutina perfecta!**",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 827.057
+}

@@ -5,6 +5,7 @@ import type { Topic } from "@/lib/types";
 import { useStore } from "@/lib/store";
 import { SHOW_TITLE, sitcomEpisodeFor } from "@/lib/sitcom";
 import { EpisodePlayer, formatDuration, useWatchedEpisodes } from "./EpisodePlayer";
+import { ClaudeSitcomCard } from "./ClaudeSitcomCard";
 
 export function WatchTab({
   topic,
@@ -26,19 +27,23 @@ export function WatchTab({
 
   if (!episode) {
     return (
-      <div className="card p-6 text-center">
-        <div className="text-4xl" aria-hidden>📺</div>
-        <h2 className="mt-2 text-xl font-extrabold">This episode is still in the edit suite</h2>
-        <p className="mx-auto mt-1 max-w-md text-ink-2">
-          The {SHOW_TITLE} episode for {topic.title} is being finished. Meanwhile, catch the other episodes in the Watch hub.
-        </p>
-        <Link href="/watch" className="btn btn-secondary mt-4">🍿 Watch hub</Link>
+      <div className="space-y-4">
+        <ClaudeSitcomCard topic={topic} />
+        <div className="card p-6 text-center">
+          <div className="text-4xl" aria-hidden>📺</div>
+          <h2 className="mt-2 text-xl font-extrabold">This episode is still in the edit suite</h2>
+          <p className="mx-auto mt-1 max-w-md text-ink-2">
+            The {SHOW_TITLE} episode for {topic.title} is being finished. Meanwhile, catch the other episodes in the Watch hub.
+          </p>
+          <Link href="/watch" className="btn btn-secondary mt-4">🍿 Watch hub</Link>
+        </div>
       </div>
     );
   }
 
   return (
     <div className="space-y-4">
+      <ClaudeSitcomCard topic={topic} />
       <div className="card flex items-start gap-3 p-4">
         <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#7c3aed] text-xl text-white" aria-hidden>
           📺

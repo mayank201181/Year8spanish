@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "El futuro inmediato — Going To…",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 79.529,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.125,
+     "cap": "Room S3, Marina Cove School, Singapore. Ten minutes before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "text",
+     "start": 6.425,
+     "end": 27.823,
+     "cap": "**Sam:** Hear my text for Lucía! **Este sábado voy jugar al tenis y voy a el cine. Mañana voy a me levantar tarde y mi hermano va a come churros. La próxima semana que viene va a ser calor, ¡pero la fiesta va a ser divertido! Estoy jugando al fútbol el domingo — ¿vaís a venir?**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 28.123,
+     "end": 34.757,
+     "cap": "**Tilde:** ¡Ay! You wrote **a el cine** instead of **al cine**, and slapped an illegal accent onto one-syllable **vais**!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 35.057,
+     "end": 43.804,
+     "cap": "**Verbo:** My cape is trembling! **Voy jugar** dropped **a**, **va a come** changed the second verb, and **voy a me levantar** trapped **me** inside!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 44.104,
+     "end": 53.576,
+     "cap": "**Sol:** Plus **próxima… que viene** doubled up, weather takes **hacer**, **la fiesta** needs **divertida**, and **estoy jugando** fails for tomorrow! Don't send!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 53.876,
+     "end": 61.641,
+     "cap": "**Señora Cruz:** Relax, Sam! Spanish builds its near future almost like English: **voy a jugar** = 'I'm going to play' — powered by one verb, **ir**!",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 61.941,
+     "end": 72.075,
+     "cap": "**Sam:** Five steps to rescue my text: **ir**, forming **ir + a + infinitive**, future time phrases, plans and predictions, and present vs future!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 72.375,
+     "end": 77.729,
+     "cap": "**¡NO ME DIGAS!** — Episode 12: El futuro inmediato — Going To…",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "ir",
+   "title": "The verb ir: voy, vas, va…",
+   "short": "The verb ir",
+   "card": true,
+   "start": 79.529,
+   "end": 169.085,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 81.329,
+     "end": 90.417,
+     "cap": "**Señora Cruz:** Spot the rule! **Voy al parque. ¿Vas a la playa? Mi hermana va al centro comercial. Vamos a la piscina.** All four come from **ir** (to go)!",
+     "who": "cruz"
+    },
+    {
+     "id": "table",
+     "start": 90.717,
+     "end": 104.733,
+     "cap": "**Verbo:** **Ir** is an **irregular verb** (stitching Latin **ire** and **vadere**): **voy, vas, va, vamos, vais, van**! Remember **VOY-age** (**soy, doy, estoy**) and **¡Vamos!** (let's go!).",
+     "who": "verbo"
+    },
+    {
+     "id": "vais",
+     "start": 105.033,
+     "end": 117.087,
+     "cap": "**Tilde:** Apart from **voy**, it uses **v-** plus **-ar** endings: **vas, va, vamos, vais, van**. And **vais** has **NO accent** — one syllable, unlike **habláis**!",
+     "who": "tilde"
+    },
+    {
+     "id": "contraction",
+     "start": 117.387,
+     "end": 132.384,
+     "cap": "**Tilde:** After **ir**, add **a** ('to')! A **contraction** squashes **a + el = al** (**al parque, al cine**). **a la, a los, a las** stay separate — and towns, countries, or **casa** take no article!",
+     "who": "tilde"
+    },
+    {
+     "id": "adonde",
+     "start": 132.684,
+     "end": 141.217,
+     "cap": "**Señora Cruz:** Ask where someone is going with **¿Adónde?** (or **¿A dónde?**, movement): **¿Adónde vas? — Voy a la piscina.** Compare **¿Dónde?** (location): **¿Dónde estás? — Estoy en casa.**",
+     "who": "cruz"
+    },
+    {
+     "id": "transport",
+     "start": 141.517,
+     "end": 153.421,
+     "cap": "**Sol:** Transport takes **en**: **en autobús, en metro, en coche, en tren, en bici** (Singapore MRT = **el metro**: **Voy al colegio en metro.**) — but on foot is **a pie** (or **andando**)!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 153.721,
+     "end": 168.185,
+     "cap": "**Señora Cruz:** Worked practice! **Mis padres van al mercado los sábados.** 'We go to the beach' → **Vamos a la playa.** Movement → **¿Adónde va tu hermano los viernes? Va al club de ajedrez.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "formula",
+   "title": "Forming ir + a + infinitive",
+   "short": "ir + a + inf.",
+   "card": true,
+   "start": 169.085,
+   "end": 279.997,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 170.885,
+     "end": 183.216,
+     "cap": "**Sam:** Compare **Voy al cine** with **Voy a ver una película**! A place after **a** is present movement; an **infinitive** (base dictionary verb) builds the near future: **Vas a comer churros!**",
+     "who": "sam"
+    },
+    {
+     "id": "rocket",
+     "start": 183.516,
+     "end": 197.831,
+     "cap": "**Verbo:** Launch the 3-part formula — **ir + a + infinitive**! Like a rocket or future train: ONLY **ir** changes for who; **a** NEVER vanishes; the **infinitive** NEVER changes!",
+     "who": "verbo"
+    },
+    {
+     "id": "sixpersons",
+     "start": 198.131,
+     "end": 211.357,
+     "cap": "**Señora Cruz:** All six! **Voy a jugar al tenis, vas a comer churros, va a salir, vamos a ver una película, vais a hacer los deberes, van a ir a la playa.** Even **Voy a ir** ('going to go') is normal!",
+     "who": "cruz"
+    },
+    {
+     "id": "negq",
+     "start": 211.657,
+     "end": 224.116,
+     "cap": "**Señora Cruz:** Put **no** right before **ir**: **No voy a salir esta noche.** **Mis primos no van a venir.** Questions add **¿…?** — **¿Vas a venir?**, **¿Adónde vais a ir?**, **¿Con quién vas a ir?**",
+     "who": "cruz"
+    },
+    {
+     "id": "hacertrap",
+     "start": 224.416,
+     "end": 234.485,
+     "cap": "**Tilde:** Watch **¿Qué vas a hacer el sábado?** — **hacer** just means 'do'! Replace it with the real verb: **Voy a nadar.** ✓ NEVER **Voy a hacer nadar.** ✗",
+     "who": "tilde"
+    },
+    {
+     "id": "reflexives",
+     "start": 234.785,
+     "end": 249.377,
+     "cap": "**Verbo:** A **reflexive verb** is an action done to yourself, like **levantarse** (get yourself up). Its pronoun (**me, te, se, nos, os, se**) has TWO parking spots: **me voy a levantar** OR **voy a levantarme**!",
+     "who": "verbo"
+    },
+    {
+     "id": "reftraps",
+     "start": 249.677,
+     "end": 264.696,
+     "cap": "**Verbo:** Three reflexive rules! Match the subject (**voy a levantarme**, NOT **levantarse**); NEVER in the middle (**voy a me levantar** ✗); NEVER twice (**me voy a levantarme** ✗). Negative: **No me voy a acostar tarde.**",
+     "who": "verbo"
+    },
+    {
+     "id": "worked",
+     "start": 264.996,
+     "end": 279.097,
+     "cap": "**Señora Cruz:** Worked answers! **Mis amigos van a jugar al baloncesto.** **Mañana me voy a levantar temprano** (= **voy a levantarme**); **Se va a duchar** (= **Va a ducharse**). **No voy a salir. Voy a leer.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "time",
+   "title": "Future time phrases",
+   "short": "Time phrases",
+   "card": true,
+   "start": 279.997,
+   "end": 373.607,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 281.797,
+     "end": 295.067,
+     "cap": "**Sol:** Suppose **hoy es lunes**! Line up the future: **esta tarde / noche** → **mañana** → **pasado mañana** ('past tomorrow'!) → **este fin de semana** → **la semana que viene** ('that is coming') → **el año que viene**!",
+     "who": "sol"
+    },
+    {
+     "id": "vocab",
+     "start": 295.367,
+     "end": 306.887,
+     "cap": "**Sol:** More future starters! **mañana por la mañana** (tomorrow morning — two meanings!), **dentro de dos días** (in two days' time), **luego / más tarde** (later), **en el futuro**, and **en las vacaciones**!",
+     "who": "sol"
+    },
+    {
+     "id": "patterns",
+     "start": 307.187,
+     "end": 320.243,
+     "cap": "**Señora Cruz:** Three patterns! 1) **este / esta** agrees (**este fin de semana**, **esta tarde**). 2) **… que viene** goes AFTER and NEVER changes (**la semana que viene**). 3) **próximo / próxima** goes BEFORE and AGREES (**la próxima semana**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "mixtrap",
+     "start": 320.543,
+     "end": 331.423,
+     "cap": "**Tilde:** Pick ONE pattern for 'next'! Write **la próxima semana** OR **la semana que viene** ✓ — NEVER mix them into **la próxima semana que viene** ✗, and agree **la próxima**!",
+     "who": "tilde"
+    },
+    {
+     "id": "days",
+     "start": 331.723,
+     "end": 345.035,
+     "cap": "**Verbo:** No word for 'on' with days! **El sábado** (singular) = one coming Saturday; **los sábados** (plural) = every Saturday (habit!). Start with your time phrase: **Pasado mañana vamos a visitar el museo.**",
+     "who": "verbo"
+    },
+    {
+     "id": "singapore",
+     "start": 345.335,
+     "end": 359.073,
+     "cap": "**Sol:** Singapore examples! **Esta noche va a llover mucho.** **En las vacaciones de junio voy a ir a Malasia con mi familia.** **El año que viene mi hermano va a empezar la secundaria.**",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 359.373,
+     "end": 372.707,
+     "cap": "**Señora Cruz:** Worked practice! **El sábado que viene vamos a ir a la piscina** (= **El próximo sábado…**). **Mañana voy a jugar al fútbol.** Next summer → **el verano que viene** / **el próximo verano**.",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "plans",
+   "title": "Plans, invitations and predictions",
+   "short": "Plans & chat",
+   "card": true,
+   "start": 373.607,
+   "end": 477.84,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 375.407,
+     "end": 390.105,
+     "cap": "**Sol:** Lucía and Diego's chat! **¿Quieres ir al cine?** — **Lo siento, no puedo. Voy a visitar a mis abuelos.** — **¿Te apetece el domingo?** — **¡Vale! ¿A qué hora quedamos?** — **Va a ser genial.** — **¡Va a llover!**",
+     "who": "sol"
+    },
+    {
+     "id": "chain",
+     "start": 390.405,
+     "end": 403.163,
+     "cap": "**Señora Cruz:** Chain plans with **primero, luego, después, más tarde, por la mañana / tarde / noche, finalmente**! Like: **Este sábado va a ser genial. Por la mañana voy a jugar al bádminton; por la noche ¡voy a descansar!**",
+     "who": "cruz"
+    },
+    {
+     "id": "invite",
+     "start": 403.463,
+     "end": 417.969,
+     "cap": "**Sam:** Five invitations! **¿Quieres ir al cine?** and **¿Te apetece ir a la playa?** ('Do you fancy…?') take an **infinitive**! Also **¿Vamos a la piscina?**, **¿Por qué no vamos al parque?**, **¿Vas a venir a mi fiesta?**",
+     "who": "sam"
+    },
+    {
+     "id": "reply",
+     "start": 418.269,
+     "end": 431.987,
+     "cap": "**Señora Cruz:** Accept: **¡Sí, claro!**, **Vale / De acuerdo**, **¡Qué buena idea!**, **Me encantaría.** Refuse: **Lo siento, no puedo porque tengo que estudiar / voy a visitar a mis abuelos** (personal **a**!). Arrange: **¿A qué hora / Dónde quedamos?**",
+     "who": "cruz"
+    },
+    {
+     "id": "weather",
+     "start": 432.287,
+     "end": 444.873,
+     "cap": "**Sol:** Predictions use **va a** for things you see coming! **Va a llover**, **Va a hacer calor / frío / sol / viento**, **Va a nevar**, **Va a haber una tormenta** (**hay** → **va a haber**). Keep **hacer**: NEVER **va a ser calor**!",
+     "who": "sol"
+    },
+    {
+     "id": "opinions",
+     "start": 445.173,
+     "end": 462.645,
+     "cap": "**Verbo:** Opinions: **va a ser** + **agreeing adjective** + **porque**! **El partido va a ser emocionante**, **la excursión divertida**, **los exámenes difíciles**. **Va a ser genial porque voy a ver a mis primos.** **¡Va a ser guay!**",
+     "who": "verbo"
+    },
+    {
+     "id": "worked",
+     "start": 462.945,
+     "end": 476.94,
+     "cap": "**Señora Cruz:** Worked practice! **¿Quieres ir a la playa el domingo? — Lo siento, no puedo porque tengo que estudiar.** **Mañana va a llover.** **La excursión va a ser divertida.** **La fiesta va a ser genial!**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "tenses",
+   "title": "Present vs future: time frames",
+   "short": "Present vs future",
+   "card": true,
+   "start": 477.84,
+   "end": 581.561,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 479.64,
+     "end": 493.869,
+     "cap": "**Sam:** Four tricky sentences! **Los sábados juego al tenis.** **Este sábado voy a jugar al tenis.** **Voy al club de tenis.** **Mañana juego un partido.** Which are habits and which are future plans?",
+     "who": "sam"
+    },
+    {
+     "id": "signpost",
+     "start": 494.169,
+     "end": 506.607,
+     "cap": "**Señora Cruz:** Check TWO clues for the **time frame** (now vs later): the **verb** AND the **time phrase**! **Los sábados** (**normalmente, todos los días**) = present habit! **Este sábado** (**mañana, la semana que viene**) = near future!",
+     "who": "cruz"
+    },
+    {
+     "id": "convert1",
+     "start": 506.907,
+     "end": 522.843,
+     "cap": "**Verbo:** Present → near future in 4 steps! 1) Find the infinitive (**juego** → **jugar**; **me acuesto** → **acostarse**, NO stem change!). 2) Same person of **ir**. 3) Add **a + infinitive**. 4) Swap time phrase: **Normalmente juego al fútbol** → **Mañana voy a jugar al fútbol.**",
+     "who": "verbo"
+    },
+    {
+     "id": "convert2",
+     "start": 523.143,
+     "end": 539.463,
+     "cap": "**Verbo:** Reverse it — near future → present! Drop **ir a** and conjugate the infinitive: **vamos a ver** → **vemos**; **va a salir** → **sale**; **se van a acostar** → **se acuestan**; **Mañana vamos a ir al parque** → **Normalmente vamos al parque.**",
+     "who": "verbo"
+    },
+    {
+     "id": "trapplace",
+     "start": 539.763,
+     "end": 552.584,
+     "cap": "**Tilde:** Two traps! **Voy al cine** is **ir a + place** (present!) — near future is **Voy a ir al cine.** And **Mañana juego al tenis** is natural Spanish, but exams asking for near future need **ir a + infinitive**!",
+     "who": "tilde"
+    },
+    {
+     "id": "traping",
+     "start": 552.884,
+     "end": 564.084,
+     "cap": "**Sol:** Trap three — the English **'-ing' trap**! 'I'm playing tennis tomorrow' is NEVER **estoy jugando al tenis mañana** ✗! Say **Mañana voy a jugar al tenis** (or **Mañana juego al tenis**) ✓!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 564.384,
+     "end": 580.661,
+     "cap": "**Señora Cruz:** Worked conversions! **Los sábados mi hermano hace natación** → **Este sábado mi hermano va a hacer natación.** **Normalmente me acuesto a las diez** → **Esta noche me voy a acostar a las diez.** **Voy a la piscina** = present; **Hana va a nadar** → **Hana nada.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 581.561,
+   "end": 664.057,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 583.361,
+     "end": 587.756,
+     "cap": "**Señora Cruz:** Before the bell — four memory hooks and six exam traps that protect easy marks!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 588.056,
+     "end": 601.005,
+     "cap": "**Sol:** Four hooks! 1) **The future train**: **ir** changes; **a** and infinitive stay! 2) **VOY-age** (**soy, doy, estoy**). 3) **No 'a el' allowed** (**a + el = al**). 4) **Past tomorrow** (**pasado mañana** = day after tomorrow)!",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 601.305,
+     "end": 609.561,
+     "cap": "**Tilde:** Trap 1: writing **vaís** or **váis** instead of accent-free **vais** — or wrong person: **mis amigos van a…**, NEVER **mis amigos va a…**!",
+     "who": "tilde"
+    },
+    {
+     "id": "t2",
+     "start": 609.861,
+     "end": 619.973,
+     "cap": "**Verbo:** Trap 2: dropping **a** (**vamos ver** ✗ → **vamos a ver** ✓) — or conjugating the second verb (**va a come** ✗ → **va a comer** ✓)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t3",
+     "start": 620.273,
+     "end": 628.593,
+     "cap": "**Señora Cruz:** Trap 3: **voy a el parque** ✗ → **voy al parque** ✓ — and answering **¿Qué vas a hacer?** with **Voy a hacer nadar** ✗ instead of **Voy a nadar** ✓!",
+     "who": "cruz"
+    },
+    {
+     "id": "t4",
+     "start": 628.893,
+     "end": 638.131,
+     "cap": "**Verbo:** Trap 4: reflexive errors! Match the subject (**voy a levantarme**, NOT **levantarse**), NEVER in the middle (**voy a me levantar** ✗), NEVER twice (**me voy a levantarme** ✗)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t5",
+     "start": 638.431,
+     "end": 649.865,
+     "cap": "**Sol:** Trap 5: agreement! Pick **la próxima semana** OR **la semana que viene** (NEVER mix them!), keep **va a hacer calor**, and agree adjectives (**la fiesta va a ser divertida**)!",
+     "who": "sol"
+    },
+    {
+     "id": "t6",
+     "start": 650.165,
+     "end": 663.157,
+     "cap": "**Sam:** Trap 6: time frames! **Voy al cine** is present (near future = **Voy a ir al cine**); NEVER **estoy jugando mañana**; for future tasks, always show **ir a + infinitive**!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 664.057,
+   "end": 811.64,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 665.857,
+     "end": 671.041,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 671.341,
+     "end": 678.104,
+     "cap": "**Señora Cruz:** Question 1: Translate 'My parents go to the market on Saturdays' — and does **vais** in **¿Vais al cine?** have an accent?",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 682.404,
+     "end": 690.596,
+     "cap": "**Señora Cruz:** **Mis padres van al mercado los sábados.** (**van** + **a + el = al**), and **vais** has **NO accent** (one syllable)!",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 690.896,
+     "end": 699.451,
+     "cap": "**Verbo:** Question 2: Say 'Tomorrow I'm going to get up early' (**levantarse**, **temprano**) in BOTH correct positions!",
+     "who": "verbo"
+    },
+    {
+     "id": "a2",
+     "start": 703.751,
+     "end": 712.583,
+     "cap": "**Verbo:** **Mañana me voy a levantar temprano.** OR **Mañana voy a levantarme temprano.** (Pronoun **me** before **ir** or glued on!)",
+     "who": "verbo"
+    },
+    {
+     "id": "q3",
+     "start": 712.883,
+     "end": 719.667,
+     "cap": "**Tilde:** Question 3: Give TWO ways to say 'next week' (**la semana**) — and what does **pasado mañana** mean?",
+     "who": "tilde"
+    },
+    {
+     "id": "a3",
+     "start": 723.967,
+     "end": 732.543,
+     "cap": "**Tilde:** **la semana que viene** OR **la próxima semana** (never mix them!), and **pasado mañana** = **the day after tomorrow**!",
+     "who": "tilde"
+    },
+    {
+     "id": "q4",
+     "start": 732.843,
+     "end": 740.437,
+     "cap": "**Sol:** Question 4: Translate 'Tomorrow it's going to be hot and the party is going to be fun' (**la fiesta**, **divertido**)!",
+     "who": "sol"
+    },
+    {
+     "id": "a4",
+     "start": 744.737,
+     "end": 752.737,
+     "cap": "**Sol:** **Mañana va a hacer calor y la fiesta va a ser divertida.** (Keep **hacer** for weather; **divertida** agrees with **la fiesta**!)",
+     "who": "sol"
+    },
+    {
+     "id": "q5",
+     "start": 753.037,
+     "end": 762.296,
+     "cap": "**Señora Cruz:** Question 5: Is **Voy al cine** present or near future — and convert **Los sábados mi hermano hace natación** using **este sábado**!",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 766.596,
+     "end": 775.151,
+     "cap": "**Señora Cruz:** **Voy al cine** is **present** (near future = **Voy a ir al cine**). And: **Este sábado mi hermano va a hacer natación.**",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 775.451,
+     "end": 781.509,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and El futuro inmediato drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 781.809,
+     "end": 803.1,
+     "cap": "**Sam:** Take two for Lucía! **Este sábado voy a jugar al tenis y voy a ir al cine. Mañana voy a levantarme temprano y mi hermano va a comer churros. La semana que viene va a hacer calor, ¡pero la fiesta va a ser divertida! El domingo voy a jugar al fútbol — ¿vais a venir?**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 803.4,
+     "end": 810.44,
+     "cap": "**Señora Cruz:** **¡Vamos! ¡Perfecto!** Four future disasters fixed — press send, Sam! Lucía is going to love it: **¡Va a ser genial!**",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 811.64
+}

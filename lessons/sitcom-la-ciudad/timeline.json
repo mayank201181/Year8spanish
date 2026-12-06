@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "En mi ciudad — Places in Town",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 75.476,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.125,
+     "cap": "Room S3, Marina Cove School, Singapore. Ten minutes before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "tour",
+     "start": 6.425,
+     "end": 26.692,
+     "cap": "**Sam:** Hear my town tour! **En mi ciudad han muchas tiendas y no hay un cine. La librería está cerca la playa, al lado de el comercial centro. El museo es enfrente del parque — gira todo derecho a la primero calle. En la piscina se puede nado — está cinco minutos en pie!**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 26.992,
+     "end": 35.504,
+     "cap": "**Tilde:** ¡Ay! **La librería** is a **bookshop**, not **la biblioteca**! You dropped **de**, unsquashed **de el**, and flipped **centro comercial**!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 35.804,
+     "end": 44.06,
+     "cap": "**Verbo:** My cape is trembling! **Hay** NEVER becomes **han**, location NEVER uses **es**, and **se puede nado** clashes two verbs!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 44.36,
+     "end": 53.085,
+     "cap": "**Sol:** Plus **no hay un cine** kept **un**, **todo derecho** means straight on, **primero calle** missed agreement, and walking is **a cinco minutos a pie**!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 53.385,
+     "end": 60.724,
+     "cap": "**Señora Cruz:** Relax, Sam! Today you'll name places in town, say what there is, ask the way, locate places, and say what you can do there.",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 61.024,
+     "end": 68.619,
+     "cap": "**Sam:** Five steps to rescue my tour: places in town, **hay**, directions, location and distance, and **se puede**!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 68.919,
+     "end": 73.676,
+     "cap": "**¡NO ME DIGAS!** — Episode 9: En mi ciudad — Places in Town.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "places",
+   "title": "Places in town",
+   "short": "Places in town",
+   "card": true,
+   "start": 75.476,
+   "end": 181.096,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 77.276,
+     "end": 91.505,
+     "cap": "**Señora Cruz:** Guess **el museo, el hospital, el teatro, el estadio, el restaurante, la catedral** — easy **cognates** (same Latin or Greek root!). Harder: **el ayuntamiento, la biblioteca, el polideportivo, la librería**.",
+     "who": "cruz"
+    },
+    {
+     "id": "falsefriend",
+     "start": 91.805,
+     "end": 104.733,
+     "cap": "**Tilde:** **La librería** is a **false friend** (a look-alike with a different meaning) — it's a **bookshop**! Library is **la biblioteca**. Hook: buy a **libro** at the **librería**; borrow at the **Bibl-ioteca**!",
+     "who": "tilde"
+    },
+    {
+     "id": "townlist",
+     "start": 105.033,
+     "end": 122.505,
+     "cap": "**Sol:** Learn every place with its **article** (**el/la**, showing gender): **el ayuntamiento** (town hall), **el polideportivo** (sports centre), **la piscina, el mercado, la iglesia, el parque, el cine, el castillo, la playa, la plaza mayor, el banco, las tiendas, la estación de tren / autobuses**!",
+     "who": "sol"
+    },
+    {
+     "id": "gender",
+     "start": 122.805,
+     "end": 138.357,
+     "cap": "**Tilde:** Gender detective! **-o → el** (**el castillo**); **-a → la** (**la playa**); **-ción → la** ALWAYS (**la estación**). Learn **-e** and consonants (**el cine, el hospital, la catedral**), plus rebel **el mapa**!",
+     "who": "tilde"
+    },
+    {
+     "id": "twoword",
+     "start": 138.657,
+     "end": 153.996,
+     "cap": "**Verbo:** Two-word places! The **first noun** sets gender: **la estación de autobuses** is feminine (it's a station!). Adjectives come **AFTER**: **el centro comercial, la plaza mayor** — NEVER **comercial centro**!",
+     "who": "verbo"
+    },
+    {
+     "id": "tricky",
+     "start": 154.296,
+     "end": 167.011,
+     "cap": "**Sol:** Double meanings! **El banco** = bank AND bench (**Hay un banco en el parque**). **El campo** = countryside AND pitch (**el campo de fútbol**). In Singapore: **la estación de metro** and **el centro comercial**!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 167.311,
+     "end": 180.196,
+     "cap": "**Señora Cruz:** Worked check! **la estación, el castillo, la playa, el hospital, la biblioteca, el cine, el polideportivo** — plus **la plaza mayor y el centro comercial**, and **la estación de autobuses**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "hay",
+   "title": "Hay un, una, unos, unas…",
+   "short": "Hay & Plurals",
+   "card": true,
+   "start": 181.096,
+   "end": 277.799,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 182.896,
+     "end": 192.005,
+     "cap": "**Sam:** Compare **hay un parque**, **hay dos parques**, **hay una piscina y unas tiendas**, and **no hay cine**. Wait — **hay** NEVER changes!",
+     "who": "sam"
+    },
+    {
+     "id": "agree",
+     "start": 192.305,
+     "end": 209.159,
+     "cap": "**Verbo:** **Hay** (sounds like 'eye') is an **impersonal verb** — nobody acts, it just states 'there is / there are'! NEVER **han**! Agree the word after it: **un/una, unos/unas, muchos/muchas, varios/varias**, numbers, or **mucho tráfico**. Never **muy tiendas**!",
+     "who": "verbo"
+    },
+    {
+     "id": "nohay",
+     "start": 209.459,
+     "end": 222.6,
+     "cap": "**Tilde:** Negative **no hay** drops the article: **No hay cine** ✓, NEVER **No hay un cine** ✗! **No hay playa, pero hay una piscina.** Stretch ('not a single'): **No hay ningún museo / ninguna piscina** (always singular)!",
+     "who": "tilde"
+    },
+    {
+     "id": "asking",
+     "start": 222.9,
+     "end": 234.356,
+     "cap": "**Sol:** Ask **¿Hay un banco por aquí?** or **¿Hay una farmacia cerca?** Reply **Sí, hay uno en la plaza**, **Sí, hay una al lado del cine**, or **No, no hay.** Alone, **un** becomes **uno** — NEVER **hay un**!",
+     "who": "sol"
+    },
+    {
+     "id": "plurals",
+     "start": 234.656,
+     "end": 253.451,
+     "cap": "**Tilde:** Plurals! Vowel + **-s** (**parques**); consonant + **-es** (**hospitales**); **-z → -ces** (**luces**). Accents drop: **estación → estaciones**, **autobús → autobuses** (natural stress!). **Los centros comerciales** (both) vs **las estaciones de tren** (first only)!",
+     "who": "tilde"
+    },
+    {
+     "id": "hayesta",
+     "start": 253.751,
+     "end": 265.335,
+     "cap": "**Verbo:** **Hay** vs **está**! **Hay** introduces something NEW (**Hay un banco en la plaza**). **Está** locates a known thing (**El banco está en la plaza**). NEVER **hay el banco**!",
+     "who": "verbo"
+    },
+    {
+     "id": "worked",
+     "start": 265.635,
+     "end": 276.899,
+     "cap": "**Señora Cruz:** Worked check! **En mi ciudad hay muchas tiendas, pero no hay cine.** **Hay unos parques.** Plurals: **las estaciones de tren**, **los centros comerciales**, **Hay dos hospitales**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "directions",
+   "title": "Directions: ¿Por dónde se va…?",
+   "short": "Directions",
+   "card": true,
+   "start": 277.799,
+   "end": 400.657,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 279.599,
+     "end": 293.551,
+     "cap": "**Sol:** Start at **Estás aquí** facing up **calle Mayor**! **Sigue todo recto y toma la primera calle a la derecha. El cine está a la izquierda.** Turn right and your LEFT hand points UP — directions use the **walker's** view!",
+     "who": "sol"
+    },
+    {
+     "id": "ask",
+     "start": 293.851,
+     "end": 306.288,
+     "cap": "**Señora Cruz:** Ask politely: **Perdona** (friend) or **Perdone** (adult), then **¿Dónde está el museo?**, **¿Hay un banco por aquí?**, or **¿Por dónde se va al museo / a la playa?** (impersonal **se**: 'Which way does one go?').",
+     "who": "cruz"
+    },
+    {
+     "id": "commands",
+     "start": 306.588,
+     "end": 326.684,
+     "cap": "**Verbo:** **Commands** (instructions) for a friend (**tú**): **sigue todo recto**, **gira / tuerce a la derecha / izquierda**, **toma la primera calle**, **cruza la plaza / el puente**, **sube / baja**, **hasta**, **al final de la calle**. Hook: **Derecha = direct = right** — careful, **todo derecho** = straight on!",
+     "who": "verbo"
+    },
+    {
+     "id": "ordinals",
+     "start": 326.984,
+     "end": 341.405,
+     "cap": "**Tilde:** **Ordinal numbers** (1st, 2nd, 3rd…) agree! Feminine **calle**: **la primera (1.ª), segunda (2.ª), tercera (3.ª), cuarta, quinta**. Drop **-o** before masculine singular nouns: **el primer semáforo, el tercer piso**!",
+     "who": "tilde"
+    },
+    {
+     "id": "usted",
+     "start": 341.705,
+     "end": 357.961,
+     "cap": "**Verbo:** **tú** vs polite **usted** (adults you don't know)! **tú** command = **él/ella** present (**toma, gira, cruza, sigue**). Hook: **Polite = opposite vowel!** **-ar → -e** (**tome, gire, cruce**); **-er/-ir → -a** (**siga, tuerza, suba**)!",
+     "who": "verbo"
+    },
+    {
+     "id": "route1",
+     "start": 358.261,
+     "end": 372.939,
+     "cap": "**Señora Cruz:** Map route 1! **¿Por dónde se va a la biblioteca? — Sigue todo recto y toma la segunda calle a la izquierda. La biblioteca está a la derecha.** Take **tercera calle a la derecha**: **el parque** is on your right!",
+     "who": "cruz"
+    },
+    {
+     "id": "route2",
+     "start": 373.239,
+     "end": 385.249,
+     "cap": "**Señora Cruz:** Polite **usted** route! **—Perdone, ¿por dónde se va al ayuntamiento? —Siga todo recto hasta el final de la calle y cruce la plaza. El ayuntamiento está enfrente.**",
+     "who": "cruz"
+    },
+    {
+     "id": "realworld",
+     "start": 385.549,
+     "end": 399.757,
+     "cap": "**Sol:** Lost near Madrid's Puerta del Sol? Ask **Perdone, ¿por dónde se va a la Plaza Mayor?** Try Spanish phone maps in Singapore — and in Latin America, hear **dobla** and **una cuadra** (block; Spain says **una manzana**)!",
+     "who": "sol"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where is it? Location & distance",
+   "short": "Location & al/del",
+   "card": true,
+   "start": 400.657,
+   "end": 506.64,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 402.457,
+     "end": 417.924,
+     "cap": "**Tilde:** Compare **Voy al parque** with **Voy a la playa**, and **al lado del museo** with **de la biblioteca**! Spanish has ONLY TWO **contractions** (two words squashed into one): **a + el = al**, **de + el = del**. Hook: **Only EL gets squashed!**",
+     "who": "tilde"
+    },
+    {
+     "id": "estar",
+     "start": 418.224,
+     "end": 432.667,
+     "cap": "**Verbo:** Location ALWAYS uses **estar** (Latin **stare**, 'to stand'): **estoy, estás, está, estamos, estáis, están**. **El museo está en el centro.** **Las tiendas están en la plaza mayor.** NEVER **es**!",
+     "who": "verbo"
+    },
+    {
+     "id": "phrases",
+     "start": 432.967,
+     "end": 447.324,
+     "cap": "**Sol:** Location phrases: **cerca de, lejos de, al lado de, enfrente de, delante de, detrás de, a la derecha / izquierda de, en la esquina**, and **entre … y …** (NO **de**!). Alone, drop **de**: **Está cerca. Está muy lejos.**",
+     "who": "sol"
+    },
+    {
+     "id": "street",
+     "start": 447.624,
+     "end": 460.531,
+     "cap": "**Señora Cruz:** Street diagram! **El museo está entre el banco y la biblioteca.** **El banco está al lado del museo.** **La biblioteca está en la esquina.** **El parque está enfrente del museo**!",
+     "who": "cruz"
+    },
+    {
+     "id": "distance",
+     "start": 460.831,
+     "end": 476.02,
+     "cap": "**Tilde:** How far? Ask **¿Está lejos?** or **¿A qué distancia está?** ALWAYS put **a** first: **Está a cinco minutos a pie** (or **andando**). Vehicles use **en**: **a diez minutos en coche / autobús / metro / bici**, or **a dos kilómetros**!",
+     "who": "tilde"
+    },
+    {
+     "id": "ir",
+     "start": 476.32,
+     "end": 491.36,
+     "cap": "**Verbo:** Irregular **ir** ('to go') + **a**: **voy, vas, va, vamos, vais, van**! Ask **¿Adónde vas?** Say **Voy al cine**, **Vamos al centro comercial**, **Mis padres van al mercado**, or past: **Ayer fui al museo!**",
+     "who": "verbo"
+    },
+    {
+     "id": "worked",
+     "start": 491.66,
+     "end": 505.74,
+     "cap": "**Señora Cruz:** Worked check! **La playa está a diez minutos en autobús.** **Está a cinco minutos a pie.** Contractions: **Voy al polideportivo y después a la piscina, que está cerca del estadio** — and **cerca del centro comercial**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "activities",
+   "title": "Se puede… What you can do in town",
+   "short": "Se puede…",
+   "card": true,
+   "start": 506.64,
+   "end": 628.068,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 508.44,
+     "end": 525.677,
+     "cap": "**Sam:** **En la playa se puede nadar.** **En el centro comercial se puede ir de compras.** **En el museo no se puede comer.** **Se puede** = 'you can' (anyone!), plus an **infinitive** (basic **-ar / -er / -ir** verb) — the **two-verb rule**!",
+     "who": "sam"
+    },
+    {
+     "id": "cards1",
+     "start": 525.977,
+     "end": 541.423,
+     "cap": "**Sol:** Activity cards! **Piscina → nadar**; **centro comercial → ir de compras**; **polideportivo → jugar al baloncesto / hacer deporte**; **cine → ver una película**; **parque → pasear / montar en bici**; **playa → tomar el sol**!",
+     "who": "sol"
+    },
+    {
+     "id": "cards2",
+     "start": 541.723,
+     "end": 558.043,
+     "cap": "**Sol:** More! **Biblioteca → leer, estudiar, sacar un libro**; **museo → ver arte**; **estadio → ver un partido**; **teatro → ver una obra**; **mercado → comprar fruta**; **castillo → aprender historia**; **restaurante → comer paella**; **banco → sacar dinero**!",
+     "who": "sol"
+    },
+    {
+     "id": "exam",
+     "start": 558.343,
+     "end": 578.801,
+     "cap": "**Señora Cruz:** Examiner gold! Link **hay** and **se puede** with **donde**: **En mi ciudad hay un polideportivo donde se puede jugar al baloncesto.** Singapore model: **Vivo cerca de la estación de metro. Hay un centro comercial enorme donde se puede comer y ver una película. Está a cinco minutos a pie.**",
+     "who": "cruz"
+    },
+    {
+     "id": "poder",
+     "start": 579.101,
+     "end": 598.536,
+     "cap": "**Verbo:** General **se puede** vs personal **poder** — an **o→ue boot verb** (vowel shifts inside the boot, NOT **nosotros/vosotros**): **puedo, puedes, puede, podemos, podéis, pueden**! **En Singapur puedo ir al colegio en metro.** **¿Podemos ir a la playa?**",
+     "who": "verbo"
+    },
+    {
+     "id": "recommend",
+     "start": 598.836,
+     "end": 613.151,
+     "cap": "**Sol:** Recommend! **Te recomiendo el museo.** **Te recomiendo visitar el castillo porque es muy histórico y desde allí se puede ver toda la ciudad.** **Si te gusta el arte, puedes visitar el museo.** Strong tip: **Hay que ver la catedral!**",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 613.451,
+     "end": 627.168,
+     "cap": "**Señora Cruz:** Negatives & signs! **No** goes first: **En la biblioteca no se puede comer.** **No se puede nadar.** Signs: **Prohibido fumar**, **Prohibido bañarse**. Park bike ride → **En el parque se puede montar en bici**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 628.068,
+   "end": 710.5,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 629.868,
+     "end": 635.095,
+     "cap": "**Señora Cruz:** Before the bell — four memory hooks and six exam traps that save easy marks on **En mi ciudad**!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 635.395,
+     "end": 651.373,
+     "cap": "**Sol:** Four hooks! 1) **Derecha = direct = right** (**todo derecho** = straight on!). 2) **Only EL gets squashed** (**al, del**). 3) **Buy a libro at the librería; borrow at the Bibl-ioteca.** 4) **Polite = opposite vowel** (**tome, gire, cruce, siga**)!",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 651.673,
+     "end": 660.164,
+     "cap": "**Tilde:** Trap 1: **comercial centro** ✗ → **centro comercial** ✓ — and **la librería** ✗ (bookshop!) → **la biblioteca** ✓!",
+     "who": "tilde"
+    },
+    {
+     "id": "t2",
+     "start": 660.464,
+     "end": 670.491,
+     "cap": "**Tilde:** Trap 2: missing accents on **estación, autobús** — AND stray accents on their plurals! Write **estaciones, autobuses** with NO accent!",
+     "who": "tilde"
+    },
+    {
+     "id": "t3",
+     "start": 670.791,
+     "end": 679.943,
+     "cap": "**Verbo:** Trap 3: **han muchas tiendas**, **muy tiendas**, or **no hay un cine**! Use **hay muchas tiendas** and drop the article → **No hay cine**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t4",
+     "start": 680.243,
+     "end": 690.291,
+     "cap": "**Tilde:** Trap 4: **a el / de el** → **al / del** — AND forgetting **de** after **cerca, lejos, al lado, enfrente** (**cerca de la playa**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "t5",
+     "start": 690.591,
+     "end": 698.399,
+     "cap": "**Señora Cruz:** Trap 5: **la playa es cerca** ✗ → **está cerca** ✓ — AND **está cinco minutos** ✗ → **está a cinco minutos a pie** ✓!",
+     "who": "cruz"
+    },
+    {
+     "id": "t6",
+     "start": 698.699,
+     "end": 709.6,
+     "cap": "**Sam:** Trap 6: mixing **todo derecho** (straight on) with **a la derecha** (right), **la primero calle** → **primera**, and **se puede nada** ✗ → **se puede nadar** ✓!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 710.5,
+   "end": 837.453,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 712.3,
+     "end": 717.484,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 717.784,
+     "end": 724.888,
+     "cap": "**Tilde:** Question 1: Give **el** or **la** for **estación** and **polideportivo** — and what does **la librería** mean?",
+     "who": "tilde"
+    },
+    {
+     "id": "a1",
+     "start": 729.188,
+     "end": 737.295,
+     "cap": "**Tilde:** **la estación** (**-ción**), **el polideportivo** (**-o**), and **la librería** = **bookshop** (library = **la biblioteca**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "q2",
+     "start": 737.595,
+     "end": 743.397,
+     "cap": "**Verbo:** Question 2: Translate 'In my town there are lots of shops, but there isn't a cinema'!",
+     "who": "verbo"
+    },
+    {
+     "id": "a2",
+     "start": 747.697,
+     "end": 755.228,
+     "cap": "**Verbo:** **En mi ciudad hay muchas tiendas, pero no hay cine.** (**hay** never changes; drop **un** after **no hay**!)",
+     "who": "verbo"
+    },
+    {
+     "id": "q3",
+     "start": 755.528,
+     "end": 762.035,
+     "cap": "**Sol:** Question 3: Tell a friend (**tú**): 'Go straight on and take the second street on the left' — then make **sigue** polite (**usted**)!",
+     "who": "sol"
+    },
+    {
+     "id": "a3",
+     "start": 766.335,
+     "end": 773.417,
+     "cap": "**Sol:** **Sigue todo recto y toma la segunda calle a la izquierda.** Polite **usted**: **Siga todo recto!**",
+     "who": "sol"
+    },
+    {
+     "id": "q4",
+     "start": 773.717,
+     "end": 778.475,
+     "cap": "**Señora Cruz:** Question 4: Translate 'The park is opposite the museum, five minutes away on foot'!",
+     "who": "cruz"
+    },
+    {
+     "id": "a4",
+     "start": 782.775,
+     "end": 788.535,
+     "cap": "**Señora Cruz:** **El parque está enfrente del museo, a cinco minutos a pie.** (**está**, **del**, and **a**!)",
+     "who": "cruz"
+    },
+    {
+     "id": "q5",
+     "start": 788.835,
+     "end": 793.464,
+     "cap": "**Señora Cruz:** Question 5: Say 'In my town there is a sports centre where you can play basketball'!",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 797.764,
+     "end": 803.375,
+     "cap": "**Señora Cruz:** **En mi ciudad hay un polideportivo donde se puede jugar al baloncesto.**",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 803.675,
+     "end": 808.688,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and En mi ciudad drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 808.988,
+     "end": 830.684,
+     "cap": "**Sam:** Wait — Draft 2! **En mi ciudad hay muchas tiendas y no hay cine. La biblioteca está cerca de la playa, al lado del centro comercial. El museo está enfrente del parque — sigue todo recto y toma la primera calle a la derecha. En la piscina se puede nadar — está a cinco minutos a pie!**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 830.984,
+     "end": 836.253,
+     "cap": "**Señora Cruz:** **¡Perfecto!** Every trap fixed — now your guest won't end up in a bookshop looking for a swimming pool!",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 837.453
+}

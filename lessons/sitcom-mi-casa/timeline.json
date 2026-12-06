@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Mi casa — My Home",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 64.34,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.125,
+     "cap": "Room S3, Marina Cove School, Singapore. Ten minutes before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "tour",
+     "start": 6.425,
+     "end": 19.78,
+     "cap": "**Sam:** Hear my house tour! **Vivo en un moderno casa. Mi casa es en el campo, cerca de el colegio. No hay un jardín, pero hay dos salónes. ¡Me gustaría vivo en la costa!**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 20.08,
+     "end": 27.653,
+     "cap": "**Tilde:** ¡Ay! You said **un moderno casa** instead of **una casa moderna**, and added a stray accent on **dos salónes**!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 27.953,
+     "end": 36.487,
+     "cap": "**Verbo:** My cape is trembling! **Mi casa es en el campo** uses the wrong verb, and **me gustaría vivo** clashes two verbs!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 36.787,
+     "end": 42.525,
+     "cap": "**Sol:** Plus **cerca de el** forgot **del**, and **no hay un jardín** kept an extra **un**! Don't hit send!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 42.825,
+     "end": 51.103,
+     "cap": "**Señora Cruz:** Relax, Sam — **Mi casa es tu casa**! Five small words do most of the work: **vivo**, **está**, **hay**, **tiene**, and **es**.",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 51.403,
+     "end": 58.4,
+     "cap": "**Sam:** Five steps to rescue my tour: home types, location, rooms, describing my home, and my dream home!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 58.7,
+     "end": 62.54,
+     "cap": "**¡NO ME DIGAS!** — Episode 1: Mi casa — My Home.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "homes",
+   "title": "Types of home: ¿Dónde vives?",
+   "short": "Types of home",
+   "card": true,
+   "start": 64.34,
+   "end": 163.197,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 66.14,
+     "end": 78.385,
+     "cap": "**Señora Cruz:** Spot the rule! Lucía: **un piso**; Arjun: **una casa adosada**; Carmen: **una granja**; Diego: **un chalet**. **Vivo en…** = I live in…, with **un** or **una**!",
+     "who": "cruz"
+    },
+    {
+     "id": "gender",
+     "start": 78.685,
+     "end": 94.643,
+     "cap": "**Tilde:** Every noun has **noun gender** (a Latin grammar label, masculine or feminine). **-o** usually takes **un** (**un piso**); **-a** usually takes **una** (**una casa, una granja**).",
+     "who": "tilde"
+    },
+    {
+     "id": "sixhomes",
+     "start": 94.943,
+     "end": 110.601,
+     "cap": "**Sol:** Learn all six with **un/una**: **un piso**, **un apartamento**, **una casa**, **una casa adosada** (adj AFTER!), **un chalet**, **una granja** (**Vivo en una granja** = ON a farm!).",
+     "who": "sol"
+    },
+    {
+     "id": "singapore",
+     "start": 110.901,
+     "end": 123.317,
+     "cap": "**Sol:** Singapore match! HDB = **un piso**; condo = **un piso en una urbanización**. Because **el día**, **el mapa**, and **la mano** break the rule, learn nouns in pairs!",
+     "who": "sol"
+    },
+    {
+     "id": "vivir",
+     "start": 123.617,
+     "end": 140.087,
+     "cap": "**Verbo:** **Vivir** (regular **-ir** verb): **vivo, vives, vive, vivimos, vivís, viven**. **Yo** is optional — use it for contrast: **Yo vivo en un piso, pero mi primo vive en una granja.**",
+     "who": "verbo"
+    },
+    {
+     "id": "questions",
+     "start": 140.387,
+     "end": 152.397,
+     "cap": "**Tilde:** Ask **¿Dónde vives?**, **¿Vives en una casa o en un piso?**, or **¿Dónde vive tu abuela?** No extra 'do' — just add **¿…?** and the accent on **¿Dónde?**!",
+     "who": "tilde"
+    },
+    {
+     "id": "worked",
+     "start": 152.697,
+     "end": 162.297,
+     "cap": "**Señora Cruz:** Worked answers! Switch **vives** → **vivo**: **Vivo en un piso en Singapur.** Grandma: **Mi abuela vive en una granja.** Detached house: **Vivo en un chalet.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "location",
+   "title": "Where it is: en el campo, en la costa",
+   "short": "Location",
+   "card": true,
+   "start": 163.197,
+   "end": 258.983,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 164.997,
+     "end": 175.579,
+     "cap": "**Sam:** Compare **Mi casa es grande** with **Mi casa está en el campo**, and **Mi piso es moderno** with **Mi piso está en el centro**. Both **es** and **está** mean 'is' — why?",
+     "who": "sam"
+    },
+    {
+     "id": "serestar",
+     "start": 175.879,
+     "end": 187.953,
+     "cap": "**Verbo:** **Ser** (**es**) = what it's like; **Estar** (**está / están**, Latin **stare**, 'to stand') = **where** it is! **How you feel and where you are — that's when you use estar!**",
+     "who": "verbo"
+    },
+    {
+     "id": "map",
+     "start": 188.253,
+     "end": 202.653,
+     "cap": "**Sol:** Seven places! **en el centro**, **en las afueras** (plural!), **en el campo**, **en la costa** (**el mar**), **en la montaña** (singular!), **en un pueblo**, **en una ciudad**.",
+     "who": "sol"
+    },
+    {
+     "id": "cueva",
+     "start": 202.953,
+     "end": 212.02,
+     "cap": "**Sol:** Postcard from Guadix, near Granada! Families live in **casas cueva** — whitewashed hillside cave homes that stay cool in summer and warm in winter!",
+     "who": "sol"
+    },
+    {
+     "id": "del",
+     "start": 212.32,
+     "end": 229.131,
+     "cap": "**Tilde:** Contraction: **de + el = del** (**DEL = De + EL, Locked together!**) → **cerca del colegio**. **De la** never locks (**cerca de la playa**); alone, drop **de**: **Mi colegio está cerca.**",
+     "who": "tilde"
+    },
+    {
+     "id": "worked1",
+     "start": 229.431,
+     "end": 242.017,
+     "cap": "**Señora Cruz:** Worked translation! Location → **está**, and **de + el** → **del**: **Mi piso está lejos del centro.** Near school → **Mi casa está cerca del colegio.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 242.317,
+     "end": 258.083,
+     "cap": "**Señora Cruz:** Javier: **Vivo en un pueblo en la montaña, cerca de Granada** (no **del** before city names!). About him: **Javier vive…** For 'we': **Vivimos en las afueras de Madrid.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "rooms",
+   "title": "Rooms: ¿Qué hay en tu casa?",
+   "short": "Rooms & Floors",
+   "card": true,
+   "start": 258.983,
+   "end": 381.756,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 260.783,
+     "end": 276.548,
+     "cap": "**Señora Cruz:** Wei Ling: **En mi piso hay tres dormitorios… No hay jardín, pero hay un balcón.** **Hay** sounds like 'eye' — one unchanging word for 'there is' and 'there are'!",
+     "who": "cruz"
+    },
+    {
+     "id": "floorplan1",
+     "start": 276.848,
+     "end": 288.219,
+     "cap": "**Sol:** Floor plan downstairs (**abajo**, **en la planta baja**): **la cocina**, **el salón**, **el aseo** (toilet), **el garaje**, **el comedor** (dining room), and **el jardín**!",
+     "who": "sol"
+    },
+    {
+     "id": "floorplan2",
+     "start": 288.519,
+     "end": 298.567,
+     "cap": "**Sol:** Upstairs (**arriba**, **en la primera planta**): **el dormitorio** (**la habitación**), **el cuarto de baño**, **el despacho** (study), **el balcón**, plus **la terraza**!",
+     "who": "sol"
+    },
+    {
+     "id": "haytiene",
+     "start": 298.867,
+     "end": 314.291,
+     "cap": "**Verbo:** **Hay** = there is/are; **tiene** = it has; **está** = room location (**La cocina está abajo**). After **no hay / no tiene**, drop **un/una**: **No hay jardín**, **No tiene garaje**!",
+     "who": "verbo"
+    },
+    {
+     "id": "plurals",
+     "start": 314.591,
+     "end": 332.937,
+     "cap": "**Tilde:** Plurals: vowel + **-s**, consonant + **-es**. Accent vanishes: **salón → salones**, **balcón → balcones**, **jardín → jardines**! And **dos cuartos de baño**!",
+     "who": "tilde"
+    },
+    {
+     "id": "numbers",
+     "start": 333.237,
+     "end": 353.227,
+     "cap": "**Sam:** Count 1–20: **uno… diez**, **once… quince**, **dieciséis** (accent!), **diecisiete… veinte**. **Uno** → **un/una** before nouns; high floors use ordinary numbers (**la planta doce**)!",
+     "who": "sam"
+    },
+    {
+     "id": "lifts",
+     "start": 353.527,
+     "end": 366.241,
+     "cap": "**Sol:** Lift alert! Spain's ground floor is **planta baja** (0/B) and **primera planta** is 1 up. In a Singapore HDB, Level 1 is ground — so Level 5 is Spain's **cuarta planta**!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 366.541,
+     "end": 380.856,
+     "cap": "**Señora Cruz:** Worked: **En mi casa hay dos cuartos de baño, pero no hay garaje.** Floor plan: **La cocina está en la planta baja. Arriba hay un dormitorio, un cuarto de baño y un despacho.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "describe",
+   "title": "Describing my home",
+   "short": "Adjectives",
+   "card": true,
+   "start": 381.756,
+   "end": 495.355,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 383.556,
+     "end": 399.151,
+     "cap": "**Sam:** Spot the endings: **Mi piso es pequeño**, **Mi casa es pequeña**, **Los dormitorios son pequeños**, **Las habitaciones son pequeñas** — yet **grande** stays identical!",
+     "who": "sam"
+    },
+    {
+     "id": "agree",
+     "start": 399.451,
+     "end": 420.869,
+     "cap": "**Señora Cruz:** **Adjective agreement** matches gender & number! **-o** adjectives (**pequeño, moderno, antiguo, cómodo, luminoso**) have **4 forms**; **grande/s, azul/es** have **2**. Use **es / son**!",
+     "who": "cruz"
+    },
+    {
+     "id": "order",
+     "start": 421.169,
+     "end": 435.377,
+     "cap": "**Verbo:** Spanish names the thing first, then narrows it down — so adjectives go **AFTER** the noun: **un piso moderno**, **una casa antigua**, **un jardín bonito**. Never **un moderno piso**!",
+     "who": "verbo"
+    },
+    {
+     "id": "intensifiers",
+     "start": 435.677,
+     "end": 452.147,
+     "cap": "**Tilde:** **Intensifiers** turn up volume: **un poco**, **bastante**, **muy**, **demasiado** (too!). They describe the adjective, so they **NEVER change**: **demasiado pequeña**, NEVER **demasiada**!",
+     "who": "tilde"
+    },
+    {
+     "id": "colours",
+     "start": 452.447,
+     "end": 469.108,
+     "cap": "**Sol:** Room colours agree! 4-form: **blanco/a, amarillo/a, rojo/a**. 2-form: **verde/s, azul/es, gris/es**. **Rosa & naranja** stay fixed. **La cocina es blanca y las paredes son verdes!**",
+     "who": "sol"
+    },
+    {
+     "id": "worked1",
+     "start": 469.408,
+     "end": 483.744,
+     "cap": "**Señora Cruz:** Worked agreement! **La cocina es bastante pequeña pero muy luminosa** (intensifiers stay fixed!). And 'My bedroom is too small' → **Mi dormitorio es demasiado pequeño.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 484.044,
+     "end": 494.455,
+     "cap": "**Señora Cruz:** Worked order! 'Old house with a pretty garden' → **Vivimos en una casa antigua con un jardín bonito.** 'The walls are blue' (**la pared**) → **Las paredes son azules.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "dream",
+   "title": "My dream home (look-ahead)",
+   "short": "Dream Home",
+   "card": true,
+   "start": 495.355,
+   "end": 593.764,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 497.155,
+     "end": 509.123,
+     "cap": "**Sol:** Hana's dream home! **Me gustaría vivir en una casa enorme en la costa, porque me encanta el mar. Mi casa ideal tendría una piscina, un cine y un jardín muy grande.**",
+     "who": "sol"
+    },
+    {
+     "id": "chunks",
+     "start": 509.423,
+     "end": 527.663,
+     "cap": "**Verbo:** Year 9 **conditional** (**-ría** = 'would'): **Add -ría, dream away!** Use **Me gustaría** + **infinitive** (**vivir**, NEVER **vivo**!) and **Mi casa ideal tendría…** (or **tiene**!).",
+     "who": "verbo"
+    },
+    {
+     "id": "features",
+     "start": 527.963,
+     "end": 544.731,
+     "cap": "**Sam:** Dream features! **una piscina**, **un gimnasio**, **un cine**, **una sala de juegos**, **una biblioteca**, **un ascensor**, **una pista de tenis**, **vistas al mar**, **en la azotea**!",
+     "who": "sam"
+    },
+    {
+     "id": "falsefriend",
+     "start": 545.031,
+     "end": 555.569,
+     "cap": "**Tilde:** **False friend** alarm — a look-alike word with a different meaning! A library is **una biblioteca** ✓. Never write **una librería** ✗ — that means a **bookshop**!",
+     "who": "tilde"
+    },
+    {
+     "id": "justify",
+     "start": 555.869,
+     "end": 566.621,
+     "cap": "**Señora Cruz:** Justify with **porque** (because) or **ya que** (since)! Say **porque me encanta el mar**, **porque me gusta nadar**, **porque el campo es tranquilo**, or **ya que hay mucho espacio**!",
+     "who": "cruz"
+    },
+    {
+     "id": "worked",
+     "start": 566.921,
+     "end": 582.175,
+     "cap": "**Señora Cruz:** Worked: **Me gustaría vivir en un piso moderno en el centro de Barcelona.** And: **Mi casa ideal tendría una sala de juegos porque me encantan los videojuegos** (plural!).",
+     "who": "cruz"
+    },
+    {
+     "id": "contrast",
+     "start": 582.475,
+     "end": 592.864,
+     "cap": "**Sol:** Top-mark move! Contrast real and dream: **Ahora vivo en un piso pequeño en Singapur, pero me gustaría vivir en una casa grande en la costa.**",
+     "who": "sol"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 593.764,
+   "end": 672.143,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 595.564,
+     "end": 599.831,
+     "cap": "**Señora Cruz:** Before the bell — four memory hooks and six exam traps that save easy marks!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 600.131,
+     "end": 611.373,
+     "cap": "**Sol:** Four hooks: 1) **How you feel and where you are — use estar!** 2) **Hay** sounds like 'eye'. 3) **DEL = De + EL, Locked together.** 4) **Add -ría, dream away!**",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 611.673,
+     "end": 620.825,
+     "cap": "**Verbo:** Trap 1: **Mi casa es en…** instead of **está en…** — or answering **¿Dónde vives?** with **Vives en…** instead of **Vivo en…**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t2",
+     "start": 621.125,
+     "end": 628.699,
+     "cap": "**Tilde:** Trap 2: **cerca de el** instead of locking **cerca del**, or wrong gender like **un casa** instead of **una casa**!",
+     "who": "tilde"
+    },
+    {
+     "id": "t3",
+     "start": 628.999,
+     "end": 640.497,
+     "cap": "**Tilde:** Trap 3: missing accents on **salón, jardín, balcón, cómodo, dieciséis, ¿Dónde?** — AND stray accents on plurals (**salones, jardines**, NEVER **salónes, jardínes**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "t4",
+     "start": 640.797,
+     "end": 649.544,
+     "cap": "**Sol:** Trap 4: keeping **un/una** after **no hay** (**No hay jardín**), or putting adjectives first (**una casa grande**, NEVER **una grande casa**)!",
+     "who": "sol"
+    },
+    {
+     "id": "t5",
+     "start": 649.844,
+     "end": 659.316,
+     "cap": "**Señora Cruz:** Trap 5: forgetting agreement (**una casa moderna**, **las paredes azules**) — or changing an intensifier (**demasiado pequeña**, NEVER **demasiada pequeña**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "t6",
+     "start": 659.616,
+     "end": 671.243,
+     "cap": "**Sam:** Trap 6: writing **Me gustaría vivo** instead of infinitive **Me gustaría vivir**, and confusing **una biblioteca** (library ✓) with **una librería** (bookshop ✗)!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 672.143,
+   "end": 798.84,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 673.943,
+     "end": 679.127,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 679.427,
+     "end": 685.677,
+     "cap": "**Señora Cruz:** Question 1: Answer **¿Dónde vives?** with 'I live in a flat in Singapore' — then say 'My grandmother lives on a farm'!",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 689.977,
+     "end": 696.463,
+     "cap": "**Señora Cruz:** **Vivo en un piso en Singapur.** And **Mi abuela vive en una granja.** (**vivo** for I, **vive** for she!)",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 696.763,
+     "end": 704.187,
+     "cap": "**Verbo:** Question 2: Translate 'My flat is far from the centre' — **es** or **está**, and what happens to **de + el**?",
+     "who": "verbo"
+    },
+    {
+     "id": "a2",
+     "start": 708.487,
+     "end": 716.103,
+     "cap": "**Verbo:** **Mi piso está lejos del centro.** Location ALWAYS uses **está**, and **de + el** locks into **del**!",
+     "who": "verbo"
+    },
+    {
+     "id": "q3",
+     "start": 716.403,
+     "end": 722.909,
+     "cap": "**Tilde:** Question 3: Say 'There are two living rooms, but there isn't a garden' — watch the plural accent and **no hay**!",
+     "who": "tilde"
+    },
+    {
+     "id": "a3",
+     "start": 727.209,
+     "end": 734.484,
+     "cap": "**Tilde:** **Hay dos salones, pero no hay jardín.** Zero accent on **salones**, and drop **un** after **no hay**!",
+     "who": "tilde"
+    },
+    {
+     "id": "q4",
+     "start": 734.784,
+     "end": 740.416,
+     "cap": "**Sol:** Question 4: Translate 'The kitchen is too small and the walls are blue' (**la pared** = wall)!",
+     "who": "sol"
+    },
+    {
+     "id": "a4",
+     "start": 744.716,
+     "end": 753.804,
+     "cap": "**Sol:** **La cocina es demasiado pequeña y las paredes son azules.** **Demasiado** stays fixed; **azules** adds **-es**!",
+     "who": "sol"
+    },
+    {
+     "id": "q5",
+     "start": 754.104,
+     "end": 760.248,
+     "cap": "**Señora Cruz:** Question 5: Fix **Me gustaría vivo en la costa** — and what is Spanish for a library (not a bookshop!)?",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 764.548,
+     "end": 772.889,
+     "cap": "**Señora Cruz:** **Me gustaría vivir en la costa** (infinitive after **Me gustaría**!), and a library is **una biblioteca** (not **una librería**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 773.189,
+     "end": 778.032,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Mi casa drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 778.332,
+     "end": 791.239,
+     "cap": "**Sam:** Wait — take two! **Vivo en una casa moderna. Está en el campo, cerca del colegio. No hay jardín, pero hay dos salones. ¡Y me gustaría vivir en la costa!**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 791.539,
+     "end": 797.64,
+     "cap": "**Señora Cruz:** **¡Perfecto!** Four disasters fixed — press send, Sam! And to your exchange partner: **¡Mi casa es tu casa!**",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 798.84
+}

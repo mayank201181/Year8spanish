@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Mi dormitorio — Furniture & Where Things Are",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 76.009,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.125,
+     "cap": "Room S3, Marina Cove School, Singapore. Ten minutes before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "tour",
+     "start": 6.425,
+     "end": 24.111,
+     "cap": "**Sam:** Hear my bedroom tour for Diego! **En mi dormitorio hay el sofá y dos cojínes. Mi cama es al lado de el escritorio. Hay una roja alfombra y mi cortinas son azul. No hay una televisión, y tú armario es más grande.**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 24.411,
+     "end": 33.179,
+     "cap": "**Tilde:** ¡Ay! You kept an illegal accent on plural **cojínes**, forgot **del** in **de el**, and wrote **tú armario** — with an accent, **tú** means 'you', not 'your'!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 33.479,
+     "end": 41.841,
+     "cap": "**Verbo:** My cape is trembling! **Hay el sofá** breaks the **hay** rule, and **Mi cama es al lado** uses the wrong verb for location!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 42.141,
+     "end": 51.443,
+     "cap": "**Sol:** Plus **una roja alfombra** put the colour first, **mi cortinas son azul** missed two plurals, and **No hay una televisión** kept an extra **una**!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 51.743,
+     "end": 59.316,
+     "cap": "**Señora Cruz:** Relax, Sam! Your bedroom is the one room that is really yours — let's rescue all four lines with five clean Spanish tools.",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 59.616,
+     "end": 68.64,
+     "cap": "**Sam:** Five steps: furniture and plurals, prepositions of place, **hay** vs **está**, colours and possessives, and a top-band bedroom paragraph!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 68.94,
+     "end": 74.209,
+     "cap": "**¡NO ME DIGAS!** — Episode 2: Mi dormitorio — Furniture & Where Things Are.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "furniture",
+   "title": "Furniture vocabulary",
+   "short": "Furniture",
+   "card": true,
+   "start": 76.009,
+   "end": 189.289,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 77.809,
+     "end": 91.505,
+     "cap": "**Señora Cruz:** Spot the pattern in ten bedroom items! **el armario, el escritorio, el espejo, el ordenador, el sofá** versus **la cama, la silla, la lámpara, la alfombra, la televisión**. Which word breaks the **-a** rule?",
+     "who": "cruz"
+    },
+    {
+     "id": "gender",
+     "start": 91.805,
+     "end": 108.168,
+     "cap": "**Tilde:** Every noun has **noun gender** (masculine/feminine) — learn it with its **article** (**el / la**)! **-o, -or** (**el ventilador**) → masc.; **-a, -ión** (**la habitación**) → fem. Rebels: **el sofá, el mapa, el día**!",
+     "who": "tilde"
+    },
+    {
+     "id": "bedroom1",
+     "start": 108.468,
+     "end": 120.5,
+     "cap": "**Sol:** Cosy half of the room: **la cama** (bed), **la mesita de noche** (bedside table), **la lámpara**, **la alfombra** (rug), **la cortina** (curtain), **la cómoda** (chest of drawers), **el sofá**, and **el espejo** (mirror)!",
+     "who": "sol"
+    },
+    {
+     "id": "bedroom2",
+     "start": 120.8,
+     "end": 133.557,
+     "cap": "**Sol:** Study and wall half: **el escritorio** (desk), **la silla** (chair), **el ordenador** (computer), **la estantería** (bookcase), **el armario** (wardrobe), **el póster**, and **la televisión** — all fifteen items with **el** or **la**!",
+     "who": "sol"
+    },
+    {
+     "id": "plurals",
+     "start": 133.857,
+     "end": 150.561,
+     "cap": "**Tilde:** Plurals! Vowel + **-s** (**las sillas, los sofás**); consonant + **-es** (**los ordenadores, las paredes**); **-z → -ces** (**las luces**). Accent drops in **las televisiones, los cojines** — stays in **los pósteres**!",
+     "who": "tilde"
+    },
+    {
+     "id": "articles",
+     "start": 150.861,
+     "end": 159.416,
+     "cap": "**Verbo:** Articles flip for plurals too! 'The' changes from **el / la** to **los / las**; 'a' (**un / una**) becomes 'some' (**unos / unas**)!",
+     "who": "verbo"
+    },
+    {
+     "id": "regional",
+     "start": 159.716,
+     "end": 174.095,
+     "cap": "**Sol:** Real-world postcard! Spain uses **el dormitorio, la habitación, el ordenador**, and summer shutters called **persianas** (**¡Baja la persiana!**). Mexico says **la recámara, el clóset, la computadora** — and Singapore flats need **aire acondicionado y un ventilador**!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 174.395,
+     "end": 188.389,
+     "cap": "**Señora Cruz:** Worked plurals! 'The lamps' → **las lámparas**; 'the computers' → **los ordenadores**; 'the televisions' → **las televisiones** (no accent!). 'A desk and some shelves' → **un escritorio y unas estanterías**; 'some mirrors' → **unos espejos**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "prepositions",
+   "title": "Where is it? Prepositions of place",
+   "short": "Prepositions",
+   "card": true,
+   "start": 189.289,
+   "end": 284.925,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 191.089,
+     "end": 199.879,
+     "cap": "**Sam:** Compare **La lámpara está al lado de la cama** with **La lámpara está al lado del armario**. Both mean 'next to' — why **de la** for bed, yet **del** for wardrobe?",
+     "who": "sam"
+    },
+    {
+     "id": "delrule",
+     "start": 200.179,
+     "end": 215.005,
+     "cap": "**Tilde:** That's a **contraction** — two words squeezing into one! **de + el = del** (**del** is a deal — two words for the price of one!): **debajo del escritorio**. Even **al lado** is **a + el lado**! **De la, de los, de las** NEVER contract: **debajo de la cama**, **detrás de las cortinas**!",
+     "who": "tilde"
+    },
+    {
+     "id": "prepgrid",
+     "start": 215.305,
+     "end": 230.943,
+     "cap": "**Sol:** Learn the **prepositions of place** — position words! **encima de** (on top of), **debajo de** (under), **al lado de** (next to), **delante de** (in front of), **detrás de** (behind), **cerca de** (near), **lejos de** (far from) — plus **a la derecha de** (right of) and **a la izquierda de** (left of)!",
+     "who": "sol"
+    },
+    {
+     "id": "specials",
+     "start": 231.243,
+     "end": 247.776,
+     "cap": "**Verbo:** Three special cases! **entre … y …** takes **NO de** (**entre la cama y el armario**); **en** = 'in/on' (**en el armario**); **delante de** = right in front, **enfrente de** = opposite (**enfrente de la televisión**).",
+     "who": "verbo"
+    },
+    {
+     "id": "pattern",
+     "start": 248.076,
+     "end": 261.836,
+     "cap": "**Señora Cruz:** Full pattern — thing + **está / están** + preposition + place: **El póster está encima de la cama.** **Mis zapatillas están debajo del escritorio.** **La alfombra está entre la cama y la cómoda.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked1",
+     "start": 262.136,
+     "end": 271.971,
+     "cap": "**Señora Cruz:** Worked **del** check! 'The chair is next to the wardrobe' → **La silla está al lado del armario.** 'The rug is under the desk' → **La alfombra está debajo del escritorio.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 272.271,
+     "end": 284.025,
+     "cap": "**Señora Cruz:** Worked **entre** and plurals! 'The bedside table is between the bed and the window' → **La mesita de noche está entre la cama y la ventana** (no **de**!). 'The books are behind the curtains' → **Los libros están detrás de las cortinas.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "hayesta",
+   "title": "Hay vs está / están",
+   "short": "Hay vs está",
+   "card": true,
+   "start": 284.925,
+   "end": 386.535,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 286.725,
+     "end": 299.333,
+     "cap": "**Señora Cruz:** Compare these pairs! **Hay una lámpara en mi dormitorio. La lámpara está en el escritorio.** And **Hay dos sillas. Las sillas están al lado de la ventana.** Which one introduces something new?",
+     "who": "cruz"
+    },
+    {
+     "id": "decision",
+     "start": 299.633,
+     "end": 314.588,
+     "cap": "**Sol:** Decision chart! Saying something **EXISTS**? Use **hay** (sounds like **'eye'** — first lay eyes on it!) with **un / una / unos / unas**, a number, **muchos**, or bare plural (**Hay pósteres**). Never plural, never **el / la**!",
+     "who": "sol"
+    },
+    {
+     "id": "nohay",
+     "start": 314.888,
+     "end": 326.728,
+     "cap": "**Tilde:** Negative trap! **No hay** means 'there isn't / aren't' — normally **DROP the article**: **No hay televisión. No hay sillas. No hay sofá.** Saying **Hay la cama** is always wrong ✗!",
+     "who": "tilde"
+    },
+    {
+     "id": "estartable",
+     "start": 327.028,
+     "end": 344.329,
+     "cap": "**Verbo:** For **WHERE** a known thing is (**el, la, mi, tu**), **conjugate** **estar** to match its **subject**: **estoy, estás, está, estamos, estáis, están**. **How you feel and where you are — use estar!** NEVER **ser**!",
+     "who": "verbo"
+    },
+    {
+     "id": "questions",
+     "start": 344.629,
+     "end": 359.648,
+     "cap": "**Sam:** Ask cleanly! **¿Qué hay en tu dormitorio?** → **Hay…** **¿Dónde está el móvil?** → **Está…** **¿Dónde están mis libros?** → **Están…** And on an exchange: **¿Dónde está el cuarto de baño?**",
+     "who": "sam"
+    },
+    {
+     "id": "worked1",
+     "start": 359.948,
+     "end": 373.324,
+     "cap": "**Señora Cruz:** Worked choice! New desk with **un** → **hay**; known desk with **el** → **está**: **En mi dormitorio hay un escritorio. El escritorio está debajo de la ventana.** Plural **mis libros** → **Mis libros están en la estantería.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 373.624,
+     "end": 385.635,
+     "cap": "**Señora Cruz:** Worked translations! 'There is a lamp on the desk' → **Hay una lámpara encima del escritorio.** 'There isn't a TV in my bedroom' → drop the article: **No hay televisión en mi dormitorio.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "colours",
+   "title": "Colours, agreement & possessives",
+   "short": "Colours & My",
+   "card": true,
+   "start": 386.535,
+   "end": 491.429,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 388.335,
+     "end": 402.628,
+     "cap": "**Sam:** Spot the colour forms! **blanco, blanca, blancos, blancas** — then **verde / verdes**, and **una lámpara naranja, unos cojines naranja**! Colours go **AFTER** the noun — why four, two, or one form?",
+     "who": "sam"
+    },
+    {
+     "id": "swatches",
+     "start": 402.928,
+     "end": 424.347,
+     "cap": "**Sol:** **Adjective agreement**! **Ends in -o, 4 forms; if not, add -s or -es and go!** 4-form: **rojo, blanco, amarillo, negro, morado**; 2-form: **verde/s, azul/es, gris/es, marrón → marrones**; fixed: **naranja, rosa** (**de color rosa**).",
+     "who": "sol"
+    },
+    {
+     "id": "possessives",
+     "start": 424.647,
+     "end": 441.287,
+     "cap": "**Verbo:** **Possessive adjectives** go **BEFORE** the noun and agree with **the thing owned**! **mi/mis, tu/tus, su/sus** (context tells!), **nuestro/a/os/as, vuestro/a/os/as**. Only **nuestro** and **vuestro** show gender!",
+     "who": "verbo"
+    },
+    {
+     "id": "accents",
+     "start": 441.587,
+     "end": 454.045,
+     "cap": "**Tilde:** Tiny-mark alarm! Possessive **mi** ('my') has **NO accent** (**mí** = me), and **tu** ('your') has **NO accent** (**tú** = you)! Always write **mi dormitorio** and **tu armario**!",
+     "who": "tilde"
+    },
+    {
+     "id": "adjectives",
+     "start": 454.345,
+     "end": 468.788,
+     "cap": "**Señora Cruz:** Eight handy adjectives: **grande, pequeño, nuevo, viejo, moderno, cómodo, bonito, feo**! Try: **Mi cama es grande y cómoda. Mis cortinas son azules. Nuestro sofá es viejo pero muy cómodo.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked1",
+     "start": 469.088,
+     "end": 481.291,
+     "cap": "**Señora Cruz:** Worked possessive plus colour! 'My red cushions' → **el cojín → cojines** (no accent!), **mis cojines rojos**. 'Our white curtains' → feminine plural → **nuestras cortinas blancas**!",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 481.591,
+     "end": 490.529,
+     "cap": "**Señora Cruz:** Worked agreement after **son**! **Las paredes de mi dormitorio son azules** (add **-es**!). And **Los armarios son marrones** (add **-es** and drop the accent)!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "paragraph",
+   "title": "Describing my room in a paragraph",
+   "short": "My Paragraph",
+   "card": true,
+   "start": 491.429,
+   "end": 600.825,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 493.229,
+     "end": 512.237,
+     "cap": "**Sol:** Compare Pablo and Lucía! Pablo writes four tiny lines. Lucía upgrades with **comparto**, **bastante / muy / un poco**, locations, yellow curtains, and a reason: **Me encanta porque es cómodo, pero a veces es un poco ruidoso!**",
+     "who": "sol"
+    },
+    {
+     "id": "frame",
+     "start": 512.537,
+     "end": 520.26,
+     "cap": "**Señora Cruz:** Use the **five-question frame**: 1) What's it like and do you share? 2) What's there (**hay**)? 3) Where are things (**está / están**)? 4) Colours (**es / son**)? 5) Opinion + reason!",
+     "who": "cruz"
+    },
+    {
+     "id": "opinions",
+     "start": 520.56,
+     "end": 535.899,
+     "cap": "**Sam:** Opinion plus reason! **Me encanta / Me gusta / No me gusta / Odio** + **porque** or **ya que** + **es cómodo / tranquilo / luminoso / oscuro / ruidoso**, or **siempre está desordenado**! Plural uses **me gustan**: **Me gustan mis pósteres.**",
+     "who": "sam"
+    },
+    {
+     "id": "compartir",
+     "start": 536.199,
+     "end": 551.729,
+     "cap": "**Verbo:** **Compartir** (to share) is a **regular -ir verb**: **comparto, compartes, comparte, compartimos, compartís, comparten**! Say **Comparto mi dormitorio con mi hermano**, **tengo mi propio dormitorio**, or **Mis hermanas comparten un dormitorio.**",
+     "who": "verbo"
+    },
+    {
+     "id": "compare",
+     "start": 552.029,
+     "end": 566.835,
+     "cap": "**Tilde:** No apostrophe-s in Spanish — say **el dormitorio de mi hermano**! Compare with **más + adj + que**: **es más grande que…**, and **está más ordenado que…** (tidiness is a state → **estar**!).",
+     "who": "tilde"
+    },
+    {
+     "id": "upgrade",
+     "start": 567.135,
+     "end": 584.905,
+     "cap": "**Sol:** Upgrade Kit! **Intensifiers** (**muy, bastante, un poco, demasiado**), **connectives** (**y, pero, también, además, sin embargo**), frequency (**siempre, a veces, nunca**), and **En el futuro voy a pintar las paredes de verde!**",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 585.205,
+     "end": 599.925,
+     "cap": "**Señora Cruz:** Worked upgrade! **Mi dormitorio es bastante grande y muy luminoso. Me encanta mi dormitorio porque es cómodo y tranquilo.** Sharing: **Comparto mi dormitorio con mi hermana. Su cama está al lado de la puerta.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 600.825,
+   "end": 682.959,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 602.625,
+     "end": 607.233,
+     "cap": "**Señora Cruz:** Before the bell — four memory hooks and six classic exam traps from Mi dormitorio!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 607.533,
+     "end": 621.443,
+     "cap": "**Sol:** Four hooks: 1) **Hay** sounds like 'eye' — lay eyes on it, then **está**. 2) **How you feel and where you are — use estar!** 3) **Del is a deal** (**de + el**)! 4) **-o has four forms; if not, add -s or -es and go!**",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 621.743,
+     "end": 633.54,
+     "cap": "**Tilde:** Trap 1: **el televisión** ✗ → **la televisión** ✓; consonant + **-es** (**ordenadores, paredes**); drop plural accents on **televisiones, marrones**, keep it on **pósteres**!",
+     "who": "tilde"
+    },
+    {
+     "id": "t2",
+     "start": 633.84,
+     "end": 644.165,
+     "cap": "**Verbo:** Trap 2: NEVER **ser** for location (**Mi móvil está debajo de la cama**, NOT **es**!), and plural subjects take **están** (**Las sillas están**)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t3",
+     "start": 644.465,
+     "end": 651.975,
+     "cap": "**Sol:** Trap 3: NEVER **hay + el/la** (**Hay un armario** ✓, NOT **Hay el armario** ✗), never make **hay** plural, and drop the article after **no hay** (**No hay televisión**)!",
+     "who": "sol"
+    },
+    {
+     "id": "t4",
+     "start": 652.275,
+     "end": 661.811,
+     "cap": "**Tilde:** Trap 4: ALWAYS merge **de + el = del** (**encima del escritorio**, NOT **de el**), and NEVER put **de** after **entre** (**entre la cama y la mesa**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "t5",
+     "start": 662.111,
+     "end": 670.473,
+     "cap": "**Señora Cruz:** Trap 5: noun FIRST (**una alfombra roja**, NOT **una roja alfombra**), and match gender and plural (**las cortinas rojas**, NOT **rojos**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "t6",
+     "start": 670.773,
+     "end": 682.059,
+     "cap": "**Sam:** Trap 6: plural possessives (**mis libros, mis cortinas azules**, NOT **mi libros**), and ZERO accents on **mi** and **tu** (**mi dormitorio, tu armario**)!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 682.959,
+   "end": 805.432,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 684.759,
+     "end": 689.943,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 690.243,
+     "end": 695.725,
+     "cap": "**Señora Cruz:** Question 1: Write 'the lamps' and 'the televisions' in Spanish — watch gender and the plural accent!",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 700.025,
+     "end": 706.404,
+     "cap": "**Señora Cruz:** **las lámparas** and **las televisiones**! **-ión** is feminine, consonant adds **-es**, and the accent drops!",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 706.704,
+     "end": 712.784,
+     "cap": "**Tilde:** Question 2: Translate 'The rug is under the desk' — and fix **entre de la cama y la ventana**!",
+     "who": "tilde"
+    },
+    {
+     "id": "a2",
+     "start": 717.084,
+     "end": 724.231,
+     "cap": "**Tilde:** **La alfombra está debajo del escritorio** (**de + el = del**!), and **entre la cama y la ventana** (no **de**!)!",
+     "who": "tilde"
+    },
+    {
+     "id": "q3",
+     "start": 724.531,
+     "end": 731.101,
+     "cap": "**Verbo:** Question 3: Translate 'My books are on the bookcase' and 'There isn't a television in my bedroom'!",
+     "who": "verbo"
+    },
+    {
+     "id": "a3",
+     "start": 735.401,
+     "end": 744.02,
+     "cap": "**Verbo:** **Mis libros están en la estantería** (known plural → **están**!) and **No hay televisión en mi dormitorio** (drop the article!)!",
+     "who": "verbo"
+    },
+    {
+     "id": "q4",
+     "start": 744.32,
+     "end": 749.653,
+     "cap": "**Sol:** Question 4: Translate 'our white curtains' and complete **Los armarios son ___** with **marrón**!",
+     "who": "sol"
+    },
+    {
+     "id": "a4",
+     "start": 753.953,
+     "end": 759.585,
+     "cap": "**Sol:** **nuestras cortinas blancas** (feminine plural!) and **Los armarios son marrones** (add **-es**, drop the accent!)!",
+     "who": "sol"
+    },
+    {
+     "id": "q5",
+     "start": 759.885,
+     "end": 765.155,
+     "cap": "**Señora Cruz:** Question 5: Translate 'I share my bedroom with my sister. Her bed is next to the door.'",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 769.455,
+     "end": 774.809,
+     "cap": "**Señora Cruz:** **Comparto mi dormitorio con mi hermana. Su cama está al lado de la puerta.** (**comparto**, **su**, and **está**!)",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 775.109,
+     "end": 780.144,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Mi dormitorio drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 780.444,
+     "end": 797.852,
+     "cap": "**Sam:** Wait — take two for Diego! **En mi dormitorio hay un sofá y dos cojines. Mi cama está al lado del escritorio. Hay una alfombra roja y mis cortinas son azules. No hay televisión, y tu armario es más grande.**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 798.152,
+     "end": 804.232,
+     "cap": "**Señora Cruz:** **¡Perfecto!** All four lines spotless — hit send, Sam! Now Diego knows every corner of **mi dormitorio**!",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 805.432
+}

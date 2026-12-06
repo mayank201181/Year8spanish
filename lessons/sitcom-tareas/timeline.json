@@ -1,0 +1,542 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Ayudar en casa — Chores",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 69.14,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.125,
+     "cap": "Room S3, Marina Cove School, Singapore. Ten minutes before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "contract",
+     "start": 6.425,
+     "end": 21.7,
+     "cap": "**Sam:** Hear my chore protest! **Tengo que lavo los platos y paseo el perro. Recibo veinte y cinco dolares y plancho nunca. Mi hermano hace nada, ¡y planchar es aburrida! ¡Mañana voy a hago la cama!**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 22.0,
+     "end": 29.808,
+     "cap": "**Tilde:** ¡Ay! Pets need the personal **a** (**paseo al perro**), **veinticinco** is ONE word, and **dólares** lost its accent!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 30.108,
+     "end": 38.172,
+     "cap": "**Verbo:** My cape is trembling! **Tengo que lavo** and **voy a hago** clash two verbs — use infinitives **lavar** and **hacer**!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 38.472,
+     "end": 46.131,
+     "cap": "**Sol:** Plus **plancho nunca** and **hace nada** dropped **no**, and **planchar es aburrida** needs masculine **aburrido**! Don't pin that up!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 46.431,
+     "end": 52.831,
+     "cap": "**Señora Cruz:** Relax, Sam! **¿Qué tienes que hacer en casa?** Remember: **En esta casa, hay que ayudar** — everyone has to help!",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 53.131,
+     "end": 62.368,
+     "cap": "**Sam:** Five steps to rescue my contract: chores vocab, **tener que / deber / hay que**, pocket money, opinions, and **voy a…** plans!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 62.668,
+     "end": 67.34,
+     "cap": "**¡NO ME DIGAS!** — Episode 7: Ayudar en casa — Chores.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "vocab",
+   "title": "Chores vocabulary",
+   "short": "Chores vocab",
+   "card": true,
+   "start": 69.14,
+   "end": 194.025,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 70.94,
+     "end": 84.529,
+     "cap": "**Señora Cruz:** Lucía says: **Hago la cama. Pongo la mesa. Lavo los platos. Saco la basura.** Swap **-o** for **-ar** to find the **infinitive** (base 'to…' verb): **lavar**, **sacar** — but **hago** is **hacer** and **pongo** is **poner**!",
+     "who": "cruz"
+    },
+    {
+     "id": "gogang",
+     "start": 84.829,
+     "end": 97.523,
+     "cap": "**Verbo:** Hook: **Go, go, yo! — hago, pongo, tengo, salgo.** Four common verbs add **g** in **yo** ONLY (from Latin **facio / dico**). Other persons stay regular: **mi hermano hace la cama**, **mis padres ponen la mesa**!",
+     "who": "verbo"
+    },
+    {
+     "id": "rota1",
+     "start": 97.823,
+     "end": 109.961,
+     "cap": "**Sol:** Learn **las tareas de casa** as chunks! Weekdays: **hago la cama**, **pongo la mesa** (set), **quito la mesa** (clear), **lavo los platos**, **paso la aspiradora** (vacuum), **saco la basura**, **cocino**, **ordeno mi cuarto**!",
+     "who": "sol"
+    },
+    {
+     "id": "rota2",
+     "start": 110.261,
+     "end": 127.584,
+     "cap": "**Sol:** Weekend chores: **limpio mi dormitorio**, **limpio el cuarto de baño**, **plancho**, **paseo al perro**, **corto el césped**, **riego las plantas**, **voy de compras**. Spain also uses **fregar los platos**, **recoger la mesa**, and street **contenedores** — Latin America: **cortar el pasto**, **lavar los trastes**!",
+     "who": "sol"
+    },
+    {
+     "id": "verbs",
+     "start": 127.884,
+     "end": 147.681,
+     "cap": "**Verbo:** Regular **lavar**: **lavo, lavas, lava, lavamos, laváis, lavan**; **hacer**: **hago, haces, hace, hacemos, hacéis, hacen**. **Regar** is a **stem-changer** (**e → ie**): **riego, riegas, riega, regamos, regáis, riegan**. Irregular **ir**: **voy, vas, va, vamos, vais, van**!",
+     "who": "verbo"
+    },
+    {
+     "id": "personala",
+     "start": 147.981,
+     "end": 161.955,
+     "cap": "**Tilde:** The **personal a** flags that an object is **someone**, not something! People and pets take it: **paseo al perro** (**a + el = al**), **cuido a mi hermano pequeño**. Things don't: **lavo el coche**, **riego las plantas**!",
+     "who": "tilde"
+    },
+    {
+     "id": "shopping",
+     "start": 162.255,
+     "end": 178.575,
+     "cap": "**Sam:** Shopping traps! **Ir de compras** = fun shopping (**Voy de compras con mi madre**); **hacer la compra** = food shopping (**Los sábados hago la compra en el supermercado**). And washing up is **lavo los platos**, NEVER **hacer**!",
+     "who": "sam"
+    },
+    {
+     "id": "worked",
+     "start": 178.875,
+     "end": 193.125,
+     "cap": "**Señora Cruz:** Worked! 'My sister takes out the rubbish and my parents cook' → **Mi hermana saca la basura y mis padres cocinan.** 'I set the table' → **Pongo la mesa.** 'Walk the dog, water plants' → **Paseo al perro y riego las plantas.** Dad? **Mi padre pasea al perro.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "obligation",
+   "title": "Tengo que / debo / hay que",
+   "short": "Obligations",
+   "card": true,
+   "start": 194.025,
+   "end": 298.472,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 195.825,
+     "end": 211.569,
+     "cap": "**Señora Cruz:** Javier: **Tengo que lavar los platos.** Carmen: **¡Y yo tengo que sacar la basura!** Mum: **En esta casa, hay que ayudar.** One engine, one passenger: only the first verb is **conjugated** (changed for who does it); the chore stays in the **infinitive**!",
+     "who": "cruz"
+    },
+    {
+     "id": "threerules",
+     "start": 211.869,
+     "end": 229.704,
+     "cap": "**Verbo:** Three rules! 1) **tener que + infinitive** = have to (your job). 2) **deber + infinitive** = must / should (duty or advice). 3) **hay que + infinitive** = one has to (**impersonal**, no subject). Hook: **Hay que = house rule; tengo que = my job!**",
+     "who": "verbo"
+    },
+    {
+     "id": "tenerboot",
+     "start": 230.004,
+     "end": 247.241,
+     "cap": "**Verbo:** **Tener** is a **boot verb** (**e → ie** inside the L-boot): **tengo** (**-go**), **tienes, tiene, tienen** — while **tenemos, tenéis** stay outside with plain **ten-**! Never **tienemos**! Say **tengo que planchar**, **tiene que pasear al perro**, **tenemos que quitar la mesa**!",
+     "who": "verbo"
+    },
+    {
+     "id": "deberhay",
+     "start": 247.541,
+     "end": 261.429,
+     "cap": "**Sol:** Regular **deber**: **debo, debes, debe, debemos, debéis, deben** — **Debo ayudar más en casa**, **Todos deben ayudar**. **Hay** never changes: **En mi casa hay que hacer la cama cada día** — or in Singapore: **En el hawker centre hay que devolver la bandeja!**",
+     "who": "sol"
+    },
+    {
+     "id": "negatives",
+     "start": 261.729,
+     "end": 274.721,
+     "cap": "**Tilde:** Put **no** first — and watch this trap! **No tengo que cocinar** = 'I **don't have to**' (no need), NOT 'mustn't'! For 'mustn't', use **no debo** or **no puedo**: **No debes planchar sin ayuda!**",
+     "who": "tilde"
+    },
+    {
+     "id": "ask",
+     "start": 275.021,
+     "end": 285.24,
+     "cap": "**Sam:** Ask **¿Qué tienes que hacer en casa?** Answer: **Tengo que hacer la cama y sacar la basura.** One **tengo que** covers BOTH infinitives joined by **y**!",
+     "who": "sam"
+    },
+    {
+     "id": "worked",
+     "start": 285.54,
+     "end": 297.572,
+     "cap": "**Señora Cruz:** Worked! Brothers: **Mis hermanos tienen que lavar el coche.** We: **Tenemos que quitar la mesa.** School rule: **En el instituto hay que ordenar la clase.** Friend: **No tienes que planchar.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "title": "How often & pocket money",
+   "short": "Pocket money",
+   "card": true,
+   "start": 298.472,
+   "end": 428.925,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 300.272,
+     "end": 317.488,
+     "cap": "**Sam:** Wei Ling: **Paso la aspiradora una vez a la semana y recibo veinte dólares de paga.** Diego: **Yo nunca paso la aspiradora, pero mis padres me dan treinta euros al mes.** **A la semana** = per week; **al mes** = per month!",
+     "who": "sam"
+    },
+    {
+     "id": "freqscale",
+     "start": 317.788,
+     "end": 334.236,
+     "cap": "**Sol:** Frequency scale: **nunca**, **de vez en cuando**, **a veces**, **a menudo**, **los sábados / los fines de semana**, **una vez / dos veces a la semana**, **cada día / todos los días**, **siempre**. Place it first or last: **Los fines de semana lavo el coche.**",
+     "who": "sol"
+    },
+    {
+     "id": "nunca",
+     "start": 334.536,
+     "end": 345.693,
+     "cap": "**Tilde:** Two spots for **nunca**: **Nunca cocino** OR **No cocino nunca**. Spanish loves a **double negative** because **no** warns listeners early — NEVER **Cocino nunca**!",
+     "who": "tilde"
+    },
+    {
+     "id": "jar",
+     "start": 345.993,
+     "end": 360.372,
+     "cap": "**Sol:** **La paga** (**¿Cuánto te dan de paga?**): **Recibo veinte dólares a la semana**, **Gano diez euros cuando lavo el coche**, **Mis padres me dan cincuenta dólares al mes** (**me** before the verb; **mi madre me da**!), **Con mi dinero compro ropa y videojuegos**, **Ahorro un poco cada semana**.",
+     "who": "sol"
+    },
+    {
+     "id": "mathcheck",
+     "start": 360.672,
+     "end": 379.659,
+     "cap": "**Sam:** Yearly pocket-money showdown! Arjun gets **$20 a week** (20 × 52 = **$1,040 a year**); Priya gets **$80 a month** (80 × 12 = **$960 a year**). Arjun gets **$80 more** — **Arjun recibe más que Priya**!",
+     "who": "sam"
+    },
+    {
+     "id": "numbers",
+     "start": 379.959,
+     "end": 395.873,
+     "cap": "**Señora Cruz:** Numbers 20–100! Hook: **Small number + -nta**! Only **20 veinte** breaks it, then **30 treinta, 40 cuarenta, 50 cincuenta, 60 sesenta, 70 setenta, 80 ochenta, 90 noventa**, and 100 = **cien** (**cien dólares**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "numtraps",
+     "start": 396.173,
+     "end": 412.515,
+     "cap": "**Tilde:** 21–29 are **ONE word**: **veinticinco, veintiocho**, accents on **veintidós, veintitrés, veintiséis**. 31–99 use **THREE words** with **y** (**cuarenta y ocho**). Before masculine nouns, **uno → un**: **veintiún dólares, treinta y un euros** — keep the accent on **dólares**!",
+     "who": "tilde"
+    },
+    {
+     "id": "worked",
+     "start": 412.815,
+     "end": 428.025,
+     "cap": "**Señora Cruz:** Worked! 35 dollars a week → **Mis padres me dan treinta y cinco dólares a la semana.** 75 → **setenta y cinco**. Never iron → **Nunca plancho / No plancho nunca.** Twice a week → **Lavo los platos dos veces a la semana.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "opinions",
+   "title": "Opinions about chores",
+   "short": "Opinions",
+   "card": true,
+   "start": 428.925,
+   "end": 522.725,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 430.725,
+     "end": 446.811,
+     "cap": "**Sam:** Sofía: **Odio planchar. ¡Es un rollo!** Pablo: **No me importa pasar la aspiradora.** Mei: **Mi hermano no hace nada. ¡Es injusto!** After opinion verbs, the chore stays an **infinitive** — Spanish's '-ing'!",
+     "who": "sam"
+    },
+    {
+     "id": "opverbs",
+     "start": 447.111,
+     "end": 466.14,
+     "cap": "**Verbo:** Positive: **me gusta cocinar**, **me encanta regar las plantas**, **no me importa poner la mesa**, **me da igual**. Negative: **odio planchar**, **no me gusta nada limpiar el baño**, **detesto sacar la basura**, **prefiero no hacer nada**. **Gusta** stays **SINGULAR** with infinitives: **Me gusta cocinar y lavar el coche**!",
+     "who": "verbo"
+    },
+    {
+     "id": "adjectives",
+     "start": 466.44,
+     "end": 482.867,
+     "cap": "**Tilde:** Describe chores with **es**: **justo**, **injusto**, **un rollo** (a drag), **aburrido**, **útil**, **fácil / difícil**, **asqueroso** (disgusting), **importante**. Infinitives are **masculine singular**: **Pasar la aspiradora es aburrido, pero es útil** — NEVER **aburrida**!",
+     "who": "tilde"
+    },
+    {
+     "id": "views",
+     "start": 483.167,
+     "end": 496.159,
+     "cap": "**Señora Cruz:** Give a view with a reason! **Pienso que es injusto porque yo hago todo** — **que** ('that') is compulsory! Also **Creo que todos deben ayudar en casa** and **En mi opinión, hay que compartir las tareas**!",
+     "who": "cruz"
+    },
+    {
+     "id": "compare",
+     "start": 496.459,
+     "end": 508.533,
+     "cap": "**Sol:** Compare who helps! **Mi hermano no hace nada**, **Mi hermana hace más que yo**, **Yo hago menos que mis padres**, **Mi padre cocina y mi madre lava los platos**. **Nada / nadie** work like **nunca**: **Nadie limpia el cuarto de baño** = **No limpia nadie**!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 508.833,
+     "end": 521.825,
+     "cap": "**Señora Cruz:** Worked! Rubbish + lazy brother → **Odio sacar la basura porque es asqueroso, y mi hermano no hace nada.** Ironing → **Odio planchar.** Unfair → **Pienso que es injusto porque mi hermana hace más que yo.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "weekend",
+   "title": "This weekend: voy a… (chores)",
+   "short": "Weekend plans",
+   "card": true,
+   "start": 522.725,
+   "end": 621.283,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 524.525,
+     "end": 542.147,
+     "cap": "**Sam:** Compare **Normalmente paso la aspiradora** with **Mañana voy a pasar la aspiradora.** Swap the time phrase and switch to the **immediate future** (what you're going to do soon): **ir + a + infinitive**! Tomorrow I'm going to cook → **Mañana voy a cocinar.**",
+     "who": "sam"
+    },
+    {
+     "id": "irtable",
+     "start": 542.447,
+     "end": 557.7,
+     "cap": "**Verbo:** **Ir + a + infinitive**: **voy a lavar el coche**, **vas a poner la mesa**, **va a cortar el césped**, **vamos a limpiar la cocina**, **vais a regar las plantas**, **van a ir de compras**. Keep the infinitive (**voy a hacer la cama**) and NEVER drop **a**!",
+     "who": "verbo"
+    },
+    {
+     "id": "timephrases",
+     "start": 558.0,
+     "end": 574.128,
+     "cap": "**Tilde:** Future phrases: **mañana**, **pasado mañana**, **esta tarde**, **esta noche**, **este fin de semana**, **el sábado**, **la semana que viene / la próxima semana**. Watch: **mañana** = tomorrow, **la mañana** = morning! Negatives put **no** first: **Este fin de semana no voy a planchar.**",
+     "who": "tilde"
+    },
+    {
+     "id": "timeline",
+     "start": 574.428,
+     "end": 589.532,
+     "cap": "**Sol:** Time phrases signal the tense! Present habits: **Normalmente hago la cama**, **Los sábados lavo los platos**, **Mi hermano nunca cocina**. Future plans after **hoy**: **Este fin de semana voy a hacer la cama**, **Mañana voy a lavar el coche**, **El domingo mi hermano va a cocinar!**",
+     "who": "sol"
+    },
+    {
+     "id": "mix",
+     "start": 589.832,
+     "end": 605.597,
+     "cap": "**Sol:** Mix obligation and future: **Normalmente no tengo que cocinar, pero mañana voy a preparar una tortilla de patatas.** With a Spanish host family, after lunch and the **sobremesa** (table chat), offer: **¿Pongo la mesa?** or **¿Te ayudo a quitar la mesa?**",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 605.897,
+     "end": 620.383,
+     "cap": "**Señora Cruz:** Worked! Saturday → **El sábado voy a lavar el coche.** Parents negative → **Este fin de semana mis padres no van a limpiar el cuarto de baño.** 'Not going to go shopping' → **No vamos a ir de compras** (**ir** twice!).",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 621.283,
+   "end": 699.917,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 623.083,
+     "end": 627.392,
+     "cap": "**Señora Cruz:** Before the bell — three memory hooks and six exam traps that save easy marks!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 627.692,
+     "end": 639.169,
+     "cap": "**Sol:** Three hooks! 1) **Go, go, yo! — hago, pongo, tengo, salgo.** 2) **Hay que = house rule; tengo que = my job.** 3) **Small number + -nta** (**treinta** to **noventa**; only **veinte** breaks it!).",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 639.469,
+     "end": 647.704,
+     "cap": "**Verbo:** Trap 1: Writing **teno / tieno** instead of **tengo**, or breaking the boot (**tienemos, riegamos** ✗ → **tenemos, regamos** ✓)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t2",
+     "start": 648.004,
+     "end": 658.372,
+     "cap": "**Verbo:** Trap 2: Dropping **que** (**tengo lavar** ✗) or conjugating after it (**tengo que lavar** ✓) — AND mixing **no tengo que** (don't have to) with **no debo** (mustn't)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t3",
+     "start": 658.672,
+     "end": 670.043,
+     "cap": "**Tilde:** Trap 3: Dropping personal **a** (**paseo al perro** ✓), using **hacer** for washing up (**lavo los platos** ✓), or mixing **ir de compras** (fun) with **hacer la compra** (food)!",
+     "who": "tilde"
+    },
+    {
+     "id": "t4",
+     "start": 670.343,
+     "end": 680.625,
+     "cap": "**Tilde:** Trap 4: Splitting **veinticinco** (**veinte y cinco** ✗), dropping accents (**veintidós, veintitrés, veintiséis, dólares**), or losing **me** in **mis padres me dan**!",
+     "who": "tilde"
+    },
+    {
+     "id": "t5",
+     "start": 680.925,
+     "end": 690.355,
+     "cap": "**Señora Cruz:** Trap 5: Plural **gustan** (**Me gusta cocinar y planchar** ✓), feminine **aburrida** (**planchar es aburrido** ✓), or missing **no** (**no hace nada**, **no plancho nunca**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "t6",
+     "start": 690.655,
+     "end": 699.017,
+     "cap": "**Sam:** Trap 6: Dropping **a** (**voy lavar** ✗ → **voy a lavar** ✓) or conjugating after **voy a** (**voy a hacer la cama** ✓, NEVER **voy a hago**)!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 699.917,
+   "end": 831.82,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 701.717,
+     "end": 706.901,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 707.201,
+     "end": 713.985,
+     "cap": "**Señora Cruz:** Question 1: Say 'I set the table, I walk the dog, and I water the plants' — watch **-go**, personal **a**, and **e → ie**!",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 718.285,
+     "end": 723.96,
+     "cap": "**Señora Cruz:** **Pongo la mesa, paseo al perro y riego las plantas.** (**pongo**, **a + el = al**, **riego**!)",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 724.26,
+     "end": 731.215,
+     "cap": "**Verbo:** Question 2: Say 'We have to clear the table, and you don't have to iron' (to a friend, **tú**) — watch the boot!",
+     "who": "verbo"
+    },
+    {
+     "id": "a2",
+     "start": 735.515,
+     "end": 742.384,
+     "cap": "**Verbo:** **Tenemos que quitar la mesa, y no tienes que planchar.** (**tenemos** outside the boot; infinitives after **que**!)",
+     "who": "verbo"
+    },
+    {
+     "id": "q3",
+     "start": 742.684,
+     "end": 749.084,
+     "cap": "**Tilde:** Question 3: Say 'My parents give me 35 dollars a week, and I never iron' (**nunca** before the verb)!",
+     "who": "tilde"
+    },
+    {
+     "id": "a3",
+     "start": 753.384,
+     "end": 762.301,
+     "cap": "**Tilde:** **Mis padres me dan treinta y cinco dólares a la semana, y nunca plancho.** (Keep **me**, three words for 35, accent on **dólares**!)",
+     "who": "tilde"
+    },
+    {
+     "id": "q4",
+     "start": 762.601,
+     "end": 769.236,
+     "cap": "**Sol:** Question 4: Translate 'I hate taking out the rubbish because it's disgusting, and my brother doesn't do anything'!",
+     "who": "sol"
+    },
+    {
+     "id": "a4",
+     "start": 773.536,
+     "end": 782.069,
+     "cap": "**Sol:** **Odio sacar la basura porque es asqueroso, y mi hermano no hace nada.** (Infinitive **sacar**, masculine **asqueroso**, **no… nada**!)",
+     "who": "sol"
+    },
+    {
+     "id": "q5",
+     "start": 782.369,
+     "end": 789.111,
+     "cap": "**Señora Cruz:** Question 5: Rewrite **Normalmente lavo el coche** for Saturday (**El sábado**), plus 'This weekend we're not going to go shopping'!",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 793.411,
+     "end": 802.093,
+     "cap": "**Señora Cruz:** **El sábado voy a lavar el coche. Este fin de semana no vamos a ir de compras.** (**voy a** + infinitive, **ir** twice!)",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 802.393,
+     "end": 807.748,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Ayudar en casa drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 808.048,
+     "end": 823.792,
+     "cap": "**Sam:** Take two — ready for the fridge! **Tengo que lavar los platos y paseo al perro. Recibo veinticinco dólares y nunca plancho. Mi hermano no hace nada, ¡y planchar es aburrido! ¡Mañana voy a hacer la cama!**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 824.092,
+     "end": 830.62,
+     "cap": "**Señora Cruz:** **¡Perfecto!** Every trap fixed — maybe your parents will raise your **paga**! Remember: **¡En esta casa, hay que ayudar!**",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 831.82
+}

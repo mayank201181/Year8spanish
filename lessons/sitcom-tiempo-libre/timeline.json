@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "El tiempo libre — Free Time",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.977,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 7.619,
+     "cap": "Room S3, Marina Cove School, Singapore. Sam is texting his Spanish exchange partner about free time.",
+     "who": "narr"
+    },
+    {
+     "id": "draft",
+     "start": 7.919,
+     "end": 25.796,
+     "cap": "**Sam:** Rate my chat! **Juego la guitarra y salo con mis amigos. Me gusta los videojuegos, pero las noticias es aburrido. El sábado siempre voy a el cine. ¿Quieres vas al cine? No puedemos porque tengo estudiar.**",
+     "who": "sam"
+    },
+    {
+     "id": "verbo",
+     "start": 26.096,
+     "end": 34.757,
+     "cap": "**Verbo:** My cape is shaking! Never **juego** a guitar or say **salo** — and **¿Quieres vas?** plus **puedemos** broke two verb rules!",
+     "who": "verbo"
+    },
+    {
+     "id": "tilde",
+     "start": 35.057,
+     "end": 42.417,
+     "cap": "**Tilde:** ¡Ay! **Me gusta los videojuegos** missed its **-n**, **las noticias** is plural, and **a el** forgot to lock into **al**!",
+     "who": "tilde"
+    },
+    {
+     "id": "sol",
+     "start": 42.717,
+     "end": 48.456,
+     "cap": "**Sol:** Plus **el sábado** clashes with **siempre**, and **tengo estudiar** dropped **que**! Put that phone down!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 48.756,
+     "end": 56.393,
+     "cap": "**Señora Cruz:** Breathe, Sam! Every chat starts with **¿Qué haces en tu tiempo libre?** — let's build hobbies, opinions, longer sentences, and plans!",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 56.693,
+     "end": 65.12,
+     "cap": "**Sam:** Five steps to save my chat: activities, **gustar** and **preferir**, five-part sentences, TV and music, and making plans!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 65.42,
+     "end": 70.177,
+     "cap": "**¡NO ME DIGAS!** — Episode 6: El tiempo libre — Free Time.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "activities",
+   "title": "Free-time activities",
+   "short": "Activities",
+   "card": true,
+   "start": 71.977,
+   "end": 177.277,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 73.777,
+     "end": 89.308,
+     "cap": "**Señora Cruz:** Spot the **cognates** (English look-alikes): **chatear, cocinar, bailar, sacar fotos, montar en bici**. **TOCar = TOuCh** for instruments (**toco la guitarra**); **jugar a** for games!",
+     "who": "cruz"
+    },
+    {
+     "id": "chunks1",
+     "start": 89.608,
+     "end": 102.28,
+     "cap": "**Sol:** Board one (chunks): **veo la tele**, **escucho música**, **leo**, **salgo con mis amigos**, **voy al cine**, **voy de compras**, **juego a los videojuegos**, **toco la guitarra / el piano**!",
+     "who": "sol"
+    },
+    {
+     "id": "chunks2",
+     "start": 102.58,
+     "end": 112.564,
+     "cap": "**Sol:** Board two: **bailo**, **canto**, **dibujo**, **navego por internet**, **chateo**, **saco fotos**, **cocino**, **monto en bici**. Both **la tele** and **la bici** are feminine!",
+     "who": "sol"
+    },
+    {
+     "id": "regulars",
+     "start": 112.864,
+     "end": 128.757,
+     "cap": "**Verbo:** **Conjugate** by dropping **-ar / -er / -ir** from the **infinitive** (base verb): **escucho… escuchan**, **leo… leen**. **Salir** is regular except **yo salgo** (like **hago deporte**)!",
+     "who": "verbo"
+    },
+    {
+     "id": "irregulars",
+     "start": 129.057,
+     "end": 148.236,
+     "cap": "**Verbo:** Three irregulars: **ir** (**voy… van**), **ver** (**veo… ven**), and **jugar** (u→ue: **juego… juegan**). Everyday verbs keep old shapes — like English 'go / went'!",
+     "who": "verbo"
+    },
+    {
+     "id": "littlewords",
+     "start": 148.536,
+     "end": 164.323,
+     "cap": "**Tilde:** **a + el = al** (**voy al cine**), yet **a + los** NEVER contracts (**juego a los videojuegos**)! Say **voy de compras**, **toco el piano** (no **a**), and **escucho música**!",
+     "who": "tilde"
+    },
+    {
+     "id": "worked",
+     "start": 164.623,
+     "end": 176.377,
+     "cap": "**Señora Cruz:** Worked practice! **Toco la guitarra y escucho música.** **Salgo con mis amigos.** Brother: **Mi hermano va al cine.** We watch TV: **Vemos la tele.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "gustar",
+   "title": "Gustar, encantar, interesar & preferir",
+   "short": "Likes & Dislikes",
+   "card": true,
+   "start": 177.277,
+   "end": 291.432,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 179.077,
+     "end": 195.952,
+     "cap": "**Sam:** Why **Me gusta la música** and **Me gusta bailar y cantar**, yet **Me gustan los videojuegos**? **Gustar** = **'to please'**! The thing liked is the **subject** — use **N for 'numerous'**!",
+     "who": "sam"
+    },
+    {
+     "id": "pronouns",
+     "start": 196.252,
+     "end": 208.22,
+     "cap": "**Señora Cruz:** Swap the **indirect pronoun** (who is pleased): **me, te, le, nos, os, les**. Always add **a** before a named person: **A mi hermana le gusta leer.**",
+     "who": "cruz"
+    },
+    {
+     "id": "family",
+     "start": 208.52,
+     "end": 222.899,
+     "cap": "**Sol:** Four verbs work like **gustar**: **encantar** (**Me encantan los dibujos animados**), **chiflar** (**Me chifla el baloncesto**), **interesar** (**la música clásica**), **aburrir** (**las noticias**).",
+     "who": "sol"
+    },
+    {
+     "id": "rules",
+     "start": 223.199,
+     "end": 236.575,
+     "cap": "**Tilde:** Three rules! 1) Keep the article: **Me gusta la música**. 2) Never **me encanta mucho / muy**. 3) **No** goes BEFORE the pronoun: **No me gustan nada los concursos.**",
+     "who": "tilde"
+    },
+    {
+     "id": "ladder",
+     "start": 236.875,
+     "end": 248.437,
+     "cap": "**Sol:** Seven-step opinion ladder: **me chifla** → **me encanta** → **me gusta mucho** → **me gusta** → **no me gusta** → **no me gusta nada** → **odio** (normal verb: **odio bailar**!).",
+     "who": "sol"
+    },
+    {
+     "id": "preferir",
+     "start": 248.737,
+     "end": 266.423,
+     "cap": "**Verbo:** **Preferir** (e→ie) is a normal **boot verb** (middle vowel shifts inside): **prefiero, prefieres, prefiere, prefieren**; outside sit **preferimos, preferís**! **Prefiero leer.**",
+     "who": "verbo"
+    },
+    {
+     "id": "worked1",
+     "start": 266.723,
+     "end": 279.757,
+     "cap": "**Señora Cruz:** Worked practice! **Me encantan los videojuegos.** Films: **Me gustan las películas.** Brother: **A mi hermano le gusta leer, pero prefiere salir.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 280.057,
+     "end": 290.532,
+     "cap": "**Señora Cruz:** Check the family! **Me aburren las noticias** (plural → **aburren**). **Nos interesan los documentales** — **nos** says who; **interesan** agrees with documentaries!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "builder",
+   "title": "Describing what you do: who, where, when",
+   "short": "Sentence Builder",
+   "card": true,
+   "start": 291.432,
+   "end": 396.924,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 293.232,
+     "end": 307.525,
+     "cap": "**Señora Cruz:** Five chunks: **Los domingos voy de compras en el centro comercial con mi prima porque es divertido.** Frame: **When → What → Where → Who with → Opinion!**",
+     "who": "cruz"
+    },
+    {
+     "id": "train",
+     "start": 307.825,
+     "end": 317.575,
+     "cap": "**Sol:** Five-carriage train! **Los sábados** + **juego al tenis** + **en el parque** + **con mi hermano** + **porque es divertido.**",
+     "who": "sol"
+    },
+    {
+     "id": "who",
+     "start": 317.875,
+     "end": 333.363,
+     "cap": "**Tilde:** **¿Con quién?** **con mi hermano / mis amigos / mi familia**. **Solo** (boy) / **sola** (girl) agrees with YOU: **Leo sola**, **Escucho música solo**. Fossils: **conmigo**, **contigo**!",
+     "who": "tilde"
+    },
+    {
+     "id": "where",
+     "start": 333.663,
+     "end": 345.46,
+     "cap": "**Sol:** **¿Dónde?** Seven handy places: **en casa** (no article!), **en mi dormitorio**, **en el parque**, **en el centro comercial**, **en el polideportivo**, **en la playa**, **en el centro**.",
+     "who": "sol"
+    },
+    {
+     "id": "when",
+     "start": 345.76,
+     "end": 364.32,
+     "cap": "**Verbo:** **¿Cuándo?** **después del colegio**, **por la mañana / tarde / noche**, **todos los días**, **una vez a la semana**, **siempre · a menudo · a veces · nunca**. **LOS = LOtS of Saturdays**!",
+     "who": "verbo"
+    },
+    {
+     "id": "connectives",
+     "start": 364.62,
+     "end": 382.199,
+     "cap": "**Señora Cruz:** Glue sentences with **connectives** (**y, pero, también, además, porque**): **Después del colegio veo la tele en casa, pero los fines de semana salgo con mis amigos.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked",
+     "start": 382.499,
+     "end": 396.024,
+     "cap": "**Señora Cruz:** Worked builds! **Después del colegio juego a los videojuegos en casa con mi hermano porque es divertido.** **Los sábados voy de compras con mi madre.** **Leo sola en mi dormitorio.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "title": "TV, films and music",
+   "short": "TV, Films & Music",
+   "card": true,
+   "start": 396.924,
+   "end": 501.221,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 398.724,
+     "end": 413.679,
+     "cap": "**Sam:** Spot **divertido** changing! **El rap es divertido** · **las comedias son divertidas** · **los dibujos animados son divertidos**. Both verb (**es / son**) AND adjective agree!",
+     "who": "sam"
+    },
+    {
+     "id": "tv",
+     "start": 413.979,
+     "end": 429.936,
+     "cap": "**Sol:** Eight TV genres: **dibujos animados** (MX: **caricaturas**), **comedias**, **documentales**, **series**, **concursos**, **noticias**, **deportes**, **telenovelas**. **Mi serie favorita es La casa de papel.**",
+     "who": "sol"
+    },
+    {
+     "id": "filmsmusic",
+     "start": 430.236,
+     "end": 445.575,
+     "cap": "**Sol:** Films: **de**-labels NEVER change (**de acción, de terror, de ciencia ficción**), while **románticas** agrees! Music: **pop, rap, rock, clásica, electrónica**. **Me chifla Rosalía!**",
+     "who": "sol"
+    },
+    {
+     "id": "adjectives",
+     "start": 445.875,
+     "end": 460.765,
+     "cap": "**Señora Cruz:** Adjectives go AFTER the noun! 4-form: **divertido, aburrido, gracioso, tonto**. 2-form (**-e/-es**): **emocionante, interesante, relajante**. Plus **Es guay** and **Creo que…**!",
+     "who": "cruz"
+    },
+    {
+     "id": "watchout",
+     "start": 461.065,
+     "end": 477.684,
+     "cap": "**Tilde:** Four traps! **El programa** is masculine (**mi programa favorito**). **Las noticias** is ALWAYS plural (**son aburridas**). Singular **una serie** has NO **-s**. **Favorito** agrees too!",
+     "who": "tilde"
+    },
+    {
+     "id": "worked1",
+     "start": 477.984,
+     "end": 488.757,
+     "cap": "**Señora Cruz:** Worked TV opinions! 'I don't like the news because it is boring' → **No me gustan las noticias porque son aburridas.** Game shows → **Los concursos son aburridos.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 489.057,
+     "end": 500.321,
+     "cap": "**Señora Cruz:** Worked films & music! Horror films → **Me encantan las películas de terror porque son emocionantes.** Classical music → **Me gusta la música clásica porque es relajante.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "plans",
+   "title": "Making plans: ¿Quieres salir?",
+   "short": "Making Plans",
+   "card": true,
+   "start": 501.221,
+   "end": 626.299,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 503.021,
+     "end": 514.819,
+     "cap": "**Sol:** Carmen & Diego's chat! **¿Quieres ir al cine el sábado?** — **No puedo, tengo que estudiar. ¿El domingo?** — **¡Vale! ¿Dónde quedamos?** — **Delante del cine.** — **¿A qué hora? A las seis.**",
+     "who": "sol"
+    },
+    {
+     "id": "invite",
+     "start": 515.119,
+     "end": 527.257,
+     "cap": "**Señora Cruz:** Invite: **¿Quieres** + infinitive? (**¿Quieres ir al cine?**) or **¿Te apetece salir?** Accept: **Sí, vale. ¡Qué buena idea! ¡Claro!** or **Sí, me gustaría.**",
+     "who": "cruz"
+    },
+    {
+     "id": "refuse",
+     "start": 527.557,
+     "end": 544.624,
+     "cap": "**Sam:** Refuse politely: **Lo siento, no puedo porque tengo que** + infinitive (**hacer los deberes, estudiar, ayudar en casa, visitar a mis abuelos**) — or **no tengo dinero**. Never drop **que**!",
+     "who": "sam"
+    },
+    {
+     "id": "quedar",
+     "start": 544.924,
+     "end": 563.74,
+     "cap": "**Sol:** **Quedar** = arrange to meet! **¿Dónde quedamos?** (**delante del cine, en la plaza, en la estación de MRT**) — **¿A qué hora?** (**A las cinco / A la una**). Latin America: **¿Dónde nos vemos?**",
+     "who": "sol"
+    },
+    {
+     "id": "boot",
+     "start": 564.04,
+     "end": 582.301,
+     "cap": "**Verbo:** **Draw the boot!** Inside: **quiero, quieres, quiere, quieren** (e→ie) & **puedo, puedes, puede, pueden** (o→ue). Outside (**nosotros, vosotros**): **queremos, queréis, podemos, podéis**! Plus **tener**!",
+     "who": "verbo"
+    },
+    {
+     "id": "future",
+     "start": 582.601,
+     "end": 601.673,
+     "cap": "**Verbo:** **Immediate future** (**ir + a + infinitive**): **voy a ver**, **vas a jugar**, **vamos a ir al cine**. **El sábado vamos a ir al centro comercial y después vamos a comer churros.**",
+     "who": "verbo"
+    },
+    {
+     "id": "worked1",
+     "start": 601.973,
+     "end": 611.957,
+     "cap": "**Señora Cruz:** Worked invite & refusal! **¿Quieres jugar al tenis el domingo?** — **No puedo porque tengo que hacer los deberes.** Or: **No puedo porque tengo que estudiar.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 612.257,
+     "end": 625.399,
+     "cap": "**Señora Cruz:** Worked plans & boot check! **El sábado vamos a ir al cine.** **Voy a ver una película.** Outside the boot: **podemos** (NOT **puedemos**); inside: **quieren**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 626.299,
+   "end": 715.024,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 628.099,
+     "end": 632.365,
+     "cap": "**Señora Cruz:** Before the bell — four memory hooks and six exam traps that save easy marks!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 632.665,
+     "end": 647.556,
+     "cap": "**Sol:** Four hooks! 1) **TOCar = TOuCh**. 2) **N for 'numerous'** (**gustan**). 3) **LOS = LOtS of Saturdays**. 4) **Draw the boot** (outside = no change: **queremos, podemos**).",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 647.856,
+     "end": 657.712,
+     "cap": "**Verbo:** Trap 1: **Juego la guitarra**, **Salo con mis amigos**, or **Voy a el cine**! Fix: **Toco la guitarra**, **Salgo con mis amigos**, and lock **Voy al cine**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t2",
+     "start": 658.012,
+     "end": 668.913,
+     "cap": "**Tilde:** Trap 2: **Yo gusto**, **Me gusta música**, **Me gusta los videojuegos**, or **Me encanta mucho**! Fix: **Me gusta la música**, **Me gustan los videojuegos**, **Me encanta** alone!",
+     "who": "tilde"
+    },
+    {
+     "id": "t3",
+     "start": 669.213,
+     "end": 678.429,
+     "cap": "**Sol:** Trap 3: writing **el sábado** for every Saturday, or wrong **solo / sola**! Fix: **los sábados** for habits, and match **solo** (boy) / **sola** (girl) to the speaker!",
+     "who": "sol"
+    },
+    {
+     "id": "t4",
+     "start": 678.729,
+     "end": 690.271,
+     "cap": "**Señora Cruz:** Trap 4: **Las noticias es aburrido** or **las comedias son divertido**! Fix: **Las noticias son aburridas**, **las comedias son divertidas**, **mi programa favorito**!",
+     "who": "cruz"
+    },
+    {
+     "id": "t5",
+     "start": 690.571,
+     "end": 705.013,
+     "cap": "**Verbo:** Trap 5: **quiero voy**, **tengo estudiar**, or **puedemos / quieréis**! Fix: **quiero ir**, **tengo que estudiar**, and outside the boot: **podemos, queréis**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t6",
+     "start": 705.313,
+     "end": 714.124,
+     "cap": "**Tilde:** Trap 6: missing accents! Keep every mark on **película, música, ciencia ficción, jugáis, queréis, podéis**, and **sábado**!",
+     "who": "tilde"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 715.024,
+   "end": 841.743,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 716.824,
+     "end": 722.008,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 722.308,
+     "end": 728.047,
+     "cap": "**Señora Cruz:** Question 1: Say 'I play the guitar and I go out with my friends' — watch **tocar** and irregular **salir**!",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 732.347,
+     "end": 738.533,
+     "cap": "**Señora Cruz:** **Toco la guitarra y salgo con mis amigos.** Instruments take **tocar**, and **yo** of **salir** is **salgo**!",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 738.833,
+     "end": 744.743,
+     "cap": "**Tilde:** Question 2: Translate 'I love video games, and I like music' — watch **-n** and the article!",
+     "who": "tilde"
+    },
+    {
+     "id": "a2",
+     "start": 749.043,
+     "end": 756.68,
+     "cap": "**Tilde:** **Me encantan los videojuegos y me gusta la música.** Plural → **encantan**; general noun keeps **la**!",
+     "who": "tilde"
+    },
+    {
+     "id": "q3",
+     "start": 756.98,
+     "end": 762.804,
+     "cap": "**Sol:** Question 3: Say 'On Saturdays I go shopping with my mum' — **el sábado** or **los sábados**?",
+     "who": "sol"
+    },
+    {
+     "id": "a3",
+     "start": 767.104,
+     "end": 774.741,
+     "cap": "**Sol:** **Los sábados voy de compras con mi madre.** **LOS = LOtS of Saturdays**, and **ir de compras** has no article!",
+     "who": "sol"
+    },
+    {
+     "id": "q4",
+     "start": 775.041,
+     "end": 780.503,
+     "cap": "**Señora Cruz:** Question 4: Translate 'I don't like the news because it is boring' — watch **las noticias**!",
+     "who": "cruz"
+    },
+    {
+     "id": "a4",
+     "start": 784.803,
+     "end": 791.523,
+     "cap": "**Señora Cruz:** **No me gustan las noticias porque son aburridas.** **Las noticias** is feminine plural — all three agree!",
+     "who": "cruz"
+    },
+    {
+     "id": "q5",
+     "start": 791.823,
+     "end": 798.159,
+     "cap": "**Verbo:** Question 5: Translate 'I can't because I have to study' — and what is the **nosotros** form of **poder**?",
+     "who": "verbo"
+    },
+    {
+     "id": "a5",
+     "start": 802.459,
+     "end": 810.693,
+     "cap": "**Verbo:** **No puedo porque tengo que estudiar.** Outside the boot, **nosotros** of **poder** is **podemos** (NOT **puedemos**)!",
+     "who": "verbo"
+    },
+    {
+     "id": "outro",
+     "start": 810.993,
+     "end": 816.263,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and El tiempo libre drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 816.563,
+     "end": 834.077,
+     "cap": "**Sam:** Take two! **Toco la guitarra y salgo con mis amigos. Me gustan los videojuegos, pero las noticias son aburridas. Los sábados voy al cine. ¿Quieres ir al cine? No podemos porque tengo que estudiar.**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 834.377,
+     "end": 840.543,
+     "cap": "**Señora Cruz:** **¡Perfecto!** Four messy texts fixed — press send, Sam! Now Carmen just replied: **¡Vale! ¿Dónde quedamos?**",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 841.743
+}

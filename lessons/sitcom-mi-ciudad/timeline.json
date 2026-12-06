@@ -1,0 +1,570 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Describing My Town & Extended Writing",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 74.367,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.125,
+     "cap": "Room S3, Marina Cove School, Singapore. Ten minutes before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "email",
+     "start": 6.425,
+     "end": 22.297,
+     "cap": "**Sam:** Hear my exchange email! **Mi ciudad es histórico y moderna y histórica. Es en el sur, tiene seis millones habitantes. El bueno es que hay muy tráfico y demasiado gente. ¡Ayer voy al parque!**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 22.597,
+     "end": 31.088,
+     "cap": "**Tilde:** ¡Ay! Feminine **ciudad** needs **histórica**, **y** before **hi-** flips to **e** (**moderna e histórica**), and **millones** needs **de**!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 31.388,
+     "end": 39.772,
+     "cap": "**Verbo:** My cape is trembling! Location ALWAYS uses **está**, NEVER **es** — and **Ayer voy** puts a present verb after yesterday!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 40.072,
+     "end": 48.733,
+     "cap": "**Sol:** Plus **El bueno** should be **Lo bueno**, **muy** NEVER precedes a noun (**mucho tráfico**), and **gente** is feminine (**demasiada gente**)! Don't hit send!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 49.033,
+     "end": 56.841,
+     "cap": "**Señora Cruz:** Relax, Sam — your Spanish is growing up! **Voy al parque** is three words; today we'll turn it into 21 words and master three time frames!",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 57.141,
+     "end": 66.848,
+     "cap": "**Sam:** Five steps to save my email: describing a town, **lo bueno y lo malo**, connectives and intensifiers, extended sentences, and three time frames!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 67.148,
+     "end": 72.567,
+     "cap": "**¡NO ME DIGAS!** — Episode 10: Describing My Town & Extended Writing.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "town",
+   "title": "Describing a town",
+   "short": "Describing a town",
+   "card": true,
+   "start": 74.367,
+   "end": 184.788,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 76.167,
+     "end": 85.553,
+     "cap": "**Señora Cruz:** Spot the pattern: **Mi pueblo es tranquilo**, **Mi ciudad es tranquila**, yet **grande** stays identical! Predict **histórico** for **mi ciudad**: **Mi ciudad es histórica!**",
+     "who": "cruz"
+    },
+    {
+     "id": "agreement",
+     "start": 85.853,
+     "end": 100.829,
+     "cap": "**Tilde:** **Noun gender** (masculine or feminine label) drives **adjective agreement**! **El pueblo / barrio** → **-o**; **la ciudad** → **-a**; **-e** or consonant stays fixed! Plurals add **-s / -es**, and adjectives go **AFTER** the noun!",
+     "who": "tilde"
+    },
+    {
+     "id": "adjectives",
+     "start": 101.129,
+     "end": 116.383,
+     "cap": "**Sol:** Twelve town adjectives: **histórico/a, moderno/a, turístico/a, tranquilo/a, ruidoso/a, sucio/a, limpio/a, animado/a, pequeño/a, bonito/a, grande, industrial**. With city names, add the noun: **Sevilla es una ciudad preciosa!**",
+     "who": "sol"
+    },
+    {
+     "id": "location",
+     "start": 116.683,
+     "end": 128.907,
+     "cap": "**Verbo:** Location ALWAYS uses **estar** (Latin **stare**, 'to stand'), NEVER **ser**! **Mi ciudad está situada en el norte de Inglaterra**; **Mi pueblo está situado en la costa**. **Situado/a** agrees too!",
+     "who": "verbo"
+    },
+    {
+     "id": "map",
+     "start": 129.207,
+     "end": 142.305,
+     "cap": "**Sol:** Spain compass! **Norte** (**Santander, A Coruña**), **centro** (**Madrid**), **este** (**Valencia, Barcelona**), **sur** (**Sevilla, Málaga**), **oeste**, plus **en la costa, en las montañas, en el campo, cerca de**!",
+     "who": "sol"
+    },
+    {
+     "id": "size",
+     "start": 142.605,
+     "end": 158.499,
+     "cap": "**Tilde:** Size uses **tener** + number + **habitantes**! **Mi pueblo tiene unos dos mil habitantes** (**mil** never takes **un** or **-s**). **Singapur tiene unos seis millones de habitantes** — **millones** ALWAYS needs **de**!",
+     "who": "tilde"
+    },
+    {
+     "id": "worked1",
+     "start": 158.799,
+     "end": 172.9,
+     "cap": "**Señora Cruz:** Worked city: **Sevilla es una ciudad histórica y muy animada. Está situada en el sur de España.** Small and quiet? **Mi pueblo es pequeño y tranquilo** or **Mi ciudad es pequeña y tranquila.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 173.2,
+     "end": 183.888,
+     "cap": "**Señora Cruz:** Worked village: **Mi pueblo está en las montañas y tiene unos dos mil habitantes.** On the coast? **Mi ciudad está situada en la costa** — NEVER **es**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "proscons",
+   "title": "Lo bueno y lo malo",
+   "short": "Lo bueno y lo malo",
+   "card": true,
+   "start": 184.788,
+   "end": 279.955,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 186.588,
+     "end": 198.535,
+     "cap": "**Sol:** Pablo writes about Madrid: **Lo bueno de Madrid es que hay muchos museos. Lo malo es que hay demasiado tráfico. Lo mejor es que hay un parque enorme, el Retiro.** Why **lo**, not **el**?",
+     "who": "sol"
+    },
+    {
+     "id": "neuter",
+     "start": 198.835,
+     "end": 213.917,
+     "cap": "**Señora Cruz:** **Lo** is the **neuter article** for abstract ideas — hook: **Lo = 'the ___ thing'**! (**El bueno** = 'the good one'!) Use **Lo bueno / mejor / malo / peor / más interesante (de…) es que** + sentence, or **es** + noun!",
+     "who": "cruz"
+    },
+    {
+     "id": "reviews",
+     "start": 214.217,
+     "end": 224.159,
+     "cap": "**Sol:** Real-world bonus! Spanish hotel and restaurant reviews open with **Lo mejor: la ubicación. Lo peor: el ruido.** Weigh pros and cons and your writing sounds instantly grown-up!",
+     "who": "sol"
+    },
+    {
+     "id": "problems",
+     "start": 224.459,
+     "end": 240.032,
+     "cap": "**Tilde:** Town problems — before a noun, **mucho / demasiado** agree! Masculine: **mucho tráfico, demasiado ruido, demasiados coches, demasiados turistas**. Feminine: **mucha contaminación, mucha basura, demasiada gente, pocas zonas verdes**!",
+     "who": "tilde"
+    },
+    {
+     "id": "gente",
+     "start": 240.332,
+     "end": 251.361,
+     "cap": "**Verbo:** Crush two traps! **La gente** (people) is **feminine singular**: **hay mucha gente**, **la gente es simpática**! And Spanish double negatives are RIGHT: **No hay nada para los jóvenes**!",
+     "who": "verbo"
+    },
+    {
+     "id": "change",
+     "start": 251.661,
+     "end": 265.421,
+     "cap": "**Señora Cruz:** Saying what you'd change: learn **Me gustaría que hubiera…** ('I'd like there to be…') as a **fixed chunk** — don't edit it! **Me gustaría que hubiera más zonas verdes.** Simpler: **Me gustaría tener…** or **Necesitamos más parques.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked",
+     "start": 265.721,
+     "end": 279.055,
+     "cap": "**Sam:** Balanced worked line: **Lo mejor de mi ciudad es que hay muchos parques, pero lo peor es que no hay nada para los jóvenes.** Plus: **Lo malo es que hay demasiado tráfico.**",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "connectives",
+   "title": "Connectives & intensifiers",
+   "short": "Connectives",
+   "card": true,
+   "start": 279.955,
+   "end": 381.629,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 281.755,
+     "end": 293.552,
+     "cap": "**Sam:** Compare Version A (**Mi barrio es bonito. Mi barrio es ruidoso.**) with Version B (**Mi barrio es bastante bonito; sin embargo, es demasiado ruidoso.**). Three words upgraded it!",
+     "who": "sam"
+    },
+    {
+     "id": "connectives1",
+     "start": 293.852,
+     "end": 304.839,
+     "cap": "**Señora Cruz:** **Connectives** act as joining signposts! Adds: **y, también, además** (what's more). Contrast: **pero** (but), **sin embargo** (however — semicolon before, comma after!), and **aunque** (although — inside one sentence).",
+     "who": "cruz"
+    },
+    {
+     "id": "connectives2",
+     "start": 305.139,
+     "end": 318.536,
+     "cap": "**Verbo:** Reason and result! Reason: **porque** (one word, NO accent, unlike **¿Por qué?** why?) and **ya que** (since). Result: **por eso** (so, that's why) and **así que** (so): **Hay mucho tráfico; por eso voy al colegio en metro.**",
+     "who": "verbo"
+    },
+    {
+     "id": "ytoe",
+     "start": 318.836,
+     "end": 330.463,
+     "cap": "**Tilde:** Sound rule! **When y meets an 'ee', it turns into e!** Before **i-** or **hi-**, swap **y** for **e**: **moderna e histórica**, **bonita e interesante**! (Before **hie-** like **agua y hielo**, keep **y**.)",
+     "who": "tilde"
+    },
+    {
+     "id": "intensifiers",
+     "start": 330.763,
+     "end": 342.133,
+     "cap": "**Sol:** **Intensifiers** are volume knobs before adjectives: **un poco** (a bit — usually negative), **bastante** (quite), **muy** (very), **realmente** (really), **tan** (so — or **tan… como**), and red-alert **demasiado** (too — a complaint)!",
+     "who": "sol"
+    },
+    {
+     "id": "split",
+     "start": 342.433,
+     "end": 358.519,
+     "cap": "**Tilde:** Crucial split! Before an **adjective**, intensifiers NEVER change (**calles demasiado ruidosas**). Before a **noun**, **mucho / demasiado / tanto** agree (**demasiada basura, tanta contaminación, tantos turistas**). NEVER **muy** + noun!",
+     "who": "tilde"
+    },
+    {
+     "id": "worked1",
+     "start": 358.819,
+     "end": 368.227,
+     "cap": "**Señora Cruz:** Worked joining! With **aunque**: **Me gusta mi barrio aunque es un poco aburrido.** With **por eso**: **Hay mucho tráfico; por eso prefiero ir en metro.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 368.527,
+     "end": 380.729,
+     "cap": "**Señora Cruz:** Intensifier or agreement? **Hay demasiados turistas y el casco antiguo es demasiado ruidoso.** (**turistas** = noun → **demasiados**; **ruidoso** = adj → **demasiado** fixed!) Plus: **Hay demasiada basura.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "extended",
+   "title": "Building extended sentences",
+   "short": "Extended writing",
+   "card": true,
+   "start": 381.629,
+   "end": 471.676,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 383.429,
+     "end": 396.443,
+     "cap": "**Sam:** Compare 3-word **Voy al parque.** with 21-word **Los sábados voy al parque con mis amigos y me encanta porque es muy tranquilo; sin embargo, no voy cuando llueve.** The core never changed!",
+     "who": "sam"
+    },
+    {
+     "id": "formula",
+     "start": 396.743,
+     "end": 405.276,
+     "cap": "**Señora Cruz:** Build around a secure core with our **extended-sentence formula**! Hook: **The Very Daring Owl Raced Cheetahs** — **T**ime phrase + **V**erb + **D**etail + **O**pinion + **R**eason + **C**onnective + **C**ontrast!",
+     "who": "cruz"
+    },
+    {
+     "id": "ladder1",
+     "start": 405.576,
+     "end": 415.944,
+     "cap": "**Verbo:** Climb rungs 1 to 4! 1 Verb: **Voy al parque.** (3). 2 + Time: **Los sábados voy al parque.** (5). 3 + Detail: **…con mis amigos.** (8). 4 + Opinion: **…y me encanta.** (11 words!)",
+     "who": "verbo"
+    },
+    {
+     "id": "ladder2",
+     "start": 416.244,
+     "end": 426.591,
+     "cap": "**Sol:** Climb rungs 5 to 7! 5 + Reason: **…porque es muy tranquilo** (15). 6 + Connective: **…; sin embargo,** (17). 7 + Contrast: **…no voy cuando llueve.** — **21 accurate words!**",
+     "who": "sol"
+    },
+    {
+     "id": "variety",
+     "start": 426.891,
+     "end": 439.285,
+     "cap": "**Señora Cruz:** Mix up your sentence starts — don't repeat **Mi ciudad…**! Try **Normalmente…**, **Los fines de semana…**, **Cuando hace buen tiempo…**, **En mi opinión…**, **Para mí…**, **Lo bueno es que…**, **Además…**, or **Por eso…**!",
+     "who": "cruz"
+    },
+    {
+     "id": "repetition",
+     "start": 439.585,
+     "end": 456.759,
+     "cap": "**Tilde:** Cut repetition! Drop subjects, swap **bonito → precioso** and **interesante → impresionante**, and NEVER chain **y… y… y…**! **Mi pueblo es pequeño, bastante tranquilo y muy bonito. Me encanta vivir aquí y lo mejor es que hay una playa preciosa.**",
+     "who": "tilde"
+    },
+    {
+     "id": "worked",
+     "start": 457.059,
+     "end": 470.776,
+     "cap": "**Señora Cruz:** Worked upgrade from **Hay un mercado.**: **Cerca de mi casa hay un mercado bastante grande donde compro fruta los sábados. Me encanta porque es muy animado, aunque a veces hay demasiada gente.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "threeframes",
+   "title": "Past, present & future",
+   "short": "3 time frames",
+   "card": true,
+   "start": 471.676,
+   "end": 619.709,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 473.476,
+     "end": 486.873,
+     "cap": "**Sol:** Carmen's message: **Normalmente voy al centro los sábados. El sábado pasado fui al museo con mi hermano. El sábado que viene voy a ir a la playa.** Three forms of **ir**, each warned by a **time phrase**!",
+     "who": "sol"
+    },
+    {
+     "id": "tenses",
+     "start": 487.173,
+     "end": 505.2,
+     "cap": "**Verbo:** Three time frames! **Preterite** = completed past (**ayer, el verano pasado**); **Present** = routines (**normalmente**); **Immediate future** = **voy / vas / va / vamos / vais / van** + **a** + infinitive (**mañana**).",
+     "who": "verbo"
+    },
+    {
+     "id": "verbs",
+     "start": 505.5,
+     "end": 520.135,
+     "cap": "**Verbo:** Core grid! **ir**: **fui / voy / voy a ir** (we: **fuimos / vamos / vamos a ir**); **visité**, **comí**, **vi**, **compré**, **hice**; and **hay** → **hubo** (one-off event!) / **hay** / **va a haber**!",
+     "who": "verbo"
+    },
+    {
+     "id": "accents",
+     "start": 520.435,
+     "end": 537.181,
+     "cap": "**Tilde:** Regular **yo** preterites NEED an accent: **-é** (**visité, compré**) and **-í** (**comí, salí**). Irregular **fui, vi, hice** take NO accent! Opinions time-travel too: **fue genial → es genial → va a ser genial!**",
+     "who": "tilde"
+    },
+    {
+     "id": "model1",
+     "start": 537.481,
+     "end": 558.836,
+     "cap": "**Señora Cruz:** Traffic-light paragraph — Green (Present): **Vivo en Singapur, una ciudad moderna y muy verde que está situada en el sudeste asiático. Normalmente, los fines de semana voy al centro en metro con mis amigos porque hay muchas tiendas y es bastante animado. Lo malo es que siempre hace demasiado calor.**",
+     "who": "cruz"
+    },
+    {
+     "id": "model2",
+     "start": 559.136,
+     "end": 574.901,
+     "cap": "**Sol:** Red (Past): **El verano pasado fui a Sevilla con mi familia. Visité la catedral y comí churros con chocolate en una plaza preciosa. ¡Fue genial! Sin embargo, hizo muchísimo calor, así que no salimos por la tarde.**",
+     "who": "sol"
+    },
+    {
+     "id": "model3",
+     "start": 575.201,
+     "end": 587.297,
+     "cap": "**Sol:** Blue (Future): **El año que viene voy a ir a Madrid con mi clase de español, ya que quiero ver el Museo del Prado. ¡Va a ser increíble!** All three tenses in one paragraph!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 587.597,
+     "end": 604.301,
+     "cap": "**Señora Cruz:** Worked time-travel: **Ayer fui al mercado. Normalmente voy al mercado. Mañana voy a ir al mercado.** Three towns: **El fin de semana pasado visité Málaga. Normalmente voy a la playa. El sábado que viene voy a visitar el castillo.**",
+     "who": "cruz"
+    },
+    {
+     "id": "culture",
+     "start": 604.601,
+     "end": 618.809,
+     "cap": "**Sol:** Cultural note! Spain has 15 **Ciudades Patrimonio de la Humanidad**, including Toledo — **la ciudad de las tres culturas**, where King Alfonso X **el Sabio** promoted written Castilian — while Singapore shines as **una ciudad muy verde y limpia!**",
+     "who": "sol"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 619.709,
+   "end": 697.533,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 621.509,
+     "end": 625.819,
+     "cap": "**Señora Cruz:** Before the bell — three memory hooks and six exam traps that save easy marks!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 626.119,
+     "end": 634.951,
+     "cap": "**Sol:** Three hooks! 1) **The Very Daring Owl Raced Cheetahs** (Time · Verb · Detail · Opinion · Reason · Connective + contrast). 2) **When y meets an 'ee', it turns into e**. 3) **Lo = 'the ___ thing'**!",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 635.251,
+     "end": 644.979,
+     "cap": "**Tilde:** Trap 1: Dropping accents on regular preterites (**visité, comí**, NOT **visite, comi**) — and mixing up **porque** (because) with **¿por qué?** (why?)!",
+     "who": "tilde"
+    },
+    {
+     "id": "t2",
+     "start": 645.279,
+     "end": 654.964,
+     "cap": "**Verbo:** Trap 2: Mismatching time phrase and tense (**Ayer fui**, NEVER **Ayer voy** or **El sábado que viene fui**) — and writing **a el** instead of **al** (**fui al parque**)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t3",
+     "start": 655.264,
+     "end": 664.992,
+     "cap": "**Sol:** Trap 3: Using **ser** for location (**está situada en el norte**), forgetting agreement (**una ciudad histórica**), or dropping **de** after **millones** (**seis millones de habitantes**)!",
+     "who": "sol"
+    },
+    {
+     "id": "t4",
+     "start": 665.292,
+     "end": 673.292,
+     "cap": "**Señora Cruz:** Trap 4: Writing **El bueno** instead of **Lo bueno**, or changing the fixed chunk **Me gustaría que hubiera…** (NEVER **me gustaría que hay**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "t5",
+     "start": 673.592,
+     "end": 684.856,
+     "cap": "**Tilde:** Trap 5: Writing **Hay muy tráfico**, **demasiado gente**, or **moderna y histórica**! Fix: **mucho tráfico, demasiada gente, moderna e histórica**!",
+     "who": "tilde"
+    },
+    {
+     "id": "t6",
+     "start": 685.156,
+     "end": 696.633,
+     "cap": "**Sam:** Trap 6: Chaining **y… y… y…** and repeating **es bonito** — upgrade with **sin embargo, además, por eso**, and **precioso, impresionante, animado**!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 697.533,
+   "end": 832.081,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 699.333,
+     "end": 704.517,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 704.817,
+     "end": 711.58,
+     "cap": "**Señora Cruz:** Question 1: Say 'Seville is a historic city in the south of Spain' and 'Singapore has about six million inhabitants'!",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 715.88,
+     "end": 725.395,
+     "cap": "**Señora Cruz:** **Sevilla es una ciudad histórica. Está situada en el sur de España.** And **Singapur tiene unos seis millones de habitantes.**",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 725.695,
+     "end": 732.884,
+     "cap": "**Tilde:** Question 2: Translate 'The bad thing is that there is too much traffic and too many people' — watch **lo** and **la gente**!",
+     "who": "tilde"
+    },
+    {
+     "id": "a2",
+     "start": 737.184,
+     "end": 741.941,
+     "cap": "**Tilde:** **Lo malo es que hay demasiado tráfico y demasiada gente.** (**Lo malo**, masculine **tráfico**, feminine singular **gente**!)",
+     "who": "tilde"
+    },
+    {
+     "id": "q3",
+     "start": 742.241,
+     "end": 747.617,
+     "cap": "**Sol:** Question 3: Fix two classic traps: **una ciudad moderna y histórica** and **Hay muy tráfico**!",
+     "who": "sol"
+    },
+    {
+     "id": "a3",
+     "start": 751.917,
+     "end": 758.275,
+     "cap": "**Sol:** **Una ciudad moderna e histórica** (**y → e** before **hi-**) and **Hay mucho tráfico** (**mucho** before nouns, NEVER **muy**)!",
+     "who": "sol"
+    },
+    {
+     "id": "q4",
+     "start": 758.575,
+     "end": 763.417,
+     "cap": "**Señora Cruz:** Question 4: Translate 'On Saturdays I go to the market because it is very lively' (**el mercado**, **animado**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "a4",
+     "start": 767.717,
+     "end": 771.515,
+     "cap": "**Señora Cruz:** **Los sábados voy al mercado porque es muy animado.** (Time phrase + verb + **al** + reason!)",
+     "who": "cruz"
+    },
+    {
+     "id": "q5",
+     "start": 771.815,
+     "end": 782.204,
+     "cap": "**Verbo:** Question 5: Move **Normalmente voy al parque** into the past (**Ayer**) and future (**Mañana**) — plus 'It was great' and 'It is going to be great'!",
+     "who": "verbo"
+    },
+    {
+     "id": "a5",
+     "start": 786.504,
+     "end": 795.507,
+     "cap": "**Verbo:** **Ayer fui al parque** and **Mañana voy a ir al parque** — plus **¡Fue genial!** and **¡Va a ser genial!**",
+     "who": "verbo"
+    },
+    {
+     "id": "outro",
+     "start": 795.807,
+     "end": 800.948,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Describing My Town drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 801.248,
+     "end": 825.248,
+     "cap": "**Sam:** Wait — take two! **Vivo en Singapur, una ciudad moderna y muy verde. Está situada en el sudeste asiático y tiene unos seis millones de habitantes. Lo bueno es que hay muchos parques, aunque hay demasiado tráfico y demasiada gente. ¡Ayer fui al parque, y el año que viene voy a ir a Sevilla, una ciudad bonita e histórica!**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 825.548,
+     "end": 830.881,
+     "cap": "**Señora Cruz:** **¡Perfecto!** Three time frames, zero disasters — press send, Sam! Your Spanish just grew up!",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 832.081
+}

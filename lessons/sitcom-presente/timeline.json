@@ -1,0 +1,594 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "El presente — The Present Tense",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 75.86,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.125,
+     "cap": "Room S3, Marina Cove School, Singapore. Ten minutes before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "email",
+     "start": 6.425,
+     "end": 23.321,
+     "cap": "**Sam:** Hear my Madrid email! **Soy trece años. Mi piso es en el centro. Juegamos al tenis y salo con amigos. Levanto a las siete y me lavo mis dientes. ¿Donde vives? ¿Quién juegas con? Porque no vienes?**",
+     "who": "sam"
+    },
+    {
+     "id": "verbo",
+     "start": 23.621,
+     "end": 33.733,
+     "cap": "**Verbo:** My cape is shaking! **Soy trece años** and **es en el centro** pick the wrong verbs, **juegamos** breaks the boot, and **salo** lost its **-go**!",
+     "who": "verbo"
+    },
+    {
+     "id": "tilde",
+     "start": 34.033,
+     "end": 43.377,
+     "cap": "**Tilde:** ¡Ay! Missing accents on **¿Dónde?** and **¿Por qué?**, a missing opening **¿**, and a preposition stuck on the end of **¿Quién juegas con?**!",
+     "who": "tilde"
+    },
+    {
+     "id": "sol",
+     "start": 43.677,
+     "end": 51.827,
+     "cap": "**Sol:** Plus **Levanto a las siete** means 'I lift at seven' without **me**, and **me lavo mis dientes** forgets body parts take **los**!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 52.127,
+     "end": 59.359,
+     "cap": "**Señora Cruz:** Relax, Sam! Year 8 runs on the **present tense**. Spot the **stem** and **ending**, and one table unlocks hundreds of verbs.",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 59.659,
+     "end": 68.811,
+     "cap": "**Sam:** Six steps to fix my email: regular verbs, irregulars, **ser vs estar**, boot verbs, reflexives, and negatives and questions!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 69.111,
+     "end": 74.06,
+     "cap": "**¡NO ME DIGAS!** — Episode 11: El presente — The Present Tense.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "regular",
+   "title": "Regular -ar, -er, -ir verbs",
+   "short": "Regular Verbs",
+   "card": true,
+   "start": 75.86,
+   "end": 166.76,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 77.66,
+     "end": 87.324,
+     "cap": "**Señora Cruz:** Look at Lucía's email: **vivo / vive**, **hablo / hablan**, **como / comemos**. The unchanging front is the **stem** (meaning); the **ending** shows **who**!",
+     "who": "cruz"
+    },
+    {
+     "id": "steps",
+     "start": 87.624,
+     "end": 100.189,
+     "cap": "**Verbo:** **Present tense** covers habits and now: **hablo** = I speak, I'm speaking, or I do speak. Take the **infinitive** (dictionary verb in **-ar, -er, -ir**), chop to the **stem**, and add the ending!",
+     "who": "verbo"
+    },
+    {
+     "id": "table",
+     "start": 100.489,
+     "end": 114.441,
+     "cap": "**Verbo:** **-ar** (**hablar**): **-o, -as, -a, -amos, -áis, -an**. **-er** (**comer**): **-o, -es, -e, -emos, -éis, -en**. **-ir** (**vivir**) splits only in **nosotros (-imos)** and **vosotros (-ís)**!",
+     "who": "verbo"
+    },
+    {
+     "id": "accents",
+     "start": 114.741,
+     "end": 125.707,
+     "cap": "**Tilde:** Every regular **vosotros** form takes an accent (**habláis, coméis, vivís**), while regular **yo** NEVER does: **hablo** = I speak; **habló** = 'he spoke'!",
+     "who": "tilde"
+    },
+    {
+     "id": "pronouns",
+     "start": 126.007,
+     "end": 136.865,
+     "cap": "**Sol:** Drop **subject pronouns** (who words like **yo, tú, él**) unless contrasting: **Vivo en Singapur**. Polite **usted** uses **él/ella**; plural **ustedes** uses **ellos**!",
+     "who": "sol"
+    },
+    {
+     "id": "vocab",
+     "start": 137.165,
+     "end": 154.189,
+     "cap": "**Sam:** Year 8 regulars! **-ar**: **hablar, escuchar, ayudar, limpiar, cocinar, estudiar, trabajar**. **-er**: **comer, beber, leer, aprender, correr**. **-ir**: **vivir, escribir, compartir, abrir, recibir**!",
+     "who": "sam"
+    },
+    {
+     "id": "worked",
+     "start": 154.489,
+     "end": 165.86,
+     "cap": "**Señora Cruz:** Worked! 'My sister and I share a bedroom' → **Mi hermana y yo compartimos un dormitorio.** 'They live in a flat' → **Viven en un piso.** **Vosotros** of **escribir** → **escribís**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "irregulars",
+   "title": "Key irregular verbs",
+   "short": "Irregulars",
+   "card": true,
+   "start": 166.76,
+   "end": 257.212,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 168.56,
+     "end": 181.531,
+     "cap": "**Sam:** **Irregular verbs** break the standard table, like 'am' and 'is'. Group their **yo** forms: **hago, tengo, salgo, vengo, pongo** end in **-go**; **soy, estoy, voy, doy** end in **-oy**!",
+     "who": "sam"
+    },
+    {
+     "id": "oyfamily",
+     "start": 181.831,
+     "end": 199.751,
+     "cap": "**Verbo:** Family 1, **-oy** verbs (**soy, estoy, voy, doy**)! **Ser**: **soy, eres, es, somos, sois, son**. **Estar** accents all except **estoy, estamos**. **Ir**: **voy… van**; **dar**: **doy… dan**!",
+     "who": "verbo"
+    },
+    {
+     "id": "one_syl",
+     "start": 200.051,
+     "end": 208.328,
+     "cap": "**Tilde:** Accent trap! **Vais, dais, sois**, and **veis** (from **ver**: **veo, ves, ve, vemos, veis, ven**) are **one syllable** — ZERO accents! Never write **vaís, daís, veís**!",
+     "who": "tilde"
+    },
+    {
+     "id": "gofamily",
+     "start": 208.628,
+     "end": 221.044,
+     "cap": "**Verbo:** Family 2, the **-go** gang (**hago, salgo, pongo**)! For **hacer, salir**, and **poner**, ONLY **yo** is odd — **haces, hacemos, sales, salimos, pones, pone** are regular!",
+     "who": "verbo"
+    },
+    {
+     "id": "goboot",
+     "start": 221.344,
+     "end": 233.163,
+     "cap": "**Señora Cruz:** Family 3, **-go** plus a boot: **tener** and **venir** take **tengo, vengo** in **yo** AND shift **e → ie** (**tienes, tiene, tienen**; **viene, vienen**), keeping **tenemos, venimos**!",
+     "who": "cruz"
+    },
+    {
+     "id": "chunks",
+     "start": 233.463,
+     "end": 245.409,
+     "cap": "**Sol:** Year 8 chunks! Ages ALWAYS use **tener**: **Tengo trece años** (NEVER **soy trece**!). Also **tener que**, **hace sol**, **voy al cine**, **dar un paseo**, **poner la mesa**, **veo la tele**!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 245.709,
+     "end": 256.312,
+     "cap": "**Señora Cruz:** Worked! 'I go out with friends and we go to the cinema' → **Salgo con mis amigos y vamos al cine** (**a + el = al**). 'How old is your brother?' → **¿Cuántos años tiene tu hermano?**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "serestar",
+   "title": "Ser vs estar",
+   "short": "Ser vs Estar",
+   "card": true,
+   "start": 257.212,
+   "end": 347.515,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 259.012,
+     "end": 270.02,
+     "cap": "**Sam:** Compare **Mi piso es moderno, Es la una** with **Mi piso está en Bukit Timah, Hoy está cansado, Sevilla está en el sur**. Why two verbs for 'is'?",
+     "who": "sam"
+    },
+    {
+     "id": "rule",
+     "start": 270.32,
+     "end": 279.237,
+     "cap": "**Señora Cruz:** Two Latin roots! **Ser** (**esse**) = **what** it IS; **estar** (**stare**, 'to stand') = **where** it stands and **how** it is now. **How you feel and where you are — use estar!**",
+     "who": "cruz"
+    },
+    {
+     "id": "doctorplace",
+     "start": 279.537,
+     "end": 294.321,
+     "cap": "**Verbo:** **DOCTOR** vs **PLACE**! **Ser = DOCTOR**: Description, Occupation, Characteristic, Time (**Son las ocho**), Origin, Relationship. **Estar = PLACE**: Position, Location, Action, Condition, Emotion!",
+     "who": "verbo"
+    },
+    {
+     "id": "locationtrap",
+     "start": 294.621,
+     "end": 307.272,
+     "cap": "**Sol:** Location ALWAYS takes **estar** — even cities: **Madrid está en el centro de España!** (Exception: events — **La fiesta es en mi casa.**) Pair both: **Mi piso es pequeño pero está en el centro.**",
+     "who": "sol"
+    },
+    {
+     "id": "hayvsesta",
+     "start": 307.572,
+     "end": 320.713,
+     "cap": "**Tilde:** **Hay vs está!** **Hay** introduces something new (**En mi barrio hay un parque**); **está** locates a known thing (**El parque está al lado del colegio**). Age uses **tener**!",
+     "who": "tilde"
+    },
+    {
+     "id": "flip",
+     "start": 321.013,
+     "end": 333.643,
+     "cap": "**Sam:** Meaning flip! **Mi hermano es aburrido** = he is **boring**; **está aburrido** = **bored** right now! **La tortilla es rica** (great dish) vs **está muy rica** (tastes great now)!",
+     "who": "sam"
+    },
+    {
+     "id": "worked",
+     "start": 333.943,
+     "end": 346.615,
+     "cap": "**Señora Cruz:** Worked! 'My town is small and quiet, near the coast' → **Mi pueblo es pequeño y tranquilo, y está cerca de la costa.** 'Untidy today' → **Mi dormitorio está desordenado hoy.** Plural: **Mis abuelos están…**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "boot",
+   "title": "Stem-changing 'boot' verbs",
+   "short": "Boot Verbs",
+   "card": true,
+   "start": 347.515,
+   "end": 436.089,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 349.315,
+     "end": 362.477,
+     "cap": "**Verbo:** Behold the **stem-changing 'boot' verb** — its last stem vowel shifts inside **yo, tú, él/ella**, and **ellos/ellas**! In two columns, **quiero, quieres, quiere, quieren** draw a **boot**!",
+     "who": "verbo"
+    },
+    {
+     "id": "outside",
+     "start": 362.777,
+     "end": 375.087,
+     "cap": "**Señora Cruz:** **Kick with the boot!** **Nosotros** and **vosotros** stay **OUTSIDE**, keeping the infinitive stem: **queremos, queréis, podemos, podéis**! Stress hits the stem in **QUIE-ro**, but the ending in **que-RE-mos**!",
+     "who": "cruz"
+    },
+    {
+     "id": "eie",
+     "start": 375.387,
+     "end": 387.867,
+     "cap": "**Verbo:** Pattern 1, **e → ie**: **querer** (**quiero**), **preferir** (**prefiero** — stressed second **e**!), **empezar** (**empiezo**), **pensar** (**pienso**). Frames: **querer / poder / preferir** + infinitive, **empezar a** + infinitive!",
+     "who": "verbo"
+    },
+    {
+     "id": "oue",
+     "start": 388.167,
+     "end": 399.964,
+     "cap": "**Sol:** Pattern 2, **o → ue**: **poder** (**puedo**), **volver** (**vuelvo**), **dormir** (**duermo**), **costar** (**cuesta / cuestan**). Pattern 3, **u → ue**, has ONE superstar: **jugar** (**juego, jugamos, jugáis**)!",
+     "who": "sol"
+    },
+    {
+     "id": "ei",
+     "start": 400.264,
+     "end": 412.189,
+     "cap": "**Tilde:** Pattern 4, **e → i**: **pedir** (**pido, pedimos**) and **vestirse** (**me visto, nos vestimos**). Infinitives give no warning, so learn them with **yo**: **jugar (juego), dormir (duermo), pedir (pido)**!",
+     "who": "tilde"
+    },
+    {
+     "id": "cafe",
+     "start": 412.489,
+     "end": 422.623,
+     "cap": "**Sol:** Madrid café order! **Quiero un chocolate con churros, por favor. — ¿Algo más? — No, nada más. ¿Cuánto cuesta?** Watch **entender (entiendo), cerrar (cierro), llover (llueve)** too!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 422.923,
+     "end": 435.189,
+     "cap": "**Señora Cruz:** Worked! 'We want to play tennis, my brother prefers to swim' → **Queremos jugar al tenis, pero mi hermano prefiere nadar.** 'We play' is **jugamos** (NEVER **juegamos**!). Plural: **¿Cuánto cuestan las zapatillas?**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "reflexives",
+   "title": "Reflexive verbs in the present",
+   "short": "Reflexives",
+   "card": true,
+   "start": 436.089,
+   "end": 527.949,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 437.889,
+     "end": 449.857,
+     "cap": "**Sam:** Compare **Lavo el coche** with **Me lavo**, **Llamo a mi abuela** with **Me llamo Diego**, and **Acuesto a mi hermana** with **Me acuesto**. First goes OUT; second bounces BACK!",
+     "who": "sam"
+    },
+    {
+     "id": "table",
+     "start": 450.157,
+     "end": 463.341,
+     "cap": "**Verbo:** A **reflexive verb** bounces the action onto yourself, ending in **-se** (like **levantarse**, to get up). Chop **-se**, conjugate normally, and put **me, te, se, nos, os, se** in front!",
+     "who": "verbo"
+    },
+    {
+     "id": "double",
+     "start": 463.641,
+     "end": 475.972,
+     "cap": "**Señora Cruz:** Some reflexives are ALSO boot verbs! Change pronoun AND stem inside the boot: **acostarse** (**me acuesto, nos acostamos, se acuestan**), **despertarse** (**me despierto**), **vestirse** (**me visto, nos vestimos**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "positions",
+     "start": 476.272,
+     "end": 490.715,
+     "cap": "**Verbo:** Pronoun placement! 1) Before a conjugated verb: **Me ducho** (**No me ducho**). 2) With an infinitive: BEFORE the verb OR GLUED to the end — **Me voy a levantar** = **Voy a levantarme**!",
+     "who": "verbo"
+    },
+    {
+     "id": "prepmatch",
+     "start": 491.015,
+     "end": 503.964,
+     "cap": "**Tilde:** Rule 3: after a **preposition** (linking words like **para, antes de, después de**), glue to the END only: **antes de acostarme**. Always match the subject: **Vamos a levantarnos** — NEVER **levantarse**!",
+     "who": "tilde"
+    },
+    {
+     "id": "body",
+     "start": 504.264,
+     "end": 513.971,
+     "cap": "**Sol:** Body-part alert! Use **el, la, los, las** — NEVER 'my'! Say **Me lavo los dientes** (not **mis dientes**), **Me lavo la cara**, **Se seca el pelo**!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 514.271,
+     "end": 527.049,
+     "cap": "**Señora Cruz:** Worked! 'Wake up at 9, get up at 10' → **Me despierto a las nueve, pero me levanto a las diez.** Shower: **Voy a ducharme** or **Me voy a duchar**. Parents: **Mis padres se acuestan a las once.** We: **Nos vestimos**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "negq",
+   "title": "Negatives and questions",
+   "short": "Neg & Questions",
+   "card": true,
+   "start": 527.949,
+   "end": 621.281,
+   "lines": [
+    {
+     "id": "neg_basic",
+     "start": 529.749,
+     "end": 537.088,
+     "cap": "**Señora Cruz:** Put **no** right before the verb — and before any reflexive pronoun: **No juego al críquet.** **No me levanto temprano.**",
+     "who": "cruz"
+    },
+    {
+     "id": "sandwich",
+     "start": 537.388,
+     "end": 553.089,
+     "cap": "**Verbo:** **Double negatives** are **correct and compulsory**! Build a **negative sandwich**: **no** + verb + **nunca, nada, nadie, tampoco**, or **ni… ni** — **No hago nada los domingos. No hay nadie en casa.**",
+     "who": "verbo"
+    },
+    {
+     "id": "first",
+     "start": 553.389,
+     "end": 566.531,
+     "cap": "**Sol:** Put the negative word **first**, and **no** disappears! **Nunca ordeno mi dormitorio** = **No ordeno nunca mi dormitorio.** **Nadie lava los platos.** 'Me neither' = **Yo tampoco** (or **A mí tampoco** with **gustar**)!",
+     "who": "sol"
+    },
+    {
+     "id": "qmark",
+     "start": 566.831,
+     "end": 578.927,
+     "cap": "**Tilde:** Every written question opens with **¿** and closes with **?**, warning you early since yes/no questions match statements (**Tienes un perro → ¿Tienes un perro?**) or put the subject after (**¿Juega tu hermana?**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "qwords",
+     "start": 579.227,
+     "end": 593.797,
+     "cap": "**Tilde:** Every **question word** takes an **accent** (unlike linking words): **¿Qué? ¿Dónde? ¿Adónde? ¿Cuándo? ¿Cómo? ¿Por qué? ¿Quién? ¿Cuánto/s? ¿Con quién? ¿A qué hora? ¿Cuál?**",
+     "who": "tilde"
+    },
+    {
+     "id": "traps",
+     "start": 594.097,
+     "end": 607.921,
+     "cap": "**Señora Cruz:** Three question rules! 1) **¿Por qué?** (why?) = two words, accent; **porque** (because) = one word, NO accent. 2) **¿Cuánto?** agrees (**¿Cuántos hermanos? ¿Cuántas horas?**). 3) Prepositions go **FIRST**: **¿Con quién juegas?**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked",
+     "start": 608.221,
+     "end": 620.381,
+     "cap": "**Señora Cruz:** Worked! From **Juego al tenis con mi hermano** → **¿Con quién juegas al tenis?** 'How many brothers?' → **¿Cuántos hermanos tienes?** 'Never tidy' → **Nunca ordeno / No ordeno nunca mi dormitorio.** 'Nothing' → **No hago nada**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 621.281,
+   "end": 693.877,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 623.081,
+     "end": 628.607,
+     "cap": "**Señora Cruz:** Before the bell — five memory hooks and five exam traps that save easy marks on El presente!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 628.907,
+     "end": 642.56,
+     "cap": "**Sol:** Five hooks! 1) **Soy, estoy, voy, doy — 'oy, oy, oy!'** 2) **Hago, salgo, pongo, tengo, vengo — 'Go, go, go!'** 3) **DOCTOR vs PLACE**. 4) **Kick with the boot**. 5) **Negative sandwich**!",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 642.86,
+     "end": 652.375,
+     "cap": "**Tilde:** Trap 1: **vosotros** accents! Always accent regular **vosotros** (**habláis, coméis, vivís**, NEVER **hablais**), and NEVER accent one-syllable **vais, dais, sois, veis**!",
+     "who": "tilde"
+    },
+    {
+     "id": "t2",
+     "start": 652.675,
+     "end": 662.04,
+     "cap": "**Verbo:** Trap 2: conjugate the verb (**Mi hermano juega**, NEVER **Mi hermano jugar**), and never change the stem outside the boot (**podemos, queréis, jugamos** ✓, NEVER **puedemos, juegamos** ✗)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t3",
+     "start": 662.34,
+     "end": 672.559,
+     "cap": "**Señora Cruz:** Trap 3: location and temporary states take **estar** (**Mi casa está en el centro, Estoy cansado**, NEVER **Soy cansado**), and age takes **tener** (**Tengo trece años**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "t4",
+     "start": 672.859,
+     "end": 682.075,
+     "cap": "**Sol:** Trap 4: reflexive slips! Keep **me** (**Me levanto**), match the pronoun (**Vamos a levantarnos**, not **levantarse**), and use **los** for body parts (**Me lavo los dientes**, NEVER **mis dientes**)!",
+     "who": "sol"
+    },
+    {
+     "id": "t5",
+     "start": 682.375,
+     "end": 692.977,
+     "cap": "**Tilde:** Trap 5: question traps! Open with **¿**, accent question words (**¿Dónde vives?**), put prepositions first (**¿Con quién juegas?**), and split **¿Por qué?** from **porque**!",
+     "who": "tilde"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 693.877,
+   "end": 824.564,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 695.677,
+     "end": 700.861,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 701.161,
+     "end": 709.097,
+     "cap": "**Verbo:** Question 1: Say 'My sister and I share a bedroom' (**compartir**) — and the **vosotros** form of **escribir**!",
+     "who": "verbo"
+    },
+    {
+     "id": "a1",
+     "start": 713.397,
+     "end": 721.397,
+     "cap": "**Verbo:** **Mi hermana y yo compartimos un dormitorio** (**-ir** **nosotros** = **-imos**), and **escribís** with an accent on **í**!",
+     "who": "verbo"
+    },
+    {
+     "id": "q2",
+     "start": 721.697,
+     "end": 727.585,
+     "cap": "**Señora Cruz:** Question 2: Fix **Yo soy trece años** — and say 'I go out with my friends and we go to the cinema'!",
+     "who": "cruz"
+    },
+    {
+     "id": "a2",
+     "start": 731.885,
+     "end": 738.499,
+     "cap": "**Señora Cruz:** **Tengo trece años** (age uses **tener**!), and **Salgo con mis amigos y vamos al cine** (**salgo** + **al**)!",
+     "who": "cruz"
+    },
+    {
+     "id": "q3",
+     "start": 738.799,
+     "end": 745.049,
+     "cap": "**Sol:** Question 3: **Ser** or **estar**? 'My town is small, and near the coast' — then 'My bedroom is untidy today'!",
+     "who": "sol"
+    },
+    {
+     "id": "a3",
+     "start": 749.349,
+     "end": 755.92,
+     "cap": "**Sol:** **Mi pueblo es pequeño y está cerca de la costa** (description **es**, location **está**), and **Mi dormitorio está desordenado hoy**!",
+     "who": "sol"
+    },
+    {
+     "id": "q4",
+     "start": 756.22,
+     "end": 763.516,
+     "cap": "**Verbo:** Question 4: Is 'we play' **jugamos** or **juegamos**? And give two ways to say 'I'm going to have a shower' (**ducharse**)!",
+     "who": "verbo"
+    },
+    {
+     "id": "a4",
+     "start": 767.816,
+     "end": 773.619,
+     "cap": "**Verbo:** **Jugamos** (**nosotros** is outside the boot!). And **Voy a ducharme** or **Me voy a duchar** — both work!",
+     "who": "verbo"
+    },
+    {
+     "id": "q5",
+     "start": 773.919,
+     "end": 781.193,
+     "cap": "**Tilde:** Question 5: Say 'I don't do anything on Sundays' — then fix **¿Quién juegas con?** and **Porque no vienes?**!",
+     "who": "tilde"
+    },
+    {
+     "id": "a5",
+     "start": 785.493,
+     "end": 794.411,
+     "cap": "**Tilde:** **No hago nada los domingos** (double negative!), **¿Con quién juegas?** (preposition first), and **¿Por qué no vienes?** (opening **¿**, two words, accent)!",
+     "who": "tilde"
+    },
+    {
+     "id": "outro",
+     "start": 794.711,
+     "end": 799.831,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and El presente drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 800.131,
+     "end": 816.621,
+     "cap": "**Sam:** Take two! **Tengo trece años. Mi piso está en el centro. Jugamos al tenis y salgo con amigos. Me levanto a las siete y me lavo los dientes. ¿Dónde vives? ¿Con quién juegas? ¿Por qué no vienes?**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 816.921,
+     "end": 823.364,
+     "cap": "**Señora Cruz:** **¡Perfecto!** All four disaster lines fixed — hit send, Sam! Now your present-tense engine is running at full speed!",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 824.564
+}

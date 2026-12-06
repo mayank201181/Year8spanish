@@ -1,0 +1,563 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "Los deportes — Sport",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 72.169,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.211,
+     "cap": "Room S3, Marina Cove School, Singapore. Ten minutes before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "tour",
+     "start": 6.511,
+     "end": 24.111,
+     "cap": "**Sam:** Hear my reply to **¿Qué deportes practicas?** **Juego fútbol y juego natación. En los lunes juego nunca al golf. Me gusta los deportes, pero la natación es agotador. ¡El sábado que viene voy a juego al pádel!**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 24.411,
+     "end": 33.563,
+     "cap": "**Tilde:** ¡Ay! **Juego fútbol** dropped **al** (**a + el = al**), **En los lunes** sneaked in **en**, and guard those accents on **fútbol**, **natación**, and **pádel**!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 33.863,
+     "end": 41.585,
+     "cap": "**Verbo:** My cape is trembling! You can't play swimming — use **hago natación**, and **voy a juego** clashes two verbs!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 41.885,
+     "end": 50.397,
+     "cap": "**Sol:** Plus **juego nunca** forgot **no** in front, **Me gusta los deportes** needs **gustan**, and **la natación** needs **agotadora**! Red card!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 50.697,
+     "end": 57.588,
+     "cap": "**Señora Cruz:** Relax, Sam! Nail **jugar a**, **hacer**, and **practicar**, and you'll answer **¿Qué deportes practicas?** accurately.",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 57.888,
+     "end": 65.931,
+     "cap": "**Sam:** Five steps to rescue my profile: sport genders, **jugar a** vs **hacer**, frequency, opinions, and weekend plans!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 66.231,
+     "end": 70.369,
+     "cap": "**¡NO ME DIGAS!** — Episode 5: Los deportes — Sport.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "vocab",
+   "title": "Sports vocabulary: el / la",
+   "short": "Sports Vocab",
+   "card": true,
+   "start": 72.169,
+   "end": 162.6,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 73.969,
+     "end": 84.487,
+     "cap": "**Señora Cruz:** Guess these eight cognates — look-alike words — on our board! Most take **el**; only four sports in our whole list take **la**: **la natación, la equitación, la vela, la gimnasia**!",
+     "who": "cruz"
+    },
+    {
+     "id": "gender",
+     "start": 84.787,
+     "end": 100.04,
+     "cap": "**Tilde:** **Noun gender** is a word-shape label, not about the sport! **-ismo** (**el ciclismo**) and **-aje** (**el patinaje**) take **el**. **Every -ción is a lady: LA natación, LA equitación!** And **-a** is usually **la** (**la vela, la gimnasia**).",
+     "who": "tilde"
+    },
+    {
+     "id": "loans",
+     "start": 100.34,
+     "end": 114.249,
+     "cap": "**Sol:** Because **el deporte** is masculine, borrowed sports take **el**: **el fútbol, el tenis, el hockey** (like Spanish **j**), **el bádminton, el pádel, el kárate**, and even **el yoga** despite **-a**! Plus **el baloncesto** and **el esquí**.",
+     "who": "sol"
+    },
+    {
+     "id": "accents",
+     "start": 114.549,
+     "end": 127.093,
+     "cap": "**Tilde:** Accent patrol! Dropping accents costs marks. Guard six essentials: **fútbol, bádminton, kárate, esquí, natación, equitación** — every **-ción** word carries an accent on **ó**!",
+     "who": "tilde"
+    },
+    {
+     "id": "article",
+     "start": 127.393,
+     "end": 143.116,
+     "cap": "**Verbo:** Learn every sport WITH **el / la**! Keep it for a sport in general (**El tenis es divertido. Me encanta la natación.**), and drop it after **hacer** (**Hago natación**). Bonus: **deportista** (sporty) fits boys and girls!",
+     "who": "verbo"
+    },
+    {
+     "id": "worked1",
+     "start": 143.416,
+     "end": 153.08,
+     "cap": "**Señora Cruz:** Gender detective! **___ equitación** ends in **-ción** → **la equitación** (horse riding, like 'equestrian'). Cycling ends in **-ismo** → **el ciclismo**!",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 153.38,
+     "end": 161.7,
+     "cap": "**Señora Cruz:** Sport in general! 'Gymnastics is difficult' → **La gimnasia es difícil.** (Keep **la**; **difícil** doesn't change.) 'Sailing is relaxing' → **La vela es relajante.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "verbs",
+   "title": "Jugar a, hacer and practicar",
+   "short": "Jugar & Hacer",
+   "card": true,
+   "start": 162.6,
+   "end": 285.524,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 164.4,
+     "end": 178.245,
+     "cap": "**Sam:** Spot three clues! **Lucía juega al baloncesto**, **Pablo hace atletismo**, and **Hana juega a los bolos**. Why **juega** vs **hace**, **al** vs **a los**, and **juega** not **juga**?",
+     "who": "sam"
+    },
+    {
+     "id": "court",
+     "start": 178.545,
+     "end": 192.433,
+     "cap": "**Sol:** Welcome to our sorting court! **Ball or shuttle? Then you jugar. Anything else? Hacer it.** Games take **jugar a** (**al fútbol, al tenis, a los bolos**); activities take **hacer** without an article (**natación, atletismo, yoga**).",
+     "who": "sol"
+    },
+    {
+     "id": "al",
+     "start": 192.733,
+     "end": 207.944,
+     "cap": "**Tilde:** Collision alert! **Jugar** always takes **a**. When **a** meets **el**, they fuse in a **contraction**: **a + el = al** (**Juego al fútbol**)! With **la** and **los** (**a la pelota, a los bolos**), no squash. Always keep **jugar a** in exams!",
+     "who": "tilde"
+    },
+    {
+     "id": "boot",
+     "start": 208.244,
+     "end": 225.097,
+     "cap": "**Verbo:** Behold a **stem-changing boot verb** — the stressed vowel stretches! Inside the boot, **jugar** (u → ue) gives **juego, juegas, juega, juegan**. Outside: **jugamos** and **jugáis** (accent!). **Nosotros and vosotros don't fit in the boot!**",
+     "who": "verbo"
+    },
+    {
+     "id": "hacer",
+     "start": 225.397,
+     "end": 236.555,
+     "cap": "**Verbo:** **Hacer** (to do) is regular EXCEPT **yo hago** — NEVER **hazo** or **haco**! All six: **hago, haces, hace, hacemos, hacéis** (accent!), **hacen**.",
+     "who": "verbo"
+    },
+    {
+     "id": "practicar",
+     "start": 236.855,
+     "end": 249.143,
+     "cap": "**Señora Cruz:** Regular **-ar** verb **practicar** works safely with any sport (**practico** to **practican**). Key questions: **¿Qué deportes practicas?** **¿Practicas algún deporte?** **No practico ningún deporte.**",
+     "who": "cruz"
+    },
+    {
+     "id": "ownverbs",
+     "start": 249.443,
+     "end": 262.776,
+     "cap": "**Sol:** Six sports have their own natural verb: **nadar (nado)**, **esquiar (esquío)**, **patinar (patino)**, **montar en bici**, **montar a caballo**, and **correr (corro)**. Plus Spain loves glass-walled **el pádel** (in Singapore too!) and **La Liga**!",
+     "who": "sol"
+    },
+    {
+     "id": "worked1",
+     "start": 263.076,
+     "end": 275.833,
+     "cap": "**Señora Cruz:** Worked practice! 'My friends play hockey' → **Mis amigos juegan al hockey.** 'We play volleyball' (outside boot!) → **Jugamos al voleibol.** Answer **¿Qué deportes practicas?** → **Juego al baloncesto y hago atletismo.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 276.133,
+     "end": 284.624,
+     "cap": "**Señora Cruz:** Two friends in Spain? Use **vosotros** outside the boot with accents! 'Do you play tennis?' → **¿Jugáis al tenis?** 'Do you do gymnastics?' → **¿Hacéis gimnasia?**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "frequency",
+   "title": "How often? Frequency",
+   "short": "Frequency",
+   "card": true,
+   "start": 285.524,
+   "end": 387.795,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 287.324,
+     "end": 301.425,
+     "cap": "**Sam:** Two puzzles! **Nunca juego al golf** and **No juego nunca al golf** both mean 'I never play golf' — why **no**? And **Los lunes hago kárate** (on Mondays) vs **El lunes voy a hacer kárate** (on Monday) — with zero **en**!",
+     "who": "sam"
+    },
+    {
+     "id": "scale",
+     "start": 301.725,
+     "end": 315.144,
+     "cap": "**Sol:** Climb our frequency scale: **nunca** → **casi nunca** → **de vez en cuando** → **a veces** → **a menudo** → **todos los días / cada día** → **siempre**. Ask: **¿Con qué frecuencia haces deporte?**",
+     "who": "sol"
+    },
+    {
+     "id": "sandwich",
+     "start": 315.444,
+     "end": 331.657,
+     "cap": "**Tilde:** Spanish loves **double negatives**! **Nunca** BEFORE the verb works alone (**Nunca hago equitación**). AFTER it, build **the negative sandwich: NO + verb + NUNCA** (**No hago nunca equitación**). Short words sit before the verb or end; long phrases at the start or end.",
+     "who": "tilde"
+    },
+    {
+     "id": "days",
+     "start": 331.957,
+     "end": 347.445,
+     "cap": "**Señora Cruz:** Never use **en** with days! **Los lunes** = on Mondays (habit); **el lunes** = one Monday — always lowercase! **Lunes / martes** don't change; **sábados / domingos** add **-s**. And **todo** agrees: **todos los días, todas las semanas**!",
+     "who": "cruz"
+    },
+    {
+     "id": "times",
+     "start": 347.745,
+     "end": 362.423,
+     "cap": "**Tilde:** Counting times! **Vez** changes **z → c** in **veces**: **una vez / dos veces a la semana**, **tres veces al mes**, **dos veces al año** — spot **al**! Ask: **¿Cuántas veces a la semana juegas al tenis?**",
+     "who": "tilde"
+    },
+    {
+     "id": "cca",
+     "start": 362.723,
+     "end": 373.709,
+     "cap": "**Sol:** Singapore CCA gold for speaking exams: **Los martes juego al bádminton en el colegio y los jueves hago natación. ¡Me encanta porque es sano!**",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 374.009,
+     "end": 386.895,
+     "cap": "**Señora Cruz:** Worked checks! 'I never play golf' → **Nunca juego al golf** or **No juego nunca al golf** (same for **Nunca esquío**). 'Ravi swims twice a week' → **Ravi nada dos veces a la semana.** 'On Saturdays I play tennis' → **Los sábados juego al tenis.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "opinions",
+   "title": "Opinions about sport",
+   "short": "Opinions",
+   "card": true,
+   "start": 387.795,
+   "end": 499.047,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 389.595,
+     "end": 403.44,
+     "cap": "**Sam:** Two riddles! Why **Me gusta el tenis** and **Me gusta jugar al tenis**, yet **Me gustan los deportes de equipo**? And why **La natación es divertida**, yet **Hacer gimnasia es divertido**?",
+     "who": "sam"
+    },
+    {
+     "id": "gustar",
+     "start": 403.74,
+     "end": 421.916,
+     "cap": "**Verbo:** **Gustar** means 'to be pleasing' — the **sport is the subject**! One singular noun (KEEP **el / la**: **Me gusta el tenis**) or **infinitives** (**Me gusta nadar y correr**) → **gusta**! Plural → **gustan** (**Me gustan los deportes acuáticos**). Same for **me encanta(n)** and **te / le / nos**!",
+     "who": "verbo"
+    },
+    {
+     "id": "ladder",
+     "start": 422.216,
+     "end": 437.235,
+     "cap": "**Sol:** Climb the six-step Opinion Ladder from **Me encanta…** and **Me gusta mucho…** down to **No me gusta nada…** and **Odio…**! Add **intensifiers** — helper words like **muy, bastante, un poco, demasiado**!",
+     "who": "sol"
+    },
+    {
+     "id": "adjectives",
+     "start": 437.535,
+     "end": 460.511,
+     "cap": "**Señora Cruz:** **Adjective agreement** matches describing words to their noun! **-o → -a** (**divertido/a, peligroso/a, sano/a**); **-or → -ora** (**agotador / agotadora**!); **-e** and **-l** don't change for gender (**emocionante, relajante, difícil/es, fácil/es**). Infinitives are masculine singular: **Hacer gimnasia es divertido.**",
+     "who": "cruz"
+    },
+    {
+     "id": "porque",
+     "start": 460.811,
+     "end": 471.989,
+     "cap": "**Tilde:** Twin alert! **Porque** (one word, NO accent) = because. **¿Por qué?** (two words, accent on **é**) = why! **¿Por qué te gusta el tenis? — Porque es divertido.**",
+     "who": "tilde"
+    },
+    {
+     "id": "worked1",
+     "start": 472.289,
+     "end": 485.153,
+     "cap": "**Señora Cruz:** Worked checks! Plural → **Me gustan los deportes de equipo.** Two infinitives → **Me gusta jugar al voleibol y nadar.** Feminine → **La natación es agotadora.** **La gimnasia es peligrosa.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 485.453,
+     "end": 498.147,
+     "cap": "**Señora Cruz:** Opinion plus reason and contrast: **Mi deporte preferido es el fútbol porque es divertido, pero no me gusta el golf porque es aburrido.** And **el baloncesto porque es emocionante**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "plans",
+   "title": "Sport plans: voy a…",
+   "short": "Sport Plans",
+   "card": true,
+   "start": 499.047,
+   "end": 623.719,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 500.847,
+     "end": 515.311,
+     "cap": "**Sam:** Routine vs plan! **Juego al tenis** is a habit — many dots on the timeline. **Voy a jugar al tenis** is one dot after **hoy**: the **immediate future**! **VOY A = I'm on my way to…**",
+     "who": "sam"
+    },
+    {
+     "id": "ir",
+     "start": 515.611,
+     "end": 532.656,
+     "cap": "**Verbo:** **Ir** + glue **a** + **infinitive** (unchanged!): **voy, vas, va, vamos, vais, van** + **a jugar / a hacer / a esquiar**. Put **no** before **ir** (**No voy a jugar al rugby**), or combine: **Voy a ir a la piscina.**",
+     "who": "verbo"
+    },
+    {
+     "id": "time",
+     "start": 532.956,
+     "end": 550.471,
+     "cap": "**Sol:** Add future phrases like **mañana, este fin de semana, el sábado que viene**! Contrast tenses: **Normalmente juego al fútbol, pero el sábado que viene voy a hacer vela en Valencia.** (In Sierra Nevada, people ski in the morning and hit the beach later!)",
+     "who": "sol"
+    },
+    {
+     "id": "boot2",
+     "start": 550.771,
+     "end": 569.459,
+     "cap": "**Verbo:** Two more boot verbs for invitations! **Querer** (e → ie): **quiero, quieres, quiere, quieren**; **poder** (o → ue): **puedo, puedes, puede, pueden**. Outside the boot: **queremos, queréis, podemos, podéis**!",
+     "who": "verbo"
+    },
+    {
+     "id": "invite",
+     "start": 569.759,
+     "end": 585.695,
+     "cap": "**Sol:** Invite with **¿Quieres + infinitive?** (**¿Quieres jugar al bádminton el sábado?** / **¿Vamos a la piscina?**). Yes: **¡Sí, vale! ¡Claro! ¡Qué buena idea!** No: **Lo siento, no puedo porque tengo que estudiar**, or **no me apetece**.",
+     "who": "sol"
+    },
+    {
+     "id": "quedar",
+     "start": 585.995,
+     "end": 597.429,
+     "cap": "**Tilde:** Fix details with **quedar** (arrange to meet), guarding question accents: **¿A qué hora quedamos? — Quedamos a las diez.** **¿Dónde quedamos? — Quedamos en el polideportivo.**",
+     "who": "tilde"
+    },
+    {
+     "id": "worked1",
+     "start": 597.729,
+     "end": 610.636,
+     "cap": "**Señora Cruz:** Worked plans! 'On Saturday we're going to swim' → **El sábado vamos a hacer natación** (or **nadar**). 'I'm going to play tennis' → **Voy a jugar al tenis.** Negatives: **Mis padres no van a hacer ciclismo.** **Mi hermana no va a hacer yoga.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 610.936,
+     "end": 622.819,
+     "cap": "**Señora Cruz:** Invite and refuse politely: **—¿Quieres jugar al bádminton el domingo? —Lo siento, no puedo porque tengo que estudiar.** To one friend: **¿Quieres jugar al baloncesto?**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 623.719,
+   "end": 704.679,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 625.519,
+     "end": 630.063,
+     "cap": "**Señora Cruz:** Final whistle! Five memory hooks and six exam traps to protect your marks!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 630.363,
+     "end": 646.683,
+     "cap": "**Sol:** Five hooks! 1) **Ball or shuttle? Jugar. Anything else? Hacer it.** 2) **Nosotros and vosotros don't fit in the boot.** 3) **Every -ción is a lady: LA natación.** 4) **Negative sandwich: NO + verb + NUNCA.** 5) **VOY A = I'm on my way to…**",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 646.983,
+     "end": 657.415,
+     "cap": "**Verbo:** Trap 1: **Juego fútbol** or **a el** instead of **Juego al fútbol**, **Juego natación** instead of **Hago natación**, or boot slips (**jugo → juego**, **juegamos → jugamos**)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t2",
+     "start": 657.715,
+     "end": 667.144,
+     "cap": "**Verbo:** Trap 2: writing **hazo** or **haco** instead of irregular **hago**, and missing **vosotros** accents on **jugáis, hacéis, practicáis**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t3",
+     "start": 667.444,
+     "end": 678.985,
+     "cap": "**Tilde:** Trap 3: dropping accents on **fútbol, bádminton, kárate, esquí, natación, equitación**, and writing **dos vezes** instead of **dos veces** (**z → c**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "t4",
+     "start": 679.285,
+     "end": 685.749,
+     "cap": "**Sol:** Trap 4: adding **en** before days (**Los lunes**), capitalising days (**el sábado**), or **Juego nunca** without **no** (**Nunca juego / No juego nunca**)!",
+     "who": "sol"
+    },
+    {
+     "id": "t5",
+     "start": 686.049,
+     "end": 695.927,
+     "cap": "**Señora Cruz:** Trap 5: **Me gusta tenis** (keep **el**!), **Me gusta los deportes** (**Me gustan**!), **La natación es agotadora**, and one-word **porque**!",
+     "who": "cruz"
+    },
+    {
+     "id": "t6",
+     "start": 696.227,
+     "end": 703.779,
+     "cap": "**Sam:** Trap 6: **Voy a juego al tenis** instead of infinitive **Voy a jugar al tenis** — and forgetting **voy a** for future plans!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 704.679,
+   "end": 825.765,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 706.479,
+     "end": 711.663,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 711.963,
+     "end": 717.509,
+     "cap": "**Señora Cruz:** Question 1: Say 'I play football and I do swimming' — plus which article goes with **natación**?",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 721.809,
+     "end": 727.847,
+     "cap": "**Señora Cruz:** **Juego al fútbol y hago natación.** And **la natación** — every **-ción** noun takes **la**!",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 728.147,
+     "end": 733.821,
+     "cap": "**Verbo:** Question 2: Say 'We play volleyball', then ask two friends in Spain 'Do you play tennis?'",
+     "who": "verbo"
+    },
+    {
+     "id": "a2",
+     "start": 738.121,
+     "end": 744.095,
+     "cap": "**Verbo:** **Jugamos al voleibol.** And **¿Jugáis al tenis?** Outside the boot, with an accent on **jugáis**!",
+     "who": "verbo"
+    },
+    {
+     "id": "q3",
+     "start": 744.395,
+     "end": 748.384,
+     "cap": "**Tilde:** Question 3: Say 'On Mondays I never play golf' — and 'twice a week'!",
+     "who": "tilde"
+    },
+    {
+     "id": "a3",
+     "start": 752.684,
+     "end": 759.639,
+     "cap": "**Tilde:** **Los lunes nunca juego al golf** (or **No juego nunca**). And **dos veces a la semana** (**z → c**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "q4",
+     "start": 759.939,
+     "end": 767.619,
+     "cap": "**Sol:** Question 4: Fix **Me gusta los deportes, pero la natación es agotador** — and for tennis, add 'because it is fun'!",
+     "who": "sol"
+    },
+    {
+     "id": "a4",
+     "start": 771.919,
+     "end": 778.233,
+     "cap": "**Sol:** **Me gustan los deportes, pero la natación es agotadora.** And **porque es divertido** — one word, no accent!",
+     "who": "sol"
+    },
+    {
+     "id": "q5",
+     "start": 778.533,
+     "end": 784.293,
+     "cap": "**Señora Cruz:** Question 5: Say 'Next Saturday I'm going to play padel', and ask 'Do you want to play badminton?'",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 788.593,
+     "end": 795.975,
+     "cap": "**Señora Cruz:** **El sábado que viene voy a jugar al pádel.** And **¿Quieres jugar al bádminton?** Infinitive **jugar** after both!",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 796.275,
+     "end": 801.245,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and Los deportes drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 801.545,
+     "end": 817.247,
+     "cap": "**Sam:** Wait — take two! **Juego al fútbol y hago natación. Los lunes nunca juego al golf. Me gustan los deportes, pero la natación es agotadora. ¡Y el sábado que viene voy a jugar al pádel!**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 817.547,
+     "end": 824.565,
+     "cap": "**Señora Cruz:** **¡Perfecto!** Four fouls fixed — hit send, Sam! Now tell the club: **¿A qué hora quedamos en el polideportivo?**",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 825.765
+}

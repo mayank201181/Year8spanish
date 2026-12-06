@@ -1,0 +1,556 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "¿Dónde vives? — Opinions",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 74.26,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.211,
+     "cap": "Room S3, Marina Cove School, Singapore. Ten minutes before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "voicenote",
+     "start": 6.511,
+     "end": 26.841,
+     "cap": "**Sam:** Draft 1 for Diego: **Me gusta los parques. Pienso es bonito. Mi ciudad es animado y es cerca del mar; hay nada que hacer. Mi padres le gusta — es más bueno. ¡Voy vivo en la costa!**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 27.141,
+     "end": 34.224,
+     "cap": "**Tilde:** ¡Ay! You dropped **que** after **Pienso**, used masculine **animado** for **la ciudad**, and check **¿Dónde vives?**!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 34.524,
+     "end": 43.783,
+     "cap": "**Verbo:** My cape is trembling! **Me gusta los parques** missed **gustan**, **es cerca** needs **está**, and **voy vivo** dropped **a** AND the infinitive!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 44.083,
+     "end": 50.888,
+     "cap": "**Sol:** Plus **Mi padres le gusta** forgot **a** and **les**, **hay nada** needs **no**, and **más bueno** should be **mejor**!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 51.188,
+     "end": 57.353,
+     "cap": "**Señora Cruz:** Relax, Sam! Moving from **present opinion** to **future plan** is exactly what Spanish examiners reward!",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 57.653,
+     "end": 66.528,
+     "cap": "**Sam:** Five steps to rescue my reply: opinions, **porque** reasons, family views, comparing Singapore and Spain, and my future home!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 66.828,
+     "end": 72.46,
+     "cap": "**¡NO ME DIGAS!** — Episode 4: ¿Dónde vives? — Opinions About Where People Live.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "opinions",
+   "title": "Giving opinions: me gusta, me encanta…",
+   "short": "Opinions",
+   "card": true,
+   "start": 74.26,
+   "end": 188.479,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 76.06,
+     "end": 84.657,
+     "cap": "**Señora Cruz:** Spot the rule! **Me gusta vivir aquí.** **Me gusta mi barrio.** **Me gustan los parques.** **Me encantan las montañas.** Why do the last two add **-n**?",
+     "who": "cruz"
+    },
+    {
+     "id": "pleases",
+     "start": 84.957,
+     "end": 102.259,
+     "cap": "**Verbo:** **Gustar** means 'to please' — **The park pleases me!** An **infinitive** (base **-ar / -er / -ir** verb) or singular noun takes **gusta / encanta / chifla**; plurals take **-n**!",
+     "who": "verbo"
+    },
+    {
+     "id": "scale",
+     "start": 102.559,
+     "end": 116.276,
+     "cap": "**Sol:** Opinion thermometer: **odio**, **no me gusta nada**, **no me gusta**, **me gusta**, **me gusta mucho**, **me encanta** (never **encanta mucho**!), **me chifla**! **No** goes before **me**.",
+     "who": "sol"
+    },
+    {
+     "id": "ordinary",
+     "start": 116.576,
+     "end": 132.491,
+     "cap": "**Verbo:** **Odio** and **prefiero** are normal **yo** verbs — NEVER add **-n**: **Odio las ciudades grandes.** **Prefiero** (**preferir**, **e→ie** stem change): **Prefiero vivir en la costa.**",
+     "who": "verbo"
+    },
+    {
+     "id": "openers",
+     "start": 132.791,
+     "end": 148.556,
+     "cap": "**Tilde:** Four openers: **pienso que**, **creo que**, **en mi opinión,**, and **para mí,**. Keep **que** after **pienso / creo**; use a comma after **en mi opinión** and **para mí**!",
+     "who": "tilde"
+    },
+    {
+     "id": "asking",
+     "start": 148.856,
+     "end": 164.429,
+     "cap": "**Sam:** Ask and answer: **¿Dónde vives? — Vivo en Singapur, en un piso.** **¿Te gusta? — Sí, me encanta.** **¿Qué piensas de tu barrio? — Pienso que es bastante tranquilo.**",
+     "who": "sam"
+    },
+    {
+     "id": "worked1",
+     "start": 164.729,
+     "end": 174.713,
+     "cap": "**Señora Cruz:** Worked Example 1: 'I love the beaches, but I don't like the noise' → **Me encantan las playas, pero no me gusta el ruido.** Parks → **Me gustan los parques.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 175.013,
+     "end": 187.579,
+     "cap": "**Señora Cruz:** Worked Example 2: 'My neighbourhood is boring; I prefer the centre' → **Pienso que mi barrio es aburrido. Prefiero vivir en el centro.** City → **Prefiero vivir en la ciudad.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "justify",
+   "title": "Justifying: porque es / hay / tiene",
+   "short": "Justifying",
+   "card": true,
+   "start": 188.479,
+   "end": 301.055,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 190.279,
+     "end": 203.676,
+     "cap": "**Sam:** Four reasons for liking a town: **porque es muy tranquilo**, **porque hay un parque grande**, **porque tiene una playa**, and **porque está cerca del mar**.",
+     "who": "sam"
+    },
+    {
+     "id": "ehte",
+     "start": 203.976,
+     "end": 218.632,
+     "cap": "**Verbo:** Use **porque** or **ya que** + **E-H-T-E: Every Home Tells Everything**! **Es** (what it's like), **hay** (what exists — never changes!), **tiene** (what it has), **está** (where it is)!",
+     "who": "verbo"
+    },
+    {
+     "id": "estar",
+     "start": 218.932,
+     "end": 232.607,
+     "cap": "**Tilde:** Hook: **How you feel and where you are — use estar.** Say **está cerca de**, **está lejos de**, or **está en la costa**. Lock **de + el = del** → **está cerca del mar**!",
+     "who": "tilde"
+    },
+    {
+     "id": "adjectives",
+     "start": 232.907,
+     "end": 250.4,
+     "cap": "**Sol:** Ten place adjectives in 5 opposite pairs: **tranquilo ↔ ruidoso**, **aburrido ↔ animado**, **bonito ↔ feo**, **sucio ↔ limpio**, **peligroso ↔ seguro**. Match gender & plural!",
+     "who": "sol"
+    },
+    {
+     "id": "volume",
+     "start": 250.7,
+     "end": 267.425,
+     "cap": "**Tilde:** Volume: **muy**, **bastante**, **un poco**, **demasiado**. Chunks: **Hay mucho que hacer** and double negative **No hay nada que hacer** — drop articles after **no hay** (**No hay cine**).",
+     "who": "tilde"
+    },
+    {
+     "id": "realworld",
+     "start": 267.725,
+     "end": 280.973,
+     "cap": "**Sol:** Real flat adverts use **zona tranquila**, **cerca del metro**, **barrio animado**, **a cinco minutos de la playa**. Balance with **pero**: **es seguro, pero no hay nada que hacer.**",
+     "who": "sol"
+    },
+    {
+     "id": "worked1",
+     "start": 281.273,
+     "end": 290.703,
+     "cap": "**Señora Cruz:** Worked Example 1: **Me gusta mi barrio porque es seguro y hay muchos parques.** Feminine city → **No me gusta mi ciudad porque es sucia.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 291.003,
+     "end": 300.155,
+     "cap": "**Señora Cruz:** Worked Example 2: **Málaga es genial porque está en la costa y hay mucho que hacer.** Location uses **está**, and **genial** stays fixed!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "others",
+   "title": "What other people think",
+   "short": "Other opinions",
+   "card": true,
+   "start": 301.055,
+   "end": 401.832,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 302.855,
+     "end": 316.615,
+     "cap": "**Señora Cruz:** Compare: **Me gusta vivir aquí.** **A mi madre le gusta vivir aquí.** **A mis padres les gusta vivir aquí.** **A mis padres les gustan los parques.**",
+     "who": "cruz"
+    },
+    {
+     "id": "twodecisions",
+     "start": 316.915,
+     "end": 330.355,
+     "cap": "**Verbo:** **Gustar** with others takes **two decisions**! 1) **¿Quién?** (**me, te, le** = one person; **nos, os, les** = several). 2) **¿Qué?** (singular / infinitive → **gusta**; plural → **gustan**).",
+     "who": "verbo"
+    },
+    {
+     "id": "aperson",
+     "start": 330.655,
+     "end": 345.972,
+     "cap": "**Tilde:** Name the person with **a**! **A mi madre le gusta el campo.** **A mis abuelos les gusta vivir en el campo.** Put **no** before **le / les**: **A mi hermano no le gusta nada.**",
+     "who": "tilde"
+    },
+    {
+     "id": "thirdperson",
+     "start": 346.272,
+     "end": 365.856,
+     "cap": "**Verbo:** **Third-person verbs** (**él / ella**, **ellos / ellas**): **vive / viven**, **e→ie** **piensa / piensan** (**pensamos**), **prefiere / prefieren** (**preferimos**), **dice / dicen**, **cree / creen**!",
+     "who": "verbo"
+    },
+    {
+     "id": "examples",
+     "start": 366.156,
+     "end": 380.044,
+     "cap": "**Sol:** Live examples: **Mis abuelos viven en un pueblo.** **Mi hermano piensa que es aburrido.** **Wei Ling dice que es seguro.** **Mi madre prefiere la costa.** Always keep **que**!",
+     "who": "sol"
+    },
+    {
+     "id": "worked1",
+     "start": 380.344,
+     "end": 391.715,
+     "cap": "**Señora Cruz:** Worked Example 1: 'My parents love the coast' → **A mis padres les encanta la costa.** Sister → **A mi hermana le gusta vivir aquí.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 392.015,
+     "end": 400.932,
+     "cap": "**Señora Cruz:** Worked Example 2: **Mi hermano piensa que el pueblo es aburrido, pero prefiere vivir allí.** And **ellos** of **preferir**? **Prefieren!**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "title": "Comparing places: más… que",
+   "short": "Comparing",
+   "card": true,
+   "start": 401.832,
+   "end": 501.521,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 403.632,
+     "end": 415.771,
+     "cap": "**Sam:** Spot the see-saw! **El campo es más tranquilo que la ciudad.** Flip it: **La ciudad es menos tranquila que el campo.** The adjective agrees with the **first** place!",
+     "who": "sam"
+    },
+    {
+     "id": "frames",
+     "start": 416.071,
+     "end": 435.655,
+     "cap": "**Verbo:** Four **comparative** frames: **más + adj + que** (**más ruidosa que**), **menos + adj + que** (**menos ruidoso**), **tan + adj + como** (**tan bonita como**), and **mejor / peor que**!",
+     "who": "verbo"
+    },
+    {
+     "id": "mejor",
+     "start": 435.955,
+     "end": 449.309,
+     "cap": "**Tilde:** After **más / menos**, ALWAYS use **que** — never **de** or **como**! Hook: **No 'more better'!** Use **mejor** and **peor** (never **más bueno / malo**). Plural: **mejores / peores**.",
+     "who": "tilde"
+    },
+    {
+     "id": "nouns",
+     "start": 449.609,
+     "end": 463.561,
+     "cap": "**Sol:** Compare amounts with **más / menos + noun + que**: **hay más tiendas que en el pueblo** · **hay menos coches que en la ciudad**. Plus **las afueras** (outskirts)!",
+     "who": "sol"
+    },
+    {
+     "id": "sgspain",
+     "start": 463.861,
+     "end": 481.909,
+     "cap": "**Sol:** Singapore vs Spain! **Vivir en Singapur es más caro** · **En invierno hace más calor que en Madrid.** **La ciudad de Singapur es más moderna que el pueblo de Diego.**",
+     "who": "sol"
+    },
+    {
+     "id": "worked1",
+     "start": 482.209,
+     "end": 491.233,
+     "cap": "**Señora Cruz:** Worked Example 1: 'The coast is prettier than the city' → **La costa es más bonita que la ciudad.** Quiet village → **El pueblo es más tranquilo que la ciudad.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 491.533,
+     "end": 500.621,
+     "cap": "**Señora Cruz:** Worked Example 2: **Mi barrio es tan seguro como el centro, pero el campo es mejor.** Worse → **La ciudad es peor que el campo.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "future",
+   "title": "Where I'm going to live",
+   "short": "Future home",
+   "card": true,
+   "start": 501.521,
+   "end": 604.773,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 503.321,
+     "end": 517.188,
+     "cap": "**Sol:** Spot the time jump! **Ahora vivo en Singapur. Me encanta porque hay mucho que hacer. En el futuro voy a vivir en Madrid porque va a ser emocionante.**",
+     "who": "sol"
+    },
+    {
+     "id": "formula",
+     "start": 517.488,
+     "end": 534.704,
+     "cap": "**Verbo:** **Immediate future** ('going to') = **ir + a + infinitive**: **voy a vivir**, **vas a comprar**, **va a ser**, **vamos a vivir**, **vais a comprar**, **van a vivir**. Never **voy vivir** or **voy a vivo**!",
+     "who": "verbo"
+    },
+    {
+     "id": "timeframes",
+     "start": 535.004,
+     "end": 548.785,
+     "cap": "**Tilde:** Future signals: **en el futuro**, **algún día**, **dentro de diez años**, **el año que viene**, plus **fixed chunks**: **cuando sea mayor** and **me gustaría vivir en…**!",
+     "who": "tilde"
+    },
+    {
+     "id": "frames",
+     "start": 549.085,
+     "end": 567.112,
+     "cap": "**Sam:** Future frames: **voy a vivir en la costa / el campo**, **voy a comprar una casa grande**, **porque va a ser más tranquilo**, **Va a haber más parques**. Negative: **No voy a vivir en…**",
+     "who": "sam"
+    },
+    {
+     "id": "timeline",
+     "start": 567.412,
+     "end": 583.839,
+     "cap": "**Señora Cruz:** Mix time frames with **ahora**, **pero en el futuro**, or **sin embargo**: **Ahora vivo en un piso en Singapur. Pero en el futuro voy a vivir en el campo en España.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked1",
+     "start": 584.139,
+     "end": 592.245,
+     "cap": "**Señora Cruz:** Worked Example 1: 'I'm going to buy a big house in the countryside' → **Voy a comprar una casa grande en el campo.** Coast → **En el futuro voy a vivir en la costa.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 592.545,
+     "end": 603.873,
+     "cap": "**Señora Cruz:** Worked Example 2: **Ahora vivo en un piso, pero en el futuro voy a vivir en una casa porque va a ser más grande.** Parents → **Mis padres van a vivir en un pueblo.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 604.773,
+   "end": 693.84,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 606.573,
+     "end": 612.013,
+     "cap": "**Señora Cruz:** Before the bell — four memory hooks and six exam traps from **¿Dónde vives?** that save easy marks!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 612.313,
+     "end": 623.364,
+     "cap": "**Sol:** Four hooks: 1) **The park pleases me** (**gusta / gustan**). 2) **E-H-T-E: Every Home Tells Everything**. 3) **Where you are — use estar!** 4) **No 'more better'** (**mejor / peor**!).",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 623.664,
+     "end": 634.48,
+     "cap": "**Verbo:** Trap 1: **Me gusta los parques**, **me gustan vivir**, or **me encanta mucho**! Fix: **Me gustan los parques**, **me gusta vivir aquí**, and **me encanta**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t2",
+     "start": 634.78,
+     "end": 647.708,
+     "cap": "**Tilde:** Trap 2: dropping **que** (**Pienso es bonito**) or adding **que** after **en mi opinión**! Fix: keep **que** after **pienso, creo, piensa, dice**; comma after **en mi opinión,**!",
+     "who": "tilde"
+    },
+    {
+     "id": "t3",
+     "start": 648.008,
+     "end": 658.952,
+     "cap": "**Sol:** Trap 3: **Es cerca de la playa**, **Hay nada que hacer**, or **Mi ciudad es tranquilo**! Fix: **Está cerca de la playa**, **No hay nada que hacer**, and **Mi ciudad es tranquila**!",
+     "who": "sol"
+    },
+    {
+     "id": "t4",
+     "start": 659.252,
+     "end": 672.969,
+     "cap": "**Verbo:** Trap 4: **Mi madre le gusta**, **A mis padres le gusta**, or **pensa / prefere**! Fix: **A mi madre le gusta**, **A mis padres les gusta**, and **piensa / prefiere**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t5",
+     "start": 673.269,
+     "end": 683.701,
+     "cap": "**Tilde:** Trap 5: **más bueno / más malo**, or **más grande de / como**! Fix: **mejor que / peor que**, and ALWAYS **más / menos … que** (**tan … como**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "t6",
+     "start": 684.001,
+     "end": 692.94,
+     "cap": "**Sam:** Trap 6: **voy vivir**, **voy a vivo**, or dropping **¿** and the accent in **¿Dónde vives?**! Fix: **voy a vivir** (**ir + a + infinitive**) and **¿Dónde vives?**!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 693.84,
+   "end": 819.791,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 695.64,
+     "end": 700.824,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 701.124,
+     "end": 707.247,
+     "cap": "**Señora Cruz:** Question 1: Translate 'I love the beaches, but I don't like the noise' — and fix **Pienso es bonito**!",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 711.547,
+     "end": 717.136,
+     "cap": "**Señora Cruz:** **Me encantan las playas, pero no me gusta el ruido.** And **Pienso que es bonito.**",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 717.436,
+     "end": 724.583,
+     "cap": "**Sol:** Question 2: Translate 'Málaga is great because it is on the coast and there is a lot to do' — plus 'There is nothing to do'?",
+     "who": "sol"
+    },
+    {
+     "id": "a2",
+     "start": 728.883,
+     "end": 735.496,
+     "cap": "**Sol:** **Málaga es genial porque está en la costa y hay mucho que hacer.** And **No hay nada que hacer.**",
+     "who": "sol"
+    },
+    {
+     "id": "q3",
+     "start": 735.796,
+     "end": 742.345,
+     "cap": "**Verbo:** Question 3: Translate 'My parents love the coast' and 'My brother thinks that the village is boring'!",
+     "who": "verbo"
+    },
+    {
+     "id": "a3",
+     "start": 746.645,
+     "end": 753.771,
+     "cap": "**Verbo:** **A mis padres les encanta la costa.** And **Mi hermano piensa que el pueblo es aburrido.**",
+     "who": "verbo"
+    },
+    {
+     "id": "q4",
+     "start": 754.071,
+     "end": 759.767,
+     "cap": "**Tilde:** Question 4: Say 'The village is quieter than the city, and the countryside is better than the city'!",
+     "who": "tilde"
+    },
+    {
+     "id": "a4",
+     "start": 764.067,
+     "end": 770.104,
+     "cap": "**Tilde:** **El pueblo es más tranquilo que la ciudad, y el campo es mejor que la ciudad.** (**mejor**, NEVER **más bueno**!)",
+     "who": "tilde"
+    },
+    {
+     "id": "q5",
+     "start": 770.404,
+     "end": 776.335,
+     "cap": "**Señora Cruz:** Question 5: Translate 'In the future I'm going to live on the coast because it's going to be quieter'!",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 780.635,
+     "end": 785.2,
+     "cap": "**Señora Cruz:** **En el futuro voy a vivir en la costa porque va a ser más tranquilo.**",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 785.5,
+     "end": 790.492,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and ¿Dónde vives? drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 790.792,
+     "end": 811.763,
+     "cap": "**Sam:** Take two! **Ahora vivo en Singapur. Me gustan los parques. Pienso que mi ciudad es animada y está cerca del mar; en el campo no hay nada que hacer. A mis padres les gusta — es mejor. ¡Voy a vivir en la costa!**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 812.063,
+     "end": 818.591,
+     "cap": "**Señora Cruz:** **¡Perfecto!** Four disasters fixed — present opinion, family view, comparison, and future plan! Press send, Sam!",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 819.791
+}

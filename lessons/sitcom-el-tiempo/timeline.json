@@ -1,0 +1,549 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "¿Qué tiempo hace? — The Weather",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 71.615,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.509,
+     "cap": "Room S3, Marina Cove School, Singapore. Sam auditions for Spanish TV Weather.",
+     "who": "narr"
+    },
+    {
+     "id": "forecast",
+     "start": 6.809,
+     "end": 22.575,
+     "cap": "**Sam:** Live in three, two, one! **En Enero en Singapur hace muy calor y estoy calor. Madrid es en el centro y hace nublado. Ayer hace sol y llovio en el W, ¡y mañana van a llueve veintiuno grados!**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 22.875,
+     "end": 30.96,
+     "cap": "**Tilde:** Cut the cameras! Capital **Enero**, missing accent on **llovió**, and **veintiuno grados** instead of **veintiún grados**!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 31.26,
+     "end": 40.028,
+     "cap": "**Verbo:** My cape is soaked! **Hace muy calor**, **estoy calor**, **hace nublado**, **ayer hace**, and **van a llueve** — every verb collided!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 40.328,
+     "end": 46.451,
+     "cap": "**Sol:** Plus **Madrid es en el centro** used **ser**, and Spanish compasses show **O** for **oeste**, not **W**!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 46.751,
+     "end": 56.031,
+     "cap": "**Señora Cruz:** Relax, Sam! Spanish weather makes heat: **hace calor**. Learn four families and nail: **Ayer llovió, hoy hace sol y mañana va a hacer mucho calor.**",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 56.331,
+     "end": 65.12,
+     "cap": "**Sam:** Five steps to save my audition: weather families, seasons and climates, Spain's weather map, habits and forecasts, and past weather!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 65.42,
+     "end": 69.815,
+     "cap": "**¡NO ME DIGAS!** — Episode 8: ¿Qué tiempo hace? — The Weather.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "families",
+   "title": "Four weather families",
+   "short": "Weather families",
+   "card": true,
+   "start": 71.615,
+   "end": 178.196,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 73.415,
+     "end": 85.169,
+     "cap": "**Señora Cruz:** Ask **¿Qué tiempo hace?** Sort eight sentences by their first word: **Hace calor, viento, sol · Llueve, Nieva · Está nublado · Hay niebla, tormenta.** Four neat families!",
+     "who": "cruz"
+    },
+    {
+     "id": "hace",
+     "start": 85.469,
+     "end": 95.112,
+     "cap": "**Sol:** Family 1: **hace** (from **hacer**, to make) plus a **noun** (naming word): **hace calor**, **hace frío**, **hace sol**, **hace viento**, **hace fresco**, **hace buen / mal tiempo**!",
+     "who": "sol"
+    },
+    {
+     "id": "verbs",
+     "start": 95.412,
+     "end": 110.985,
+     "cap": "**Verbo:** Family 2: standalone **weather verbs** — no dummy English 'it'! Always **third-person singular** (he/she/it) with a **stem change** (vowel shift): **llover → llueve**, **nevar → nieva**, **tronar → truena** — or right now, **está lloviendo / nevando**!",
+     "who": "verbo"
+    },
+    {
+     "id": "estahay",
+     "start": 111.285,
+     "end": 124.363,
+     "cap": "**Señora Cruz:** Family 3: **está** plus **adjective** (describing word) for the sky — **está nublado**, **está despejado**. Family 4: **hay** ('eye') plus noun — **hay tormenta, niebla, nubes**. Hook: **Feel it, see it, it's there, it falls!**",
+     "who": "cruz"
+    },
+    {
+     "id": "muchomuy",
+     "start": 124.663,
+     "end": 140.044,
+     "cap": "**Tilde:** **Mucho** for things, **muy** for describing words! **Hace mucho calor**, NEVER **muy calor**! Agree after **hay** (**mucha niebla, muchas nubes**); **llueve mucho**; **muy** with adjectives (**está muy nublado, hace muy buen tiempo**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "feeling",
+     "start": 140.344,
+     "end": 151.843,
+     "cap": "**Sam:** Weather versus feeling! **Hace calor** = weather is hot; **Tengo calor** = I feel hot — NEVER **estoy calor**, **soy calor**, **Es frío hoy**, or **Hace nublado**!",
+     "who": "sam"
+    },
+    {
+     "id": "worked1",
+     "start": 152.143,
+     "end": 162.169,
+     "cap": "**Señora Cruz:** Worked Example 1: 'It's very cold and foggy.' Noun **frío** takes **mucho**; fog uses **hay**: **Hace mucho frío y hay niebla.** Very hot? **Hace mucho calor.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 162.469,
+     "end": 177.296,
+     "cap": "**Señora Cruz:** Worked Example 2: 'It's cloudy but it isn't raining' → **Está nublado, pero no llueve.** Snowing and windy? **Nieva y hace viento.** Join expressions with **y** and **pero**: **Hoy en Singapur hace mucho calor y llueve por la tarde.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "seasons",
+   "title": "Seasons, months & climate",
+   "short": "Seasons & Climate",
+   "card": true,
+   "start": 178.196,
+   "end": 273.747,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 179.996,
+     "end": 192.305,
+     "cap": "**Sol:** January in three cities: **En Madrid, en enero hace frío. En Buenos Aires, en enero hace calor. En Singapur, en enero hace calor y llueve mucho.** Why lowercase **enero**, and why are Madrid and Buenos Aires opposites?",
+     "who": "sol"
+    },
+    {
+     "id": "seasons4",
+     "start": 192.605,
+     "end": 203.805,
+     "cap": "**Señora Cruz:** Learn **las estaciones** (seasons) with articles — all lowercase: **la primavera**, **el verano**, **el otoño**, **el invierno**. Say **en verano hace calor** or **en invierno hace frío**!",
+     "who": "cruz"
+    },
+    {
+     "id": "months12",
+     "start": 204.105,
+     "end": 217.097,
+     "cap": "**Tilde:** **Los meses** (months) and days (**el lunes**) stay lowercase! **enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre** — cognates make them easy, and **setiembre** also appears!",
+     "who": "tilde"
+    },
+    {
+     "id": "climate",
+     "start": 217.397,
+     "end": 231.093,
+     "cap": "**Verbo:** **El clima** = usual climate; **el tiempo** = weather now, AND 'time' (**No tengo tiempo**)! Add frequency words: **siempre**, **normalmente**, **a veces**, **casi nunca**, **nunca**!",
+     "who": "verbo"
+    },
+    {
+     "id": "compare",
+     "start": 231.393,
+     "end": 253.047,
+     "cap": "**Sol:** Spain vs Singapore! Northern Spain rains a lot; Sevilla tops 40 °C (**hace muchísimo calor**) and **casi nunca nieva**, while **la Sierra Nevada** gets snow! Equatorial Singapore has two **monzones**, always hot, wettest in December! South of the equator, **la Navidad** falls in summer!",
+     "who": "sol"
+    },
+    {
+     "id": "worked1",
+     "start": 253.347,
+     "end": 262.051,
+     "cap": "**Señora Cruz:** Worked Example 1: 'In winter it is cold and it snows' → **En invierno hace frío y nieva.** (Lowercase **invierno**, e→ie **nieva**!) In summer it is hot? **En verano hace calor.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 262.351,
+     "end": 272.847,
+     "cap": "**Señora Cruz:** Worked Example 2: 'In Singapore it is always hot, but in Madrid it is cold in January' → **En Singapur siempre hace calor, pero en Madrid hace frío en enero.** Rains a lot? **En Singapur llueve mucho.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "map",
+   "title": "The weather map of Spain",
+   "short": "Weather Map",
+   "card": true,
+   "start": 273.747,
+   "end": 368.572,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 275.547,
+     "end": 290.224,
+     "cap": "**Sol:** Welcome to **el pronóstico del tiempo**! **Norte, sur, este, centro** — and west is **oeste**, so Spanish compasses show **O**! Hook: **W is for… O!** Combine them: **noreste, noroeste, sureste, suroeste** — all masculine!",
+     "who": "sol"
+    },
+    {
+     "id": "spainmap",
+     "start": 290.524,
+     "end": 306.417,
+     "cap": "**Sol:** Location ALWAYS uses **estar**, NEVER **ser**! **Bilbao está en el norte** (16 °C), **Barcelona en el noreste** (20 °C), **Madrid en el centro** (24 °C), **Valencia en el este** (22 °C), **Sevilla en el sur** (33 °C)!",
+     "who": "sol"
+    },
+    {
+     "id": "temps",
+     "start": 306.717,
+     "end": 320.221,
+     "cap": "**Señora Cruz:** Give temperatures with **la temperatura máxima / mínima** and **grados**: **La temperatura máxima es de treinta grados** or **Hace treinta grados.** Below zero? **Dos grados bajo cero** or **menos dos grados**!",
+     "who": "cruz"
+    },
+    {
+     "id": "numbers",
+     "start": 320.521,
+     "end": 334.431,
+     "cap": "**Tilde:** Accent alert! **dieciséis** (16), **veintidós** (22), **veintitrés** (23), **veintiséis** (26)! And 21 (**veintiuno**) drops **-o** before masculine **grados** and takes an accent: **veintiún grados**, NEVER **veintiuno grados**!",
+     "who": "tilde"
+    },
+    {
+     "id": "frame",
+     "start": 334.731,
+     "end": 348.235,
+     "cap": "**Verbo:** One TV frame rules them all: **En el + region + weather + temperature**! Hottest city, Sevilla: **En el sur hace sol y la temperatura máxima es de treinta y tres grados.**",
+     "who": "verbo"
+    },
+    {
+     "id": "worked1",
+     "start": 348.535,
+     "end": 357.388,
+     "cap": "**Señora Cruz:** Worked Example 1 — Bilbao (north, rain, 16 °C): **En el norte, en Bilbao, llueve y hace dieciséis grados.** Sunny in the south? **En el sur hace sol.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 357.688,
+     "end": 367.672,
+     "cap": "**Señora Cruz:** Worked Example 2 — Valencia (east, wind, 22 °C): **En el este hace viento y la temperatura máxima es de veintidós grados.** Twenty-one degrees? **veintiún grados**!",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "plans",
+   "title": "Cuando hace sol & forecasts",
+   "short": "Habits & Plans",
+   "card": true,
+   "start": 368.572,
+   "end": 465.701,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 370.372,
+     "end": 383.641,
+     "cap": "**Sam:** Three patterns! **Cuando llueve, veo la tele.** **Si hace buen tiempo mañana, voy a jugar al tenis.** **Mañana va a llover.** Habits, plans, and forecasts!",
+     "who": "sam"
+    },
+    {
+     "id": "habits",
+     "start": 383.941,
+     "end": 399.877,
+     "cap": "**Sol:** Habits use **cuando** (whenever) + present, + present: **Cuando hace sol, voy a la playa.** **Cuando hace calor, nado en la piscina del condominio.** **Cuando llueve mucho en Singapur, voy al centro comercial.** Flip the order and skip the comma!",
+     "who": "sol"
+    },
+    {
+     "id": "siplans",
+     "start": 400.177,
+     "end": 415.857,
+     "cap": "**Tilde:** Plans use **si** (if — NO accent! **sí** = yes!) + present, + **voy a** + **infinitive** (base verb): **Si hace buen tiempo, voy a montar en bici.** **Si llueve, voy a quedarme en casa.** **Si hace sol el sábado, vamos a ir al parque.**",
+     "who": "tilde"
+    },
+    {
+     "id": "forecast",
+     "start": 416.157,
+     "end": 428.125,
+     "cap": "**Verbo:** Forecasts use the **immediate future** ('going to'): **va a** + **infinitive**! **va a hacer sol**, **va a llover**, **va a nevar**, **va a estar nublado**, **va a haber tormenta**!",
+     "who": "verbo"
+    },
+    {
+     "id": "vatrap",
+     "start": 428.425,
+     "end": 439.689,
+     "cap": "**Verbo:** **Va** carries the tense, so the weather verb stays in its infinitive — NEVER **va a llueve**! And weather has no subject, so ALWAYS singular **va**, NEVER **van a llover**!",
+     "who": "verbo"
+    },
+    {
+     "id": "worked1",
+     "start": 439.989,
+     "end": 449.973,
+     "cap": "**Señora Cruz:** Worked Example 1: 'When it's hot, I swim in the pool' → **Cuando hace calor, nado en la piscina.** Cold + video games (**jugar**, u→ue)? **Cuando hace frío, juego a los videojuegos.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 450.273,
+     "end": 464.801,
+     "cap": "**Señora Cruz:** Worked Example 2: 'Tomorrow it's going to rain. If it rains, I'm going to read a book' → **Mañana va a llover. Si llueve, voy a leer un libro.** Going to be sunny? **Mañana va a hacer sol.** Stretch it: **Si llueve, voy a ver una película, pero si hace sol, voy a ir a la playa.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "past",
+   "title": "Yesterday's weather: hizo, llovió",
+   "short": "Past Weather",
+   "card": true,
+   "start": 465.701,
+   "end": 566.201,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 467.501,
+     "end": 482.819,
+     "cap": "**Verbo:** In the **preterite** (completed past tense), each family has ONE form: **hace → hizo**, **llueve → llovió**, **nieva → nevó**, **truena → tronó**, **está → estuvo**, **hay → hubo**!",
+     "who": "verbo"
+    },
+    {
+     "id": "nohats",
+     "start": 483.119,
+     "end": 495.236,
+     "cap": "**Tilde:** Hook: **The trio with no hats!** Irregular **hizo, estuvo, hubo** wear ZERO accents — NEVER **hizó**! Regular **llovió, nevó, tronó** wear an accent on **-ó**, and stem changes vanish (**llovió, nevó**, NEVER **lluevió / nievó**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "ye",
+     "start": 495.536,
+     "end": 506.949,
+     "cap": "**Tilde:** Bonus! Because **h** in **hizo** is silent, it starts with an 'ee' sound — so **y** becomes **e**: **Llovió e hizo frío** (like **padres e hijos**)! And **Ayer hizo mucho calor.**",
+     "who": "tilde"
+    },
+    {
+     "id": "signposts",
+     "start": 507.249,
+     "end": 518.556,
+     "cap": "**Sol:** Past signposts: **ayer**, **anoche**, **anteayer**, **el fin de semana pasado**, **la semana pasada**, **el verano pasado** — every one shouts PRETERITE!",
+     "who": "sol"
+    },
+    {
+     "id": "strip",
+     "start": 518.856,
+     "end": 528.755,
+     "cap": "**Señora Cruz:** Link all three time frames! **Ayer llovió** (pretérito), **hoy hace sol** (presente), **y mañana va a nevar** (futuro inmediato) — or **va a hacer mucho calor**. Follow the signpost!",
+     "who": "cruz"
+    },
+    {
+     "id": "worked",
+     "start": 529.055,
+     "end": 542.473,
+     "cap": "**Señora Cruz:** Worked Examples! **Hoy hace viento y está nublado** → **Ayer hizo viento y estuvo nublado.** Yesterday cold → **Ayer hizo frío.** Last weekend → **El fin de semana pasado llovió mucho, pero hoy hace sol.** Snowed → **nevó**!",
+     "who": "cruz"
+    },
+    {
+     "id": "errhunt",
+     "start": 542.773,
+     "end": 565.301,
+     "cap": "**Sam:** Error hunt! Fix **Ayer hace mucho calor y llovio por la tarde. Mañana van a nevar.** Three fixes: **hizo**, accented **llovió**, and singular **va a nevar**! Top-mark 3-tense model: **El sábado hizo sol en Barcelona, el domingo llovió mucho, hoy en Singapur hace calor y mañana va a haber tormenta!**",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 566.201,
+   "end": 653.476,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 568.001,
+     "end": 572.631,
+     "cap": "**Señora Cruz:** Before Sam goes back on air — four memory hooks and six Year 8 exam traps!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 572.931,
+     "end": 584.365,
+     "cap": "**Sol:** Four hooks! 1) **Feel it, see it, it's there, it falls.** 2) **Mucho for things, muy for describing words.** 3) **W is for… O!** 4) **The trio with no hats** (**hizo, estuvo, hubo**).",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 584.665,
+     "end": 596.079,
+     "cap": "**Verbo:** Trap 1: **Hace muy calor**, **Es frío hoy**, **Estoy calor**, or **Hace nublado**! Fix: **Hace mucho calor**, **Hoy hace frío**, **Tengo calor**, and **Está nublado**!",
+     "who": "verbo"
+    },
+    {
+     "id": "t2",
+     "start": 596.379,
+     "end": 606.128,
+     "cap": "**Tilde:** Trap 2: **En Enero** ✗ or **Madrid es en el centro** ✗! Fix: lowercase **En enero hace frío**, and **Madrid está en el centro** (location = **estar**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "t3",
+     "start": 606.428,
+     "end": 617.905,
+     "cap": "**Sol:** Trap 3: **W** for west or **veintiuno grados**! Fix: **O** for **el oeste**, **veintiún grados**, and keep accents on **dieciséis, veintidós, veintitrés, veintiséis**!",
+     "who": "sol"
+    },
+    {
+     "id": "t4",
+     "start": 618.205,
+     "end": 629.213,
+     "cap": "**Verbo:** Trap 4: dropping present stem changes (**llove / neva** ✗) or mixing **si** and **sí**! Fix: **llueve**, **nieva**, and **si** (if, no accent) vs **sí** (yes)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t5",
+     "start": 629.513,
+     "end": 640.137,
+     "cap": "**Señora Cruz:** Trap 5: **Mañana van a llover** or **va a llueve**! Fix: ALWAYS singular **va** + infinitive — **Mañana va a llover**, **va a hacer sol**, **va a haber tormenta**!",
+     "who": "cruz"
+    },
+    {
+     "id": "t6",
+     "start": 640.437,
+     "end": 652.576,
+     "cap": "**Sam:** Trap 6: **Ayer hace sol**, **llovio**, or **hizó**! Fix: **Ayer hizo sol**; **llovió** & **nevó** WEAR hats, **hizo, estuvo, hubo** wear NONE!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 653.476,
+   "end": 773.133,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 655.276,
+     "end": 659.884,
+     "cap": "**Sam:** Quick-fire quiz! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 660.184,
+     "end": 665.688,
+     "cap": "**Señora Cruz:** Question 1: Say 'It's very cold and foggy' — and why **hace mucho calor**, never **muy calor**?",
+     "who": "cruz"
+    },
+    {
+     "id": "a1",
+     "start": 669.988,
+     "end": 675.108,
+     "cap": "**Señora Cruz:** **Hace mucho frío y hay niebla.** **Calor** and **frío** are nouns, so they take **mucho**!",
+     "who": "cruz"
+    },
+    {
+     "id": "q2",
+     "start": 675.408,
+     "end": 681.104,
+     "cap": "**Sol:** Question 2: Fix **En Enero hace frío** — and say 'In winter it is cold and it snows'!",
+     "who": "sol"
+    },
+    {
+     "id": "a2",
+     "start": 685.404,
+     "end": 690.311,
+     "cap": "**Sol:** **En enero hace frío** (lowercase month!), and **En invierno hace frío y nieva.**",
+     "who": "sol"
+    },
+    {
+     "id": "q3",
+     "start": 690.611,
+     "end": 697.224,
+     "cap": "**Tilde:** Question 3: What compass letter marks west, fix **Madrid es en el centro**, and write '21 degrees'!",
+     "who": "tilde"
+    },
+    {
+     "id": "a3",
+     "start": 701.524,
+     "end": 707.284,
+     "cap": "**Tilde:** **O** for **oeste**! **Madrid está en el centro** (**estar**!), and **veintiún grados**!",
+     "who": "tilde"
+    },
+    {
+     "id": "q4",
+     "start": 707.584,
+     "end": 714.24,
+     "cap": "**Verbo:** Question 4: Translate 'Tomorrow it's going to rain. If it rains, I'm going to read a book.'",
+     "who": "verbo"
+    },
+    {
+     "id": "a4",
+     "start": 718.54,
+     "end": 727.735,
+     "cap": "**Verbo:** **Mañana va a llover. Si llueve, voy a leer un libro.** (**va a** + infinitive; **si** = no accent!)",
+     "who": "verbo"
+    },
+    {
+     "id": "q5",
+     "start": 728.035,
+     "end": 733.795,
+     "cap": "**Señora Cruz:** Question 5: Put **Hoy hace sol y llueve** into yesterday — which verb wears an accent hat?",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 738.095,
+     "end": 743.279,
+     "cap": "**Señora Cruz:** **Ayer hizo sol y llovió.** **Llovió** wears the hat; irregular **hizo** (like **estuvo, hubo**) wears none!",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 743.579,
+     "end": 747.952,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and **¿Qué tiempo hace?** drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 748.252,
+     "end": 764.636,
+     "cap": "**Sam:** Take two — we're live! **En enero, en Singapur hace mucho calor y tengo calor. Madrid está en el centro y está nublado. Ayer hizo sol y llovió en el oeste, ¡y mañana va a llover y hace veintiún grados!**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 764.936,
+     "end": 771.933,
+     "cap": "**Señora Cruz:** **¡Perfecto, Sam — you got the job!** And remember: **Ayer llovió, hoy hace sol y mañana va a hacer mucho calor!**",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 773.133
+}

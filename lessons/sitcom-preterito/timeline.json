@@ -1,0 +1,601 @@
+{
+ "voice": "af_heart",
+ "speed": 0.95,
+ "chapters": [
+  {
+   "id": "cold",
+   "title": "El pretérito — Talking About the Past",
+   "short": "Cold open",
+   "card": false,
+   "start": 0.0,
+   "end": 80.084,
+   "lines": [
+    {
+     "id": "open",
+     "start": 0.6,
+     "end": 6.381,
+     "cap": "Room S3, Marina Cove School, Singapore. Monday morning before Year 8 Spanish.",
+     "who": "narr"
+    },
+    {
+     "id": "diary",
+     "start": 6.681,
+     "end": 27.417,
+     "cap": "**Sam:** Hear my Valencia diary! **El sábado pasado mi hermana hablo con Diego y comemos churros. Luego jugé al fútbol, tocé la guitarra y ví una película. Dos días hace fuí a la playa. Fue muy calor y fué genial. La semana pasado voy al cine, ¡y mañana fui al parque!**",
+     "who": "sam"
+    },
+    {
+     "id": "tilde",
+     "start": 27.717,
+     "end": 35.781,
+     "cap": "**Tilde:** ¡Socorro! You wrote **hablo** instead of **habló**, added illegal accents to **ví**, **fuí**, and **fué**, and wrote **semana pasado**!",
+     "who": "tilde"
+    },
+    {
+     "id": "verbo",
+     "start": 36.081,
+     "end": 44.593,
+     "cap": "**Verbo:** My cape is trembling! **Comemos** is present, **jugé** and **tocé** ruin the sounds, and **fue muy calor** breaks Spanish weather!",
+     "who": "verbo"
+    },
+    {
+     "id": "sol",
+     "start": 44.893,
+     "end": 53.021,
+     "cap": "**Sol:** Plus **dos días hace** is backwards, and **La semana pasado voy… mañana fui…** is a time-travel crash! Don't hit send!",
+     "who": "sol"
+    },
+    {
+     "id": "cruz",
+     "start": 53.321,
+     "end": 61.087,
+     "cap": "**Señora Cruz:** Relax, Sam! Today we master **el pretérito** — the **preterite**, Spanish's tense for **finished actions at a definite time in the past**!",
+     "who": "cruz"
+    },
+    {
+     "id": "roadmap",
+     "start": 61.387,
+     "end": 72.608,
+     "cap": "**Sam:** Six steps to save my diary: regular **-ar**, regular **-er/-ir**, **-car/-gar/-zar**, big irregulars, past time phrases, and all three time frames!",
+     "who": "sam"
+    },
+    {
+     "id": "title",
+     "start": 72.908,
+     "end": 78.284,
+     "cap": "**¡NO ME DIGAS!** — Episode 13: El pretérito — Talking About the Past.",
+     "who": "narr"
+    }
+   ]
+  },
+  {
+   "id": "arverbs",
+   "title": "Regular -ar verbs in the preterite",
+   "short": "Regular -ar",
+   "card": true,
+   "start": 80.084,
+   "end": 175.144,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 81.884,
+     "end": 92.892,
+     "cap": "**Señora Cruz:** Spot Lucía's endings: **visité** Madrid, mi padre **compró** entradas, mis hermanos **escucharon** música, **¿qué visitaste?** Compare **Compro** (I buy) with **Compró** (he bought)!",
+     "who": "cruz"
+    },
+    {
+     "id": "endings",
+     "start": 93.192,
+     "end": 106.867,
+     "cap": "**Verbo:** Take the **infinitive** (base 'to' verb), drop **-ar** to find the **stem**, and add **-é, -aste, -ó, -amos, -asteis, -aron**: **hablé, hablaste, habló, hablamos, hablasteis, hablaron**. Only **I** and **he** wear hats!",
+     "who": "verbo"
+    },
+    {
+     "id": "spotlight",
+     "start": 107.167,
+     "end": 121.951,
+     "cap": "**Tilde:** Accent life-saver! **Hablo** (**HA**-blo) = I speak; **habló** (ha-**BLÓ**) = he/she spoke! Vowel, **n**, or **s** endings stress the second-to-last beat; **hablé** and **habló** break that rule, so they wear accents!",
+     "who": "tilde"
+    },
+    {
+     "id": "traps",
+     "start": 122.251,
+     "end": 136.565,
+     "cap": "**Señora Cruz:** Three watches! **tú** is **-aste**, NO final **s** (**hablaste**). **Nosotros** matches present (**Normalmente cenamos** vs **Anoche cenamos**) — context decides! And **boot verbs** (stem-changers) lose the boot: **pensé, me desperté, me acosté**!",
+     "who": "cruz"
+    },
+    {
+     "id": "reflexives",
+     "start": 136.865,
+     "end": 153.868,
+     "cap": "**Sol:** **Reflexive verbs** (actions done to yourself) keep the pronoun first: **Me levanté a las siete, me duché y desayuné. Mi hermano se levantó tarde.** Useful verbs: **bailé, nadé, compré, cociné, tomé el MRT**, and snow: **El año pasado nevó en Madrid.**",
+     "who": "sol"
+    },
+    {
+     "id": "worked1",
+     "start": 154.168,
+     "end": 165.155,
+     "cap": "**Señora Cruz:** Worked practice! 'My sister danced at the party' → **Mi hermana bailó en la fiesta.** 'I visited my grandmother' needs the **personal a** before a person → **Visité a mi abuela.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 165.455,
+     "end": 174.244,
+     "cap": "**Señora Cruz:** More **-ar** answers: **¿Escuchaste música en el autobús?** (no **s**, no accent!). They swam → **nadaron**. I cooked → **cociné** (keep the accent!).",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "erirverbs",
+   "title": "Regular -er and -ir verbs",
+   "short": "Regular -er/-ir",
+   "card": true,
+   "start": 175.144,
+   "end": 263.185,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 176.944,
+     "end": 190.661,
+     "cap": "**Sol:** Arjun's message: **Ayer comí en un hawker centre… Bebí un zumo de mango. Salí con Wei Ling y escribí un mensaje… Mi primo comió demasiado. ¿Qué comiste?** **-er** and **-ir** share ONE set of endings!",
+     "who": "sol"
+    },
+    {
+     "id": "endings",
+     "start": 190.961,
+     "end": 204.572,
+     "cap": "**Verbo:** With **i** in charge, drop **-er** or **-ir** and add **-í, -iste, -ió, -imos, -isteis, -ieron**: **comí, comiste, comió, comimos, comisteis, comieron** — same for **salir** and **escribir**. Accents on **yo** and **él / ella** only!",
+     "who": "verbo"
+    },
+    {
+     "id": "vertrap",
+     "start": 204.872,
+     "end": 217.864,
+     "cap": "**Tilde:** Watch the **ver** trap! **Ver** (to see/watch) has **NO accents at all**: **vi, viste, vio, vimos, visteis, vieron**! **Vi** and **vio** are ONE syllable — **one beat, no hat**! Never **ví** or **vió**!",
+     "who": "tilde"
+    },
+    {
+     "id": "nosotros",
+     "start": 218.164,
+     "end": 228.361,
+     "cap": "**Señora Cruz:** Check **nosotros**! **-ir** matches present (**salimos** = we go out / we went out), but **-er** CHANGES: **comemos** (we eat) ≠ **comimos** (we ate); **perdemos** ≠ **perdimos**!",
+     "who": "cruz"
+    },
+    {
+     "id": "boots",
+     "start": 228.661,
+     "end": 242.592,
+     "cap": "**Verbo:** **-er** boots vanish (**volví, volvió; perdí, perdió**), while **-ir** boots shift ONLY in **él / ella** and **ellos** (**durmió, durmieron; pidió, pidieron; prefirió**). Rain: **Ayer llovió mucho en Singapur.**",
+     "who": "verbo"
+    },
+    {
+     "id": "worked1",
+     "start": 242.892,
+     "end": 250.956,
+     "cap": "**Señora Cruz:** Worked practice! 'We lost the match': **perder** (no boot, **-imos**) → **Perdimos el partido.** 'I drank a mango juice' → **Bebí un zumo de mango.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 251.256,
+     "end": 262.285,
+     "cap": "**Señora Cruz:** More answers! **Ayer mi hermano vio un partido de baloncesto** (zero accent!). 'My parents went out to dinner' → **Mis padres salieron a cenar.** And **escribir** (**ellos**) → **escribieron**.",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "spelling",
+   "title": "Spelling changes: jugué, toqué, empecé",
+   "short": "-car/-gar/-zar",
+   "card": true,
+   "start": 263.185,
+   "end": 356.731,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 264.985,
+     "end": 279.023,
+     "cap": "**Sam:** Hear this: **Jugaste, jugó, jugué.** **Tocaste, tocó, toqué.** Why change spelling? Before **e** or **i**, **g** sounds like throaty 'h' (**gente**) and **c** sounds like 'th' or 's' (**cine**)!",
+     "who": "sam"
+    },
+    {
+     "id": "anvil",
+     "start": 279.323,
+     "end": 297.221,
+     "cap": "**Verbo:** Keep the sound, change the spelling — in **yo** ONLY! **-car → -qué** (**toqué, saqué, busqué, practiqué**); **-gar → -gué** (**jugué, llegué, pagué, fregué**); **-zar → -cé** (**empecé, crucé, almorcé**). **Car, gar, zar — in the yo form they change who they are!**",
+     "who": "verbo"
+    },
+    {
+     "id": "yoonly",
+     "start": 297.521,
+     "end": 311.409,
+     "cap": "**Tilde:** ONLY **yo** changes, because only **-é** starts with **e**! Every other form stays regular: **jugaste, jugó, tocó, empezó**. And **NO boot**: **jugó**, NEVER **juegó** — that **u** in **jugué** is a sound guard, not a boot!",
+     "who": "tilde"
+    },
+    {
+     "id": "context",
+     "start": 311.709,
+     "end": 323.464,
+     "cap": "**Sol:** In context! **Jugué al bádminton en el polideportivo.** **Saqué la basura** y **saqué muchas fotos.** **Llegué tarde porque llovió.** **Pagué diez dólares.** **Empecé los deberes a las cinco.**",
+     "who": "sol"
+    },
+    {
+     "id": "leer",
+     "start": 323.764,
+     "end": 335.732,
+     "cap": "**Verbo:** One more guard: **leer** (to read)! Three vowels (**le-ió**) turn **i** into **y** in **él / ella** and **ellos**: **leí, leíste, leyó, leímos, leísteis, leyeron**! Same for **creer → creyó** and **oír → oyó**.",
+     "who": "verbo"
+    },
+    {
+     "id": "worked1",
+     "start": 336.032,
+     "end": 344.864,
+     "cap": "**Señora Cruz:** Worked practice! 'I played football with Diego' → **Jugué al fútbol con Diego.** (silent **u**, ball game → **al**!). 'I arrived late' → **Llegué tarde.**",
+     "who": "cruz"
+    },
+    {
+     "id": "worked2",
+     "start": 345.164,
+     "end": 355.831,
+     "cap": "**Señora Cruz:** Switch **Mi hermano sacó la basura** to **yo** → **Saqué la basura.** **Empezar** (**yo**) → **empecé**. 'My friends read a book' → **Mis amigos leyeron un libro** (**él / ella** → **leyó**).",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "irregulars",
+   "title": "Irregulars: fui, hice, tuve, estuve",
+   "short": "Irregulars",
+   "card": true,
+   "start": 356.731,
+   "end": 451.94,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 358.531,
+     "end": 370.563,
+     "cap": "**Sol:** Sofía's diary: **El verano pasado fui a Sevilla con mis padres. El viaje fue largo, pero Sevilla fue increíble.** **Fui** and **fue** belong to BOTH **ir** (to go) and **ser** (to be)!",
+     "who": "sol"
+    },
+    {
+     "id": "irser",
+     "start": 370.863,
+     "end": 386.223,
+     "cap": "**Verbo:** **Ir** and **ser** share ALL six forms: **fui, fuiste, fue, fuimos, fuisteis, fueron**! Remember: **Fui to the place, fue for the face!** **Fui a** + place = went; **fue** + adjective = was!",
+     "who": "verbo"
+    },
+    {
+     "id": "hacerdar",
+     "start": 386.523,
+     "end": 400.325,
+     "cap": "**Verbo:** Two more stars! **Hacer** (do/make): **hice, hiciste, hizo, hicimos, hicisteis, hicieron** — **hizo** takes **z** so it never sounds like 'k'! **Dar** (give): **di, diste, dio, dimos, disteis, dieron**!",
+     "who": "verbo"
+    },
+    {
+     "id": "ufamily",
+     "start": 400.625,
+     "end": 413.361,
+     "cap": "**Señora Cruz:** The **u** family! **Tener** → **tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron** (**tuve que** = I had to). **Estar** → **estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron**. Bonus: **pude, puse, vine, hubo** (there was/were).",
+     "who": "cruz"
+    },
+    {
+     "id": "noaccents",
+     "start": 413.661,
+     "end": 426.909,
+     "cap": "**Tilde:** Golden rule — **ZERO accents** on irregular preterites! Write **fui, fue, hice, hizo, tuve, estuve, di, dio** — NEVER **fuí, fué, hicé, tuvó**! **Vi, vio, fui, fue, di, dio — one beat, no hat!**",
+     "who": "tilde"
+    },
+    {
+     "id": "weather",
+     "start": 427.209,
+     "end": 438.495,
+     "cap": "**Sol:** Past weather uses **hizo** (NEVER **fue calor**!): **Hizo mucho calor** (**mucho**, NOT **muy**!), **Hizo sol / frío / buen tiempo**, plus **llovió** (rained) and **nevó** (snowed)!",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 438.795,
+     "end": 451.04,
+     "cap": "**Señora Cruz:** Worked practice! **El fin de semana pasado fui a la playa y fue genial.** We went → **Fuimos al cine.** Hot → **Ayer hizo mucho calor.** **Tuve que ordenar mi dormitorio, así que estuve en casa todo el día.**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "timephrases",
+   "title": "Past time phrases & opinions",
+   "short": "Time Phrases",
+   "card": true,
+   "start": 451.94,
+   "end": 546.403,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 453.74,
+     "end": 468.225,
+     "cap": "**Sam:** Sort the clues! **Past:** **ayer, anteayer, anoche, la semana pasada, hace dos días, el verano pasado.** **Present:** **hoy, normalmente, los lunes.** **Future:** **mañana, el año que viene, el sábado que viene.**",
+     "who": "sam"
+    },
+    {
+     "id": "timeline",
+     "start": 468.525,
+     "end": 480.792,
+     "cap": "**Sol:** Timeline towards **hoy**: **el año pasado**, **el mes pasado**, **la semana pasada**, **anteayer**, **ayer**, **anoche**! Mind **mañana** (tomorrow) vs **ayer por la mañana** (yesterday morning)!",
+     "who": "sol"
+    },
+    {
+     "id": "pasadohace",
+     "start": 481.092,
+     "end": 494.169,
+     "cap": "**Tilde:** Two traps! **Pasado** agrees: **el fin de semana pasado** (masc.) vs **la semana pasada** (fem.!). And **hace** + time = 'ago' — **hace** goes FIRST (**hace dos días**, NEVER **dos días hace**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "sequence",
+     "start": 494.469,
+     "end": 506.992,
+     "cap": "**Sol:** Sequence a story: **primero** → **luego / después** → **más tarde** → **entonces** → **al final**! Like Priya: **Primero tomamos el MRT, luego compré una camiseta y al final volvimos a casa.**",
+     "who": "sol"
+    },
+    {
+     "id": "opinions",
+     "start": 507.292,
+     "end": 520.647,
+     "cap": "**Sam:** Past opinions! **Fue genial / estupendo / increíble / divertido / aburrido / un rollo / un desastre.** Or **lo pasé**: **¡Lo pasé bomba!** / **Lo pasé bien / mal / fatal** (we: **lo pasamos bomba**)!",
+     "who": "sam"
+    },
+    {
+     "id": "gusto",
+     "start": 520.947,
+     "end": 532.915,
+     "cap": "**Tilde:** Match singular vs plural! **Me gustó mucho**, **Me encantó**, **No me gustó nada** (one thing) vs **Me gustaron los churros** (plural — NEVER **me gustó los churros**!).",
+     "who": "tilde"
+    },
+    {
+     "id": "worked",
+     "start": 533.215,
+     "end": 545.503,
+     "cap": "**Señora Cruz:** Worked answers! **Hace dos días fui al parque.** Last week → **la semana pasada.** Sequence → **Primero fui al centro, luego comí con mis amigos y al final volví a casa. ¡Lo pasé bomba!**",
+     "who": "cruz"
+    }
+   ]
+  },
+  {
+   "id": "threetenses",
+   "title": "Three time frames together",
+   "short": "3 Time Frames",
+   "card": true,
+   "start": 546.403,
+   "end": 646.775,
+   "lines": [
+    {
+     "id": "discovery",
+     "start": 548.203,
+     "end": 558.72,
+     "cap": "**Señora Cruz:** Diego's trio: **Normalmente juego**, **Ayer jugué**, **Mañana voy a jugar** al baloncesto. The **verb** carries the time frame, and the time phrase confirms it — they MUST agree!",
+     "who": "cruz"
+    },
+    {
+     "id": "track",
+     "start": 559.02,
+     "end": 571.073,
+     "cap": "**Verbo:** Ride the three-tense track! **Past:** **Ayer fui al cine** (**jugué, comí, fui**). **Present:** **Hoy voy al colegio** (**juego, como, voy**). **Near future** (**ir + a + infinitive**): **Mañana voy a ir a la playa**!",
+     "who": "verbo"
+    },
+    {
+     "id": "matrix",
+     "start": 571.373,
+     "end": 591.917,
+     "cap": "**Verbo:** Seven verbs across three frames! **ir:** **fui · voy · voy a ir**; **hacer:** **hice · hago · voy a hacer**; **jugar:** **jugué · juego · voy a jugar**; **comer:** **comí · como · voy a comer**; **ver:** **vi · veo · voy a ver**; **tener:** **tuve · tengo · voy a tener**; **ser:** **fue · es · va a ser**!",
+     "who": "verbo"
+    },
+    {
+     "id": "personswitch",
+     "start": 592.217,
+     "end": 603.844,
+     "cap": "**Señora Cruz:** Switch person: **Ayer mi hermano jugó al tenis · Normalmente juega · Mañana va a jugar** — in the near future, ONLY **ir** changes (**voy → va**)! Opinions: **Fue / Es / Va a ser genial.**",
+     "who": "cruz"
+    },
+    {
+     "id": "realworld",
+     "start": 604.144,
+     "end": 617.627,
+     "cap": "**Sol:** Real-world Spanish! For today's events, Spain often says **hoy he comido paella**, while Latin America uses the preterite: **hoy comí paella** — both right! And sports headlines love preterites: **El Real Madrid ganó 2–1.**",
+     "who": "sol"
+    },
+    {
+     "id": "worked",
+     "start": 617.927,
+     "end": 629.063,
+     "cap": "**Señora Cruz:** Worked switch! **Ayer comí en casa** / **Mañana voy a comer en casa.** Link frames with **pero**: **El fin de semana pasado fui a la playa, pero el fin de semana que viene voy a ir a la montaña.**",
+     "who": "cruz"
+    },
+    {
+     "id": "paragraph",
+     "start": 629.363,
+     "end": 645.875,
+     "cap": "**Sam:** Top-mark paragraph! **Ayer fui al polideportivo con Marcus y jugamos al bádminton. ¡Fue genial! Hoy voy al colegio en MRT y tengo clase de español. Mañana voy a ir a casa de mi abuela porque es su cumpleaños.**",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "recap",
+   "title": "Save yourself some marks",
+   "short": "★",
+   "card": true,
+   "start": 646.775,
+   "end": 719.905,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 648.575,
+     "end": 652.841,
+     "cap": "**Señora Cruz:** Before the bell — four memory hooks and six exam traps that save easy marks!",
+     "who": "cruz"
+    },
+    {
+     "id": "hooks",
+     "start": 653.141,
+     "end": 665.6,
+     "cap": "**Sol:** Four hooks! 1) **Only 'I' and 'he' wear hats.** 2) **Car, gar, zar — in the yo form they change who they are.** 3) **Vi, vio, fui, fue, di, dio — one beat, no hat!** 4) **Fui to the place, fue for the face!**",
+     "who": "sol"
+    },
+    {
+     "id": "t1",
+     "start": 665.9,
+     "end": 675.671,
+     "cap": "**Tilde:** Trap 1: Dropping regular accents (**hablo** vs **habló**, **visite** vs **visité**) — or adding **s** to **tú** (**hablaste**, NEVER **hablastes**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "t2",
+     "start": 675.971,
+     "end": 685.165,
+     "cap": "**Tilde:** Trap 2: Adding accents to irregulars or **ver**! NEVER write **fuí, fué, hicé, tuvó, ví, vió** — always **fui, fue, hice, tuvo, vi, vio**!",
+     "who": "tilde"
+    },
+    {
+     "id": "t3",
+     "start": 685.465,
+     "end": 693.231,
+     "cap": "**Verbo:** Trap 3: Writing **jugé** or **tocé** instead of **jugué** and **toqué** — or adding a boot (**jugó, empezó**, NEVER **juegó, empiezó**)!",
+     "who": "verbo"
+    },
+    {
+     "id": "t4",
+     "start": 693.531,
+     "end": 701.424,
+     "cap": "**Sol:** Trap 4: Past weather is **Hizo mucho calor** (NEVER **fue calor** or **muy calor**!), and **hace** goes FIRST (**hace dos días**, NEVER **dos días hace**)!",
+     "who": "sol"
+    },
+    {
+     "id": "t5",
+     "start": 701.724,
+     "end": 709.617,
+     "cap": "**Señora Cruz:** Trap 5: Agreement! Write **la semana pasada** (NOT **pasado**), **me gustaron los churros** (plural!), and **comimos** (NOT **comemos**) for 'we ate'!",
+     "who": "cruz"
+    },
+    {
+     "id": "t6",
+     "start": 709.917,
+     "end": 719.005,
+     "cap": "**Sam:** Trap 6: Mixing time frames (**Ayer voy al cine** ✗ → **Ayer fui al cine** ✓) — always check the question's time frame before writing!",
+     "who": "sam"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "title": "Quick-fire quiz",
+   "short": "?",
+   "card": true,
+   "start": 719.905,
+   "end": 839.115,
+   "lines": [
+    {
+     "id": "intro",
+     "start": 721.705,
+     "end": 726.889,
+     "cap": "**Sam:** Five quick-fire questions! Say each Spanish answer out loud before the ring finishes.",
+     "who": "sam"
+    },
+    {
+     "id": "q1",
+     "start": 727.189,
+     "end": 732.715,
+     "cap": "**Tilde:** Question 1: Explain **hablo** vs **habló** — then translate 'I visited my grandmother' (**visitar**)!",
+     "who": "tilde"
+    },
+    {
+     "id": "a1",
+     "start": 737.015,
+     "end": 744.929,
+     "cap": "**Tilde:** **Hablo** = I speak (present); **habló** = he/she spoke (past). And **Visité a mi abuela.** (accent + personal **a**!)",
+     "who": "tilde"
+    },
+    {
+     "id": "q2",
+     "start": 745.229,
+     "end": 751.416,
+     "cap": "**Verbo:** Question 2: Translate 'We ate churros and I watched a film' — watch **-er** **nosotros** and **ver**!",
+     "who": "verbo"
+    },
+    {
+     "id": "a2",
+     "start": 755.716,
+     "end": 762.436,
+     "cap": "**Verbo:** **Comimos churros y vi una película.** (**-imos** for past **-er**, and ZERO accent on **vi**!)",
+     "who": "verbo"
+    },
+    {
+     "id": "q3",
+     "start": 762.736,
+     "end": 767.323,
+     "cap": "**Señora Cruz:** Question 3: Say 'I played football, I played the guitar, and my friends read a book'!",
+     "who": "cruz"
+    },
+    {
+     "id": "a3",
+     "start": 771.623,
+     "end": 776.145,
+     "cap": "**Señora Cruz:** **Jugué al fútbol, toqué la guitarra y mis amigos leyeron un libro.** (**g→gu**, **c→qu**, **i→y**!)",
+     "who": "cruz"
+    },
+    {
+     "id": "q4",
+     "start": 776.445,
+     "end": 781.629,
+     "cap": "**Sol:** Question 4: Translate 'Two days ago I went to the beach; it was very hot and it was great!'",
+     "who": "sol"
+    },
+    {
+     "id": "a4",
+     "start": 785.929,
+     "end": 790.879,
+     "cap": "**Sol:** **Hace dos días fui a la playa; hizo mucho calor y fue genial.** (**hace** first, **mucho calor**, zero accents!)",
+     "who": "sol"
+    },
+    {
+     "id": "q5",
+     "start": 791.179,
+     "end": 796.704,
+     "cap": "**Señora Cruz:** Question 5: Fix **La semana pasado voy al cine, pero mañana fui a la playa.**",
+     "who": "cruz"
+    },
+    {
+     "id": "a5",
+     "start": 801.004,
+     "end": 805.719,
+     "cap": "**Señora Cruz:** **La semana pasada fui al cine, pero mañana voy a ir a la playa.**",
+     "who": "cruz"
+    },
+    {
+     "id": "outro",
+     "start": 806.019,
+     "end": 811.16,
+     "cap": "**Señora Cruz:** Brilliant work! Now head to **Practise** for the Quick check, flashcards, and El pretérito drills.",
+     "who": "cruz"
+    },
+    {
+     "id": "sting1",
+     "start": 811.46,
+     "end": 831.535,
+     "cap": "**Sam:** Take two! **El sábado pasado mi hermana habló con Diego y comimos churros. Luego jugué al fútbol, toqué la guitarra y vi una película. Hace dos días fui a la playa. ¡Hizo mucho calor y fue genial! La semana pasada fui al cine, ¡y mañana voy a ir al parque!**",
+     "who": "sam"
+    },
+    {
+     "id": "sting2",
+     "start": 831.835,
+     "end": 837.915,
+     "cap": "**Señora Cruz:** **¡Perfecto!** Four past-tense disasters fixed — send that diary to Valencia, Sam! **¡Lo pasé bomba!**",
+     "who": "cruz"
+    }
+   ]
+  }
+ ],
+ "total": 839.115
+}
