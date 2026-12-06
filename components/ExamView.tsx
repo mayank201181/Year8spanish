@@ -65,24 +65,24 @@ function topicCount(paper: ExamPaper): number {
 
 const TIPS = [
   {
-    icon: "✏️",
-    title: "Show your working on paper",
-    text: "Keep scrap paper and a pencil beside you. Writing each step makes slips easy to spot — and in a real exam, method earns marks even when the final answer is wrong.",
+    icon: "✍️",
+    title: "Check verb endings and tenses",
+    text: "Before you submit, double-check who is doing the action (yo, tú, él/ella, nosotros) and whether the prompt asks for present, past or future.",
   },
   {
-    icon: "📏",
-    title: "Check units and rounding",
-    text: "Before you type, re-read the question: cm or cm²? To 1 decimal place or 3 significant figures? A fraction or a decimal?",
+    icon: "🔤",
+    title: "Watch gender, plurals and accents",
+    text: "Match el/la/los/las and adjective endings to the noun, and use the accent keys (á é í ó ú ñ) so meaning and tenses stay clear.",
   },
   {
     icon: "⏭️",
     title: "Skip and come back",
-    text: "Stuck for more than a couple of minutes? Jump ahead with the numbered buttons and return later with fresh eyes. Easy marks first.",
+    text: "Stuck on a reading or writing prompt? Move on with the numbered buttons, secure the quicker marks first, and return later.",
   },
   {
     icon: "🔍",
-    title: "Estimate, then check",
-    text: "A quick estimate tells you whether an answer is sensible. Leave five minutes at the end to look back over everything.",
+    title: "Upgrade and proofread",
+    text: "In written answers, add opinions, reasons (porque) and connectives (sin embargo, además), then leave five minutes to check spellings.",
   },
 ];
 
