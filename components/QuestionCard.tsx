@@ -11,6 +11,8 @@ import { AnswerInput } from "./AnswerInput";
 import { AskAI } from "./AskAI";
 import { useStore } from "@/lib/store";
 import { MAX_STUDENT_ANSWER_CHARS, requestAiMark, type AiMarkResult } from "@/lib/aiMark";
+import { shouldHideVoiceAnswer } from "@/lib/useSpeechToText";
+import { VoiceAnswerButton } from "./VoiceAnswerButton";
 
 function FlagButton({ qid }: { qid: string }) {
   const { data, flagQuestion } = useStore();
@@ -470,6 +472,15 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
             onAnswer?.(e.target.value);
           }}
         />
+        <VoiceAnswerButton
+          value={value}
+          onText={(next) => {
+            setValue(next);
+            onAnswer?.(next);
+          }}
+          hidden={shouldHideVoiceAnswer(q, "language")}
+          resetKey={q.id}
+        />
         {charCounter}
       </div>
     );
@@ -569,6 +580,15 @@ function WrittenBody({ q, mode, restored, onDone, onAnswer, topicId, onNext, nex
         onChange={(e) => setValue(e.target.value)}
         aria-label="Your written answer"
       />
+      {phase === "answer" ? (
+        <VoiceAnswerButton
+          value={value}
+          onText={setValue}
+          disabled={marking}
+          hidden={shouldHideVoiceAnswer(q, "language")}
+          resetKey={q.id}
+        />
+      ) : null}
       {phase === "answer" ? charCounter : null}
       {phase === "answer" ? (
         <>
