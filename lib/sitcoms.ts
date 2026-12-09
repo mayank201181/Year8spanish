@@ -8,6 +8,7 @@ export interface SitcomInfo {
   dek: string;
   minutes: number;
   chapters: number;
+  youtubeId?: string;
 }
 
 export const SITCOMS: Record<string, SitcomInfo> = {
@@ -17,7 +18,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Mi casa — My Home",
     "dek": "Sam records a chaotic house tour for a Spanish exchange partner, so Señora Cruz, Tilde, Verbo, and Sol rebuild home types, ser vs estar for location, rooms, agreeing adjectives, and dream-home chunks — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "8GQERu6VKSg"
   },
   "mi-dormitorio": {
     "href": "/lessons/sitcom-mi-dormitorio.html",
@@ -25,7 +27,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Mi dormitorio — Furniture & Where Things Are",
     "dek": "Sam films a chaotic bedroom tour for his Spanish exchange partner, so Señora Cruz, Tilde, Verbo, and Sol rebuild furniture gender and plurals, prepositions of place, hay vs está, colour agreement, possessives, and top-band room paragraphs — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "FddponQdlmI"
   },
   "rutina-diaria": {
     "href": "/lessons/sitcom-rutina-diaria.html",
@@ -33,7 +36,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Mi rutina diaria — Daily Routine",
     "dek": "Sam films a chaotic daily-routine vlog for a penfriend in Madrid, so Señora Cruz, Tilde, Verbo, and Sol fix reflexive verbs, Spanish clock times, sequencers, antes and después de plus infinitive, boot verbs, and third-person routines — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "P9o2N79lPZw"
   },
   "donde-vivo": {
     "href": "/lessons/sitcom-donde-vivo.html",
@@ -41,7 +45,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "¿Dónde vives? — Opinions",
     "dek": "Sam sends a chaotic voice note to his Spanish exchange partner Diego, so Señora Cruz, Tilde, Verbo, and Sol rebuild opinions, porque reasons, family views, Singapore-vs-Spain comparisons, and future-home plans — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "WeNknGd1HVI"
   },
   "deportes": {
     "href": "/lessons/sitcom-deportes.html",
@@ -49,7 +54,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Los deportes — Sport",
     "dek": "Sam records a sporty CCA voice note for a Spanish exchange partner, so Señora Cruz, Tilde, Verbo, and Sol rebuild sport genders, jugar a vs hacer, frequency expressions, gustar opinions, and voy a weekend plans — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "Y_DD6i7DF9A"
   },
   "tiempo-libre": {
     "href": "/lessons/sitcom-tiempo-libre.html",
@@ -57,7 +63,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "El tiempo libre — Free Time",
     "dek": "Sam tries to text a Spanish exchange partner about his hobbies and weekend cinema plans, so Señora Cruz, Tilde, Verbo, and Sol fix activities, gustar, five-part sentences, agreeing media opinions, boot verbs, and voy a plans — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "5HatOImGj6I"
   },
   "tareas": {
     "href": "/lessons/sitcom-tareas.html",
@@ -65,7 +72,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Ayudar en casa — Chores",
     "dek": "Sam writes a fiery family chore contract full of classic Spanish traps, so Señora Cruz, Tilde, Verbo, and Sol rebuild chores chunks, tener que, deber and hay que, frequency and pocket money, fair-or-unfair opinions, and voy a weekend plans — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "CvYDcTz8Cx4"
   },
   "el-tiempo": {
     "href": "/lessons/sitcom-el-tiempo.html",
@@ -73,7 +81,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "¿Qué tiempo hace? — The Weather",
     "dek": "Sam auditions to host Marina Cove's Spanish TV weather bulletin, so Señora Cruz, Tilde, Verbo, and Sol rebuild the four weather families, mucho vs muy, lowercase months, Spain's weather map, va a forecasts, and preterite past weather — eight scenes.",
     "minutes": 13,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "_FyOxfFXcvA"
   },
   "la-ciudad": {
     "href": "/lessons/sitcom-la-ciudad.html",
@@ -81,7 +90,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "En mi ciudad — Places in Town",
     "dek": "Sam writes a chaotic town walking tour for a Spanish exchange partner, so Señora Cruz, Tilde, Verbo, and Sol rebuild places in town, hay and no hay, directions, al and del location phrases, and se puede plus infinitive — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "5QMevUKRIng"
   },
   "mi-ciudad": {
     "href": "/lessons/sitcom-mi-ciudad.html",
@@ -89,7 +99,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "Describing My Town & Extended Writing",
     "dek": "Sam writes a disastrous exchange email about Singapore, so Señora Cruz, Tilde, Verbo, and Sol rebuild town adjectives, lo bueno y lo malo, connectives and intensifiers, 21-word extended sentences, and three-tense paragraphs — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "FQQ6copCRTQ"
   },
   "presente": {
     "href": "/lessons/sitcom-presente.html",
@@ -97,7 +108,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "El presente — The Present Tense",
     "dek": "Sam drafts a chaotic intro email to a Madrid exchange partner, so Señora Cruz, Tilde, Verbo, and Sol rebuild regular -ar, -er, and -ir endings, irregular -oy and -go verbs, ser vs estar, boot verbs, reflexives, and negatives and questions — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "AOwAsBdMHl4"
   },
   "futuro-inmediato": {
     "href": "/lessons/sitcom-futuro-inmediato.html",
@@ -105,7 +117,8 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "El futuro inmediato — Going To…",
     "dek": "Sam writes a chaotic weekend text to his exchange partner Lucía, so Señora Cruz, Tilde, Verbo, and Sol rebuild the verb ir, ir + a + infinitive, reflexives, future time phrases, plans and predictions, and present vs future time frames — eight scenes.",
     "minutes": 14,
-    "chapters": 8
+    "chapters": 8,
+    "youtubeId": "rKlxiGzqKiw"
   },
   "preterito": {
     "href": "/lessons/sitcom-preterito.html",
@@ -113,6 +126,7 @@ export const SITCOMS: Record<string, SitcomInfo> = {
     "title": "El pretérito — Talking About the Past",
     "dek": "Sam sends a chaotic weekend diary to Valencia, so Señora Cruz, Tilde, Verbo, and Sol rebuild regular -ar and -er/-ir preterites, -car/-gar/-zar spelling guards, big irregulars, past time phrases, and all three time frames — nine scenes.",
     "minutes": 14,
-    "chapters": 9
+    "chapters": 9,
+    "youtubeId": "ZMTlgNJ51Es"
   }
 };
